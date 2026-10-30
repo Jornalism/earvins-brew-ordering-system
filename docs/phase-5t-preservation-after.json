@@ -1,0 +1,248 @@
+{
+  "mode": "--verify",
+  "recordedAt": "2026-10-21T05:18:41.929Z",
+  "facts": {
+    "holds": 4,
+    "images": 145,
+    "orders": 3,
+    "tables": 8,
+    "products": 145,
+    "migrations": 13
+  },
+  "publishedBindings": [
+    {
+      "service": "supabase_studio_Earvins-Brew-Website",
+      "containerPort": "3000/tcp",
+      "hostAddress": "127.0.0.1",
+      "hostPort": 54323
+    },
+    {
+      "service": "supabase_studio_Earvins-Brew-Website",
+      "containerPort": "3000/tcp",
+      "hostAddress": "::1",
+      "hostPort": 54323
+    },
+    {
+      "service": "supabase_inbucket_Earvins-Brew-Website",
+      "containerPort": "8025/tcp",
+      "hostAddress": "127.0.0.1",
+      "hostPort": 54324
+    },
+    {
+      "service": "supabase_inbucket_Earvins-Brew-Website",
+      "containerPort": "8025/tcp",
+      "hostAddress": "::1",
+      "hostPort": 54324
+    },
+    {
+      "service": "supabase_kong_Earvins-Brew-Website",
+      "containerPort": "8000/tcp",
+      "hostAddress": "127.0.0.1",
+      "hostPort": 54321
+    },
+    {
+      "service": "supabase_kong_Earvins-Brew-Website",
+      "containerPort": "8000/tcp",
+      "hostAddress": "::1",
+      "hostPort": 54321
+    },
+    {
+      "service": "supabase_analytics_Earvins-Brew-Website",
+      "containerPort": "4000/tcp",
+      "hostAddress": "127.0.0.1",
+      "hostPort": 54327
+    },
+    {
+      "service": "supabase_analytics_Earvins-Brew-Website",
+      "containerPort": "4000/tcp",
+      "hostAddress": "::1",
+      "hostPort": 54327
+    },
+    {
+      "service": "supabase_db_Earvins-Brew-Website",
+      "containerPort": "5432/tcp",
+      "hostAddress": "127.0.0.1",
+      "hostPort": 54322
+    },
+    {
+      "service": "supabase_db_Earvins-Brew-Website",
+      "containerPort": "5432/tcp",
+      "hostAddress": "::1",
+      "hostPort": 54322
+    }
+  ],
+  "windowsListeners": [
+    {
+      "LocalAddress": "::1",
+      "LocalPort": 54327
+    },
+    {
+      "LocalAddress": "::1",
+      "LocalPort": 54324
+    },
+    {
+      "LocalAddress": "::1",
+      "LocalPort": 54323
+    },
+    {
+      "LocalAddress": "::1",
+      "LocalPort": 54322
+    },
+    {
+      "LocalAddress": "::1",
+      "LocalPort": 54321
+    },
+    {
+      "LocalAddress": "127.0.0.1",
+      "LocalPort": 54327
+    },
+    {
+      "LocalAddress": "127.0.0.1",
+      "LocalPort": 54324
+    },
+    {
+      "LocalAddress": "127.0.0.1",
+      "LocalPort": 54323
+    },
+    {
+      "LocalAddress": "127.0.0.1",
+      "LocalPort": 54322
+    },
+    {
+      "LocalAddress": "127.0.0.1",
+      "LocalPort": 54321
+    }
+  ],
+  "loopbackChecks": [
+    {
+      "port": 54321,
+      "reachable": true
+    },
+    {
+      "port": 54322,
+      "reachable": true
+    },
+    {
+      "port": 54323,
+      "reachable": true
+    },
+    {
+      "port": 54324,
+      "reachable": true
+    },
+    {
+      "port": 54327,
+      "reachable": true
+    }
+  ],
+  "nonLoopbackInterfacesTested": 2,
+  "nonLoopbackProbes": [
+    {
+      "port": 54321,
+      "reachable": false
+    },
+    {
+      "port": 54322,
+      "reachable": false
+    },
+    {
+      "port": 54323,
+      "reachable": false
+    },
+    {
+      "port": 54324,
+      "reachable": false
+    },
+    {
+      "port": 54327,
+      "reachable": false
+    },
+    {
+      "port": 54321,
+      "reachable": false
+    },
+    {
+      "port": 54322,
+      "reachable": false
+    },
+    {
+      "port": 54323,
+      "reachable": false
+    },
+    {
+      "port": 54324,
+      "reachable": false
+    },
+    {
+      "port": 54327,
+      "reachable": false
+    }
+  ],
+  "independentLanDeviceTested": false,
+  "dockerBindingsLoopback": true,
+  "windowsListenersLoopback": true,
+  "nonLoopbackDenied": true,
+  "preservation": "all protected records, Storage bytes, credentials and mounts match baseline",
+  "services": [
+    {
+      "name": "supabase_studio_Earvins-Brew-Website",
+      "running": true,
+      "health": "healthy"
+    },
+    {
+      "name": "supabase_pg_meta_Earvins-Brew-Website",
+      "running": true,
+      "health": "healthy"
+    },
+    {
+      "name": "supabase_edge_runtime_Earvins-Brew-Website",
+      "running": false,
+      "health": null
+    },
+    {
+      "name": "supabase_storage_Earvins-Brew-Website",
+      "running": true,
+      "health": "healthy"
+    },
+    {
+      "name": "supabase_rest_Earvins-Brew-Website",
+      "running": true,
+      "health": null
+    },
+    {
+      "name": "supabase_realtime_Earvins-Brew-Website",
+      "running": true,
+      "health": "healthy"
+    },
+    {
+      "name": "supabase_inbucket_Earvins-Brew-Website",
+      "running": true,
+      "health": "healthy"
+    },
+    {
+      "name": "supabase_auth_Earvins-Brew-Website",
+      "running": true,
+      "health": "healthy"
+    },
+    {
+      "name": "supabase_kong_Earvins-Brew-Website",
+      "running": true,
+      "health": "healthy"
+    },
+    {
+      "name": "supabase_vector_Earvins-Brew-Website",
+      "running": true,
+      "health": "unhealthy"
+    },
+    {
+      "name": "supabase_analytics_Earvins-Brew-Website",
+      "running": true,
+      "health": "healthy"
+    },
+    {
+      "name": "supabase_db_Earvins-Brew-Website",
+      "running": true,
+      "health": "healthy"
+    }
+  ]
+}

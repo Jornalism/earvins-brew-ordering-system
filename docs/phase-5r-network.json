@@ -1,0 +1,73 @@
+{
+  "mode": "--verify",
+  "network": "earvins-loopback-local",
+  "bindings": [
+    {
+      "service": "supabase_studio_Earvins-Brew-Website",
+      "containerPort": "3000/tcp",
+      "hostAddress": "0.0.0.0",
+      "hostPort": "54323"
+    },
+    {
+      "service": "supabase_studio_Earvins-Brew-Website",
+      "containerPort": "3000/tcp",
+      "hostAddress": "::",
+      "hostPort": "54323"
+    },
+    {
+      "service": "supabase_inbucket_Earvins-Brew-Website",
+      "containerPort": "8025/tcp",
+      "hostAddress": "0.0.0.0",
+      "hostPort": "54324"
+    },
+    {
+      "service": "supabase_inbucket_Earvins-Brew-Website",
+      "containerPort": "8025/tcp",
+      "hostAddress": "::",
+      "hostPort": "54324"
+    },
+    {
+      "service": "supabase_kong_Earvins-Brew-Website",
+      "containerPort": "8000/tcp",
+      "hostAddress": "0.0.0.0",
+      "hostPort": "54321"
+    },
+    {
+      "service": "supabase_kong_Earvins-Brew-Website",
+      "containerPort": "8000/tcp",
+      "hostAddress": "::",
+      "hostPort": "54321"
+    },
+    {
+      "service": "supabase_analytics_Earvins-Brew-Website",
+      "containerPort": "4000/tcp",
+      "hostAddress": "0.0.0.0",
+      "hostPort": "54327"
+    },
+    {
+      "service": "supabase_analytics_Earvins-Brew-Website",
+      "containerPort": "4000/tcp",
+      "hostAddress": "::",
+      "hostPort": "54327"
+    },
+    {
+      "service": "supabase_db_Earvins-Brew-Website",
+      "containerPort": "5432/tcp",
+      "hostAddress": "0.0.0.0",
+      "hostPort": "54322"
+    },
+    {
+      "service": "supabase_db_Earvins-Brew-Website",
+      "containerPort": "5432/tcp",
+      "hostAddress": "::",
+      "hostPort": "54322"
+    }
+  ],
+  "allPublishedServicesLoopback": false,
+  "preservedNamedMounts": 2,
+  "businessRecordsPreserved": true,
+  "storageBytesPreserved": true,
+  "nonLoopbackInterfacesTested": 2,
+  "nonLoopbackAccepted": 2,
+  "independentExternalDeviceTested": false
+}

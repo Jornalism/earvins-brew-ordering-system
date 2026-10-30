@@ -1,0 +1,11 @@
+import assert from'node:assert/strict';import{registerHooks}from'node:module';import{writeFile}from'node:fs/promises';import sharp from'sharp';
+const hook=registerHooks({resolve(specifier,context,next){if(specifier==='server-only')return{url:'data:text/javascript,export {}',shortCircuit:true};if(specifier.startsWith('./')&&context.parentURL?.includes('/src/lib/admin/')&&!specifier.endsWith('.ts'))return next(specifier+'.ts',context);return next(specifier,context);}});
+const{prepareDraftImage,draftImageHash}=await import('../src/lib/admin/product-image.ts');hook.deregister();
+const checks=[];const source=await sharp({create:{width:1800,height:1000,channels:3,background:'#073a2b'}}).webp().toBuffer(),original=draftImageHash(source);
+const one=await prepareDraftImage(source),two=await prepareDraftImage(source);assert.equal(one.sha256,two.sha256);assert.deepEqual(one.bytes,two.bytes);checks.push('main Node adapter retry cache stable');
+one.bytes[0]=0;const three=await prepareDraftImage(source);assert.equal(three.bytes.toString('ascii',0,4),'RIFF');checks.push('callers cannot mutate cached bytes');
+assert.equal(draftImageHash(source),original);checks.push('source bytes preserved');
+const info=await sharp(three.bytes).metadata();assert.equal(info.width,1600);assert.equal(info.height,889);assert(three.bytes.length<=1048576);checks.push('proportional resize and 1 MiB output');
+await assert.rejects(()=>prepareDraftImage(Buffer.alloc(1048577)));checks.push('oversized source denied');
+await assert.rejects(()=>prepareDraftImage(Buffer.from('RIFFxxxxWEBPbroken')));checks.push('forged WebP denied');
+const report={passed:checks.length,checks,nodeAdapter:true};await writeFile(new URL('../docs/phase-5r-node-images.json',import.meta.url),JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report));

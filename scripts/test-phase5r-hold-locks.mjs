@@ -1,0 +1,12 @@
+// Independent LOCAL connections, no persistent writes or new product records.
+import assert from'node:assert/strict';import{spawn}from'node:child_process';import{writeFile}from'node:fs/promises';import{guardLocal,adminSql,ROOT,DB}from'./local-guest-db-tools.mjs';
+await guardLocal();const id=await adminSql('select product_id from private.product_identity_holds order by product_id limit 1;');assert(/^[a-f0-9-]{36}$/.test(id));
+const hash=()=>adminSql("select md5(string_agg(to_jsonb(h)::text,E'\\n'order by product_id))from private.product_identity_holds h;");const before=await hash();
+function connection(sql,onLocked){return new Promise((resolve,reject)=>{const p=spawn('docker',['exec','-i',DB,'psql','-X','-U','supabase_admin','-d','postgres','-qAt','-v','ON_ERROR_STOP=1'],{windowsHide:true});let out='',err='';p.stdout.on('data',b=>{out+=b;if(out.includes('LOCKED'))onLocked?.();});p.stderr.on('data',b=>err+=b);const timer=setTimeout(()=>p.kill(),8000);p.on('error',reject);p.on('close',code=>{clearTimeout(timer);resolve({code,lockTimeout:/lock timeout/.test(err)});});p.stdin.end(sql);});}
+let locked;const ready=new Promise(r=>locked=r);
+const first=connection(`begin;set local statement_timeout='5s';select id from public.products where id='${id}'for share;select 'LOCKED';select pg_sleep(0.8);rollback;`,locked);
+await Promise.race([ready,first.then(()=>{throw Error('Independent lock connection ended before readiness');})]);
+const second=await connection(`begin;set local lock_timeout='150ms';insert into private.product_identity_holds(product_id,reason)values('${id}','rollback concurrency fixture')on conflict(product_id)do nothing;rollback;`);
+assert(second.code!==0&&second.lockTimeout,'hold writer must serialize behind checkout-style product SHARE lock');assert.equal((await first).code,0);
+const after=await connection(`begin;set local lock_timeout='1s';insert into private.product_identity_holds(product_id,reason)values('${id}','rollback concurrency fixture')on conflict(product_id)do nothing;rollback;`);assert.equal(after.code,0);assert.equal(await hash(),before);
+const report={passed:3,checks:['hold writer blocked behind independent checkout-style product lock','lock released on transaction rollback','hold records unchanged'],independentConnections:true};await writeFile(new URL('docs/phase-5r-hold-concurrency.json',ROOT),JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report));

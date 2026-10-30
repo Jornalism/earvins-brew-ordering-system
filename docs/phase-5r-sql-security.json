@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "checks": [
+    "four exact identity holds",
+    "no browser hold insertion",
+    "no browser hold release",
+    "hold reasons private",
+    "anonymous holds hidden",
+    "archives/drafts hidden",
+    "legitimate public catalog visible",
+    "held sizes hidden",
+    "held sweetness hidden",
+    "held image paths hidden",
+    "held Storage objects hidden",
+    "Developer manages holds",
+    "Owner manages existing holds",
+    "Owner cannot read Developer drafts",
+    "Owner cannot release or change holds",
+    "Owner edits existing held product",
+    "Owner can archive existing product",
+    "Owner can restore existing product",
+    "Owner may manage held image",
+    "existing JWT cannot bypass staff ban",
+    "existing JWT cannot bypass staff soft deletion",
+    "existing JWT cannot bypass role revocation",
+    "held fixture has original manifest provenance",
+    "incorrectly allowlisted hold excluded by real restricted catalog login"
+  ],
+  "error": null,
+  "passed": 24,
+  "sha": "c617adb101e1b090a1ee163d0f0ddb40710eb9db7b38605c1713d5888c4efe37",
+  "existingRecordsPreserved": true
+}

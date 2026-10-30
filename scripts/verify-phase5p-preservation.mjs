@@ -1,0 +1,15 @@
+import{readFile,writeFile}from'node:fs/promises';import assert from'node:assert/strict';import{guardLocal,adminSql,run,ROOT,q}from'./local-guest-db-tools.mjs';
+await guardLocal();const record=process.argv[2]==='--record',path=new URL('tmp/phase5p-preservation-before.json',ROOT);
+const baseline=record?{ids:JSON.parse(await adminSql('select jsonb_agg(id order by id)from public.products;'))}:JSON.parse(await readFile(path,'utf8'));
+const ids=baseline.ids.map(q).join(','),tables=['public.products','public.product_sizes','public.product_sweetness_options','public.product_images','public.categories','public.menu_sections','public.orders','public.order_items','public.order_item_customizations','public.order_status_history','public.order_refunds','public.daily_queue_counters','public.cafe_tables','public.user_roles','auth.users','auth.mfa_factors','local_ordering.products','local_ordering.catalog_import_plans','local_ordering.catalog_import_runs'];
+const hashes=JSON.parse(await adminSql('select jsonb_object_agg(n,v)from('+tables.map(t=>{
+ const filter=t==='public.products'?`where id in(${ids})`:['public.product_sizes','public.product_sweetness_options','public.product_images'].includes(t)?`where product_id in(${ids})`:'';
+ const value='to_jsonb(x)'+(t==='auth.users'?"-array['updated_at','last_sign_in_at']":t==='auth.mfa_factors'?"-array['updated_at','last_challenged_at']":'');
+ return `select '${t}'n,jsonb_build_object('count',count(*),'hash',md5(coalesce(string_agg((${value})::text,E'\\n'order by (${value})::text collate "C"),'')))v from ${t} x ${filter}`;
+}).join(' union all ')+')t;'));
+const storage=Object.fromEntries((await run('docker',['exec','supabase_storage_Earvins-Brew-Website','sh','-c','cd /mnt && find . -type f -print0 | sort -z | xargs -0 sha256sum'])).trim().split('\n').filter(Boolean).map(line=>[line.slice(66),line.slice(0,64)]));
+if(record){assert.equal(baseline.ids.length,143);await writeFile(path,JSON.stringify({...baseline,hashes,storage},null,2));console.log(JSON.stringify({baselineRecorded:true,products:143,protectedTables:tables.length}));}
+else{
+ assert.deepEqual(hashes,baseline.hashes,'Original protected rows changed');for(const [path,hash]of Object.entries(baseline.storage))assert.equal(storage[path],hash,'Original Storage bytes changed');
+ const report={success:true,existingProductsPreserved:baseline.ids.length,protectedTables:tables.length,originalStorageFilesPreserved:Object.keys(baseline.storage).length,counts:JSON.parse(await adminSql("select jsonb_build_object('products',(select count(*)from public.products),'images',(select count(*)from public.product_images),'drafts',(select count(*)from public.products where catalog_publication_state='draft'),'orders',(select count(*)from public.orders),'tables',(select count(*)from public.cafe_tables),'registered',(select count(*)from local_ordering.products));"))};await writeFile(new URL('docs/phase-5p-preservation.json',ROOT),JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report));
+}

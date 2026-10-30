@@ -1,0 +1,9 @@
+{
+  "passed": 3,
+  "independentConnections": true,
+  "importBlocksEditor": true,
+  "editorBlocksImport": true,
+  "rollbackPreserved": true,
+  "preservedTables": 56,
+  "actualImports": 0
+}

@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "passed": 19,
+  "checks": [
+    "wrong typed name rejected",
+    "stale removal rejected",
+    "direct Developer DELETE cannot bypass confirmation",
+    "browser cannot forge deletion audit",
+    "Developer MFA removes confirmed unused section",
+    "deletion audit records actor and exact section",
+    "deleted section ID cannot be reused",
+    "product without image bytes still blocks section removal",
+    "archived product blocks section removal",
+    "retained audit reference blocks removal",
+    "Owner/Admin removal RPC denied",
+    "AAL1 Developer removal denied",
+    "existing JWT banned Developer denied",
+    "existing JWT deleted Developer denied",
+    "existing JWT revoked role denied",
+    "anonymous removal denied",
+    "audit RLS enabled",
+    "browser audit writes denied",
+    "product permanent deletion remains denied"
+  ],
+  "error": null,
+  "sha": "42824f98e80c6ccc6b6f5d03b8bd2dd8d5821a852550fa4e1626cf561e11fbc0",
+  "protectedTables": 57,
+  "rollbackPreserved": true
+}

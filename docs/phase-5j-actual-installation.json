@@ -1,0 +1,14 @@
+{
+  "catalogCommitted": true,
+  "imagesVerified": 88,
+  "idempotentRetry": true,
+  "counts": {
+    "update": 76,
+    "create": 12,
+    "archive": 28,
+    "hold": 4
+  },
+  "reviewHolds": 30,
+  "productionPricesApproved": false,
+  "completedAt": "2026-10-18T09:41:06.689Z"
+}

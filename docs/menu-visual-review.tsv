@@ -1,0 +1,98 @@
+review_ids	slug	proposed_name	proposed_category	visual_observation_and_review_notes
+P001	bacon-cheese-croissant	Bacon and Cheese Croissant	Sandwiches	Filled croissant with bacon-like strips and melted cheese; flavor/name based on filename, ingredients not certified.
+P002	banana-bread-chocolate-chips	Banana Bread with Chocolate Chips	Pastries	Loaf slice with visible dark chips; banana identity based on filename.
+P003	banana-bread	Banana Bread	Pastries	Plain loaf slice; exact recipe not visible.
+P004	banana-muffin	Banana Muffin	Pastries	Brown muffin; exact same source pixels also named walnut muffin.png. Do not create a second Walnut Muffin from that duplicate; flavor requires confirmation.
+P005	banana-walnut-muffin	Banana Walnut Muffin	Pastries	Muffin with visible nut-like pieces; filename names banana/walnut. Distinct photo from P004; whether separate recipe needs review.
+P006	banana-walnut-waffle	Banana Walnut Waffle	Pastries	Waffle with banana slices, nut-like topping and syrup; filename typo banna preserved in source path.
+P007	bibingka	Bibingka	Pastries	Round baked cake in liner with pale sliced topping; two byte-identical source copies, not two products.
+P008	biscoff-cookie	Biscoff Cookie	Pastries	Cookie topped with Lotus biscuit; price and size not printed.
+P009	biscoff-milk	Biscoff Milk	Non-coffee	Cream-colored drink with whipped topping/biscuit. Filename says mik, not milk; corrected display spelling is a proposal. Coffee content cannot be established from appearance.
+P010	biscoff-waffle	Biscoff Waffle	Pastries	Waffle with biscuit crumbs and Lotus biscuit.
+P011	blueberry-muffin	Blueberry Muffin	Pastries	Muffin with visible dark berries; design screenshot names Blueberry Muffin.
+P012	blueberry-yogurt-frost	Blueberry Yogurt Frost	Non-coffee	Purple blended-looking drink with berries/cream; yogurt and flavor based on filename.
+P013	butter-croissant	Butter Croissant	Pastries	Plain croissant; design says Croissant. Butter recipe and exact naming need confirmation.
+P014	caramel-waffle	Caramel Waffle	Pastries	Waffle with brown syrup/topping; caramel identity from filename.
+P015	cheese-roll	Cheese Roll	Pastries	Sugar-dusted roll; cheese filling not visually verifiable.
+P016	chocolate-chip-muffin	Chocolate Chip Muffin	Pastries	Muffin with visible chocolate-like chips; exact name from filename.
+P017	chocolate-muffin	Chocolate Muffin	Pastries	Dark muffin. Admin screenshot names Chocolate Muffin; keep separate from Double Choco Muffin pending recipe confirmation.
+P018	chocolate-chip-cookie	Chocolate Chip Cookie	Pastries	Cookies with dark chocolate-like chips.
+P019	chocolate-chip-waffle	Chocolate Chip Waffle	Pastries	Waffle with chips and chocolate-colored drizzle.
+P020	cinnamon-roll	Cinnamon Roll	Pastries	Iced spiral roll; flavor from filename.
+P021	clubhouse-sandwich	Clubhouse Sandwich	Sandwiches	Layered toasted sandwich with greens/tomato/meat and side chips; do not infer ingredients beyond picture.
+P022	cold-brew	Cold Brew	Coffee	Iced tan drink; brewing method and milk content are not visually established. Filename does not identify black versus milk version.
+P023	cookie-a-la-mode	Cookie a la Mode	Pastries	Large cookie topped with ice cream-like scoop and chocolate drizzle; serving recipe requires confirmation.
+P024	cookies-cream-croffle	Cookies and Cream Croffle	Pastries	QUARANTINE: filename says croffle but photo depicts an iced coffee drink, not a waffle/croffle. No usable product image assigned; candidate itself requires confirmation.
+P025	cookies-cream-frost	Cookies and Cream Frost	Non-coffee	Pale blended-looking drink with dark crumbs and cream.
+P026	cucumber-soda	Cucumber Soda	Non-coffee	Green iced drink with cucumber slices; carbonation not certified by photo.
+P027	dark-mocha-frost	Dark Mocha Frost	Coffee	Dark blended-looking drink with whipped topping and drizzle. Coffee category inferred from mocha name, not ingredient proof.
+P028,P029	double-chocolate-cookie	Double Chocolate Cookie	Pastries	Two distinct photos of chocolate cookies; P029 filename explicitly says update image. Group as one proposed product; do not create separate update product.
+P030	double-chocolate-muffin	Double Chocolate Muffin	Pastries	Dark muffin with dark chips; separate from P017 until recipe/name confirmed.
+P031,P032	dubai-brownie	Dubai Brownie	Pastries	Two chocolate-topped brownie-like slices with green filling; filenames dubai brownies / dubai chococate brownies are likely alternate assets, not separate recipes.
+P033	ensaymada	Ensaymada	Pastries	Round bun with pale grated topping; name from filename.
+P034,P111	hot-cappuccino	Hot Cappuccino	Coffee	Hot paper-cup drink with foam/dusting. Untitled design.png visually resembles same cup but is not independently named; tentative asset group, owner confirmation required.
+P035	green-apple-soda	Green Apple Soda	Non-coffee	Green iced drink; flavor from filename, no fruit label.
+P036	grilled-cheese	Grilled Cheese	Sandwiches	Toasted triangular sandwich with melted cheese-like filling.
+P037	grilled-ham-cheese	Grilled Ham and Cheese	Sandwiches	Toasted sandwich with pale meat and cheese; design calls Ham Sandwich, demo calls Ham & Cheese Sandwich. Exact identity/recipe needs approval.
+P038	ham-cheese-croissant	Ham and Cheese Croissant	Sandwiches	Croissant with pale pink filling and melted cheese-like topping.
+P039	hazelnut-latte	Hazelnut Latte	Coffee	Paper-cup hot drink with drizzle; hot serving is visually suggested, hazelnut flavor based on filename. Do not infer size.
+P040,P041	hot-americano	Hot Americano	Coffee	Two alternate hot black-drink cup photos; same proposed product, no recipe evidence beyond filenames.
+P042	hot-caramel-macchiato	Hot Caramel Macchiato	Coffee	Hot cup with caramel-colored crosshatch drizzle.
+P043	hot-dark-mocha	Hot Dark Mocha	Coffee	Hot cup with dark crosshatch drizzle; flavor/name from filename.
+P044	hot-latte	Hot Latte	Coffee	Hot cup with latte-art heart.
+P045	hot-sea-salt-latte	Hot Sea Salt Latte	Coffee	Hot cup with caramel-colored drizzle; cannot visually establish sea salt ingredient.
+P046	hot-spanish-latte	Hot Spanish Latte	Coffee	Hot cup with pale foam and fine dusting; exact recipe not visible.
+P047	hot-vietnamese-latte	Hot Vietnamese Latte	Coffee	Hot cup with dark dusting; distinct serving from iced Vietnamese candidate.
+P048	hot-white-mocha	Hot White Mocha	Coffee	Hot cup with white drizzle; exact recipe from filename only.
+P049,P050,P051	iced-americano	Iced Americano	Coffee	Three alternate dark iced drink photos. Not three products.
+P052,P053,P054	iced-biscoff-latte	Iced Biscoff Latte	Coffee	Three alternate latte photos; toppings differ substantially (biscuit/whipped cream/none). Verify current standard presentation before selecting primary asset.
+P055	blended-coffee-jelly	Blended Coffee Jelly	Coffee	Blended-looking drink with whipped topping and dark cubes at base. Keep distinct from unblended P060 pending recipe approval.
+P056,P057	iced-cappuccino	Iced Cappuccino	Coffee	Two cup photos with different foam/presentation; proposed one product, standard presentation requires review.
+P058,P059	iced-caramel-macchiato	Iced Caramel Macchiato	Coffee	Two presentation variants of iced milky drink with caramel-colored drizzle; duplicate-copy filenames also exist for P058.
+P060	iced-coffee-jelly	Iced Coffee Jelly	Coffee	Iced drink with dark cubes at base and no whipped topping; separate from blended candidate until confirmed.
+P061,P062	iced-dark-mocha	Iced Dark Mocha	Coffee	Two photos, one with whipped cream and one without. Do not invent a paid topping option.
+P063	iced-hazelnut-latte	Iced Hazelnut Latte	Coffee	Tan iced drink; hazelnut flavor from filename only.
+P064,P065	iced-latte	Iced Latte	Coffee	Two latte photos; name also exists in admin design history and demo. No independent price/size text in photos.
+P066	iced-matcha	Iced Matcha	Non-coffee	Green/milk layered iced drink; design calls Iced Matcha, filename says latte. Naming difference recorded, not silently resolved.
+P067,P068,P069	iced-nutella-latte	Iced Nutella Latte	Coffee	Three chocolate-streaked latte photos; Nutella ingredient not verifiable visually.
+P070	iced-sea-salt-latte	Iced Sea Salt Latte	Coffee	Iced tan drink; identical duplicate copy exists. Sea salt flavor from filename only.
+P071	iced-spanish-latte	Iced Spanish Latte	Coffee	Iced pale latte; exact recipe/name from filename.
+P072	vanilla-cold-brew	Vanilla Cold Brew	Coffee	Iced dark coffee with pale layer and vanilla illustration; brewing method/size not established.
+P073	vietnamese-coffee	Vietnamese Coffee	Coffee	Iced milk/coffee layered drink. Filename says iced vietnamese latte; screenshot says Vietnamese Coffee. Link to demo is a proposal, not proof of matching recipe.
+P074,P075	iced-white-mocha	Iced White Mocha	Coffee	Two photos, one whipped-topped and one not; do not create topping surcharge/customization without source.
+P076	java-chip-frost	Java Chip Frost	Coffee	Pale blended-looking drink with dark chips. Java coffee category is inferred from name; confirm ingredients.
+P077	lemon-soda	Lemon Fruit Soda	Non-coffee	Pale yellow iced drink; flavor from filename.
+P078	lychee-soda	Lychee Soda	Non-coffee	Pink/clear iced drink with pale round pieces; recipe from filename.
+P079	mango-soda	Mango Soda	Non-coffee	Orange iced drink; flavor from filename.
+P080	matcha-cake	Matcha Cake	Pastries	Green-dusted layered cake slice; exact portion/recipe unknown.
+P081	matcha-cookie	Matcha Cookie	Pastries	Green cookie with pale chunks; exact name based on filename, not printed text.
+P082	matcha-egg-creme	Matcha Egg Creme	Non-coffee	Green drink with browned custard-like top. Egg content is filename-based; do not assert allergens or recipe.
+P083	matcha-frost	Matcha Frost	Non-coffee	Green blended-looking drink with cream and green dusting.
+P084	hot-matcha-latte	Matcha Latte	Non-coffee	Hot cup with green dusting; hot serving inferred from cup, no selectable hot/iced option implied.
+P085	milo-dinosaur	Milo Dinosaur	Non-coffee	Chocolate-colored iced drink with powder mound; brand/flavor from filename.
+P086	mixed-berries-yogurt-frost	Mixed Berries Yogurt Frost	Non-coffee	Purple blended-looking drink with berries/cream; yogurt/flavor from filename.
+P087,P088	nutella-cookie	Nutella Cookie	Pastries	Same-looking stacked cookies with chocolate drizzle in JPEG and PNG; proposed one product, not size variants.
+P089	nutella-waffle	Nutella Waffle	Pastries	Waffle with chopped topping and chocolate drizzle; ingredient brand based on filename.
+P090	nutty-choco-frost	Nutty Choco Frost	Non-coffee	Blended-looking drink with cream/drizzle and nut-like pieces; coffee content unknown, category provisional.
+P091	pain-au-chocolat	Pain au Chocolat	Pastries	Chocolate-filled-looking laminated pastry; recipe/portion unknown.
+P092	peach-mango-soda	Peach Mango Soda	Non-coffee	Orange iced drink; distinguish from Mango Soda by filename only, confirm recipe.
+P093	pistachio-cookie	Pistachio Cookie	Pastries	Cookies topped with green nuts; filename misspelling pisctachio normalized only as proposal.
+P094	pistachio-cake	Pistachio Cake	Pastries	Layered cake slice with green nuts and drizzle; exact recipe/portion unknown.
+P095	pistachio-croffle	Pistachio Croffle	Pastries	Triangular waffle/croffle-like pastry with nuts and scoop/topping. No paid add-on inferred.
+P096	blueberry-soda	Blueberry Soda	Non-coffee	Purple iced drink; berry flavor only filename-based.
+P097,P099	red-velvet-muffin	Red Velvet Muffin	Pastries	P097 is red muffin. P099 filename says red velvet but photo appears dark berry muffin: QUARANTINE P099 as potential mislabeled image; tentative group needs owner confirmation.
+P098	red-velvet-cookie	Red Velvet Cookie	Pastries	Red cookies with pale chunks; flavor from filename.
+P100	smores-cookie	S'mores Cookie	Pastries	Cookie with pale toasted-looking pieces and dark chips; exact name/recipe from filename.
+P101	strawberries-cream-frost	Strawberries and Cream Frost	Non-coffee	Pink blended-looking drink with cream and red topping.
+P102	strawberry-matcha	Strawberry and Matcha	Non-coffee	Green and pink layered iced drink; optional milk/extra flavors not established.
+P103	strawberry-soda	Strawberry Soda	Non-coffee	Red iced drink; flavor based on filename.
+P104	strawberry-muffin	Strawberry Muffin	Pastries	Pink/pale muffin with red pieces. Filename only strawberry.png does not print product type; muffin inferred visually, flavor needs confirmation.
+P105	sugar-waffle	Sugar Waffle	Pastries	Plain sugar-dusted waffle; exact serving/size unknown.
+P106	tuna-croissant	Tuna Croissant	Sandwiches	Filled croissant with pale salad-like filling; tuna ingredient inferred only from filename.
+P107	tuna-sandwich	Tuna Sandwich	Sandwiches	Toasted sandwich with pale salad-like filling and green/tomato garnish; matches demo identity proposal.
+P108	ube-latte	Ube Latte	Non-coffee	Purple milky drink with cream-like top. Latte does not prove espresso; coffee content and difference from Ube Milk unresolved.
+P109	ube-milk	Ube Milk	Non-coffee	Purple milky drink; size, sweetness and Sold Out state not printed. Keep separate from Ube Latte pending confirmation.
+P110	ube-white-chocolate-cookie	Ube White Chocolate Cookie	Pastries	Purple cookie with pale chunks; cookie type inferred visually, filename only ube white choco.
+P112	vietnamese-coconut-latte	Vietnamese Coconut Latte	Coffee	Iced dark/white layered drink; coconut recipe from filename.
+P113	vietnamese-egg-coffee	Vietnamese Egg Coffee	Coffee	Iced coffee with browned custard-like top; egg content based on filename, not certified ingredient list.
+P114	white-chocolate-cookie	White Chocolate Cookie	Pastries	Pale cookies with white chunks; recipe/name from filename.

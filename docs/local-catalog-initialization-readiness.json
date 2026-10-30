@@ -1,0 +1,31 @@
+{
+  "phase": "4B.6",
+  "validatedDateAsiaManila": "2026-10-16",
+  "localOnly": true,
+  "securityPassed": true,
+  "manifestSha256": "a33a3dd88a676905fd7f96a2da9572bf719ca36c1851d9832f8455b00d11182e",
+  "migrationSha256": "228710ae52fb139c2a38911cd29cec1b17e37b7900155e01642277a99b39a2c1",
+  "checks": {
+    "isolatedSqlSchemaAndApproval": "passed",
+    "actualRollbackOnlyPriceApproval": "passed",
+    "restrictedLoginPassed": 33,
+    "supabaseIntegrationPassed": 49,
+    "httpIntegrationPassed": 31,
+    "catalogChecksPassed": 12,
+    "initializerRuleScenariosPassed": 11,
+    "lint": "passed",
+    "typecheck": "passed",
+    "productionBuild": "passed"
+  },
+  "reviewedPlan": {
+    "categories": 7,
+    "products": 108,
+    "tables": 8,
+    "primaryImages": 108,
+    "basePrice": 1,
+    "priceApproved": false,
+    "testPlaceholder": true,
+    "available": false
+  },
+  "uploadCleanup": "Ordinary developer MFA uploads only. Revoke role and refresh sessions; ban uploader and retain inert Auth ownership row while images remain. No signed uploads, object overwrites or direct Storage metadata changes."
+}

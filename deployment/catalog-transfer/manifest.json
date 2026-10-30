@@ -1,0 +1,4957 @@
+{
+  "schemaVersion": 1,
+  "projectRef": "yzcyhxokibfyprpbkrkv",
+  "executionApproved": false,
+  "source": "LOCAL catalog; Facebook price provenance supplied by owner, NOT production price approval",
+  "sourceFingerprint": {
+    "images": "257a32552a154b545025ed8103360af8",
+    "orders": "ff1c2f3e0c321c76ba69c12e22acb24a",
+    "queues": "e979e554b562becd3970a592f6140588",
+    "tables": "7b767e7c29c934e13e288d693d66ab75",
+    "products": "8cd85e951cd016fb812cbb6f608006a4",
+    "orderCount": 4
+  },
+  "categories": [
+    {
+      "id": "a2e7e6f2-ed32-5bf5-8e7a-1243e9397910",
+      "slug": "coffee",
+      "name": "Coffee",
+      "sort_order": 0,
+      "is_active": true
+    },
+    {
+      "id": "22ea3c8b-0f9b-57f0-9c13-a507938e4bcb",
+      "slug": "non-coffee",
+      "name": "Non-coffee",
+      "sort_order": 1,
+      "is_active": true
+    },
+    {
+      "id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+      "slug": "pastries",
+      "name": "Pastries",
+      "sort_order": 2,
+      "is_active": true
+    },
+    {
+      "id": "f20e9cee-4747-5673-b382-8e158f7bbdcb",
+      "slug": "sandwiches",
+      "name": "Sandwiches",
+      "sort_order": 3,
+      "is_active": true
+    },
+    {
+      "id": "eb200d8d-97dd-53c0-ab3c-9798edcf10b2",
+      "slug": "pasta",
+      "name": "Pasta",
+      "sort_order": 4,
+      "is_active": true
+    },
+    {
+      "id": "96aceed7-7d13-57d0-bdb0-2f3b83c474cb",
+      "slug": "meals",
+      "name": "Meals",
+      "sort_order": 5,
+      "is_active": true
+    },
+    {
+      "id": "3e8a8db0-1203-50df-95de-2efd3dfe071b",
+      "slug": "add-ons",
+      "name": "Add-ons",
+      "sort_order": 6,
+      "is_active": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "eb100010-0000-5000-8000-000000000001",
+      "name": "Pasta",
+      "is_active": true,
+      "sort_order": 0
+    },
+    {
+      "id": "eb100010-0000-5000-8000-000000000002",
+      "name": "Cakes",
+      "is_active": true,
+      "sort_order": 1
+    },
+    {
+      "id": "eb100010-0000-5000-8000-000000000003",
+      "name": "Croissants / Sandwiches",
+      "is_active": true,
+      "sort_order": 2
+    },
+    {
+      "id": "eb100010-0000-5000-8000-000000000004",
+      "name": "Belgian Waffle",
+      "is_active": true,
+      "sort_order": 3
+    },
+    {
+      "id": "eb100010-0000-5000-8000-000000000005",
+      "name": "Pastries / Cookies",
+      "is_active": true,
+      "sort_order": 4
+    },
+    {
+      "id": "eb100010-0000-5000-8000-000000000006",
+      "name": "Egg Creme Series",
+      "is_active": true,
+      "sort_order": 5
+    },
+    {
+      "id": "eb100010-0000-5000-8000-000000000007",
+      "name": "Seasonal Drinks",
+      "is_active": true,
+      "sort_order": 6
+    },
+    {
+      "id": "eb100010-0000-5000-8000-000000000008",
+      "name": "Fruit Soda",
+      "is_active": true,
+      "sort_order": 7
+    },
+    {
+      "id": "eb100010-0000-5000-8000-000000000009",
+      "name": "Ice Blended",
+      "is_active": true,
+      "sort_order": 8
+    },
+    {
+      "id": "eb100010-0000-5000-8000-000000000010",
+      "name": "Non-Coffee",
+      "is_active": true,
+      "sort_order": 9
+    },
+    {
+      "id": "eb100010-0000-5000-8000-000000000011",
+      "name": "Iced Coffee",
+      "is_active": true,
+      "sort_order": 10
+    },
+    {
+      "id": "eb100010-0000-5000-8000-000000000012",
+      "name": "Hot Coffee",
+      "is_active": true,
+      "sort_order": 11
+    },
+    {
+      "id": "eb100010-0000-5000-8000-000000000013",
+      "name": "Signature Coffee",
+      "is_active": true,
+      "sort_order": 12
+    },
+    {
+      "id": "eb100010-0000-5000-8000-000000000014",
+      "name": "Meals",
+      "is_active": true,
+      "sort_order": 13
+    },
+    {
+      "id": "eb100010-0000-5000-8000-000000000015",
+      "name": "Croffles",
+      "is_active": true,
+      "sort_order": 14
+    },
+    {
+      "id": "eb100010-0000-5000-8000-000000000016",
+      "name": "Nachos",
+      "is_active": true,
+      "sort_order": 15
+    }
+  ],
+  "excludedArchived": [
+    {
+      "id": "0929be57-0394-5eff-9758-945c5ceb89a3",
+      "name": "Chocolate Chip Muffin"
+    },
+    {
+      "id": "0a995bc3-5333-52b0-9847-ee68d19a9900",
+      "name": "Double Chocolate Muffin"
+    },
+    {
+      "id": "0b3b5495-67c9-5efd-8acd-c786c22db91f",
+      "name": "Dubai Brownie — photo P032 (presentation review)"
+    },
+    {
+      "id": "0b4aa158-903e-5150-a37f-93a7329439eb",
+      "name": "Pistachio Cake"
+    },
+    {
+      "id": "0d41054d-578b-5991-9b59-c1b3e513d9ac",
+      "name": "Grilled Ham and Cheese"
+    },
+    {
+      "id": "22b57b4c-87d6-5fa7-8290-36b3bfc9a595",
+      "name": "Cucumber Soda"
+    },
+    {
+      "id": "2ce223e8-a92a-4e4e-a09a-55e0210b8ebb",
+      "name": "LOCAL QA Draft — Phase 5R (not for sale)"
+    },
+    {
+      "id": "33bb11eb-2728-5df2-8149-1534fd0988ae",
+      "name": "Banana Bread"
+    },
+    {
+      "id": "36d61296-a258-51ae-a891-0993618ee3fa",
+      "name": "Red Velvet Muffin — identity review"
+    },
+    {
+      "id": "37723044-a5b6-5f22-b024-66ebe13ad567",
+      "name": "Blueberry Muffin"
+    },
+    {
+      "id": "3a33799e-bb40-5da8-9340-91daeaa3d91d",
+      "name": "Strawberry Muffin"
+    },
+    {
+      "id": "3c800bba-6e18-52ef-a796-5a7719842954",
+      "name": "Chocolate Chip Cookie"
+    },
+    {
+      "id": "424209d6-4699-5aaf-8d0e-7b99a1bafc47",
+      "name": "Iced Nutella Latte — photo P069 (presentation review)"
+    },
+    {
+      "id": "49ff108d-dd14-5657-b93e-3e4b171c13c2",
+      "name": "Iced Biscoff Latte — photo P054 (presentation review)"
+    },
+    {
+      "id": "574bfb9c-911f-5e7d-b4ea-5c5354275414",
+      "name": "Iced Dark Mocha — photo P061 (presentation review)"
+    },
+    {
+      "id": "5ee77d20-7307-597a-885b-2db339bcecd4",
+      "name": "Banana Walnut Muffin"
+    },
+    {
+      "id": "64a2c83c-c3d1-5f19-9303-765b3a24893b",
+      "name": "Iced Coffee Jelly"
+    },
+    {
+      "id": "6616d2ae-a2f1-535f-866b-dda62ec05bbf",
+      "name": "Blended Coffee Jelly"
+    },
+    {
+      "id": "69c4bb5a-2e35-56b3-a268-6d4c25fbbbdb",
+      "name": "Iced Caramel Macchiato — photo P059 (presentation review)"
+    },
+    {
+      "id": "6d978e25-dd49-5c93-8d54-0170508efc95",
+      "name": "Vietnamese Coconut Latte"
+    },
+    {
+      "id": "8ea0d2fd-a7ac-4248-bf84-a815f4fffbb5",
+      "name": "LOCAL QA Draft — Phase 5P (not for sale)"
+    },
+    {
+      "id": "90d3af9f-720c-5ee7-9cec-aad3026d5562",
+      "name": "Double Chocolate Cookie — photo P028 (presentation review)"
+    },
+    {
+      "id": "99fe8426-0b70-579f-a482-cd2b190de4b8",
+      "name": "Cold Brew"
+    },
+    {
+      "id": "a07f59be-3816-5e02-9a84-78281b65f684",
+      "name": "Matcha Cake"
+    },
+    {
+      "id": "a6eabe0b-ab0c-5f2f-ab7c-6c50406d5001",
+      "name": "Iced Nutella Latte"
+    },
+    {
+      "id": "aa1f211c-bff5-5db5-9ee5-de429ab71c67",
+      "name": "Grilled Cheese"
+    },
+    {
+      "id": "b326f8cf-ed43-51a8-81f0-61c6fa34e0d7",
+      "name": "Red Muffin"
+    },
+    {
+      "id": "be3e0d03-8381-5e6a-9d8b-5abe6d97bae5",
+      "name": "Iced Latte"
+    },
+    {
+      "id": "c36ac7f1-d6f3-5cb6-b7d4-0040fb08f4db",
+      "name": "Iced Cappuccino — photo P057 (presentation review)"
+    },
+    {
+      "id": "dc396669-5c7f-5214-bd37-3d86f2633e17",
+      "name": "Double Chocolate Cookie — photo P029 (presentation review)"
+    },
+    {
+      "id": "e887c173-01c8-5d37-8ee8-83770c8fec24",
+      "name": "nameless"
+    },
+    {
+      "id": "f49106e3-72b7-50bd-b7a0-92d6499a8c45",
+      "name": "Iced Biscoff Latte"
+    },
+    {
+      "id": "f97f3a78-b39e-531c-9f5e-2c5b2ff768b6",
+      "name": "Dubai Brownie — photo P031 (presentation review)"
+    }
+  ],
+  "products": [
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:44:41.71174+00:00",
+        "basePrice": "120.00",
+        "placeholder": false,
+        "availability": true
+      },
+      "product": {
+        "id": "00b3c178-8f3b-5574-8587-f7ef2dcc9eae",
+        "slug": "menu-strawberry-croffle",
+        "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000015",
+        "name": "Strawberry Croffle",
+        "description": "",
+        "base_price": "120.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": false
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "b07e4d4a-410f-4eaa-a29b-d3ced0bf73be",
+        "alt_text": "Strawberry Croffle",
+        "product_id": "00b3c178-8f3b-5574-8587-f7ef2dcc9eae",
+        "storage_path": "products/00b3c178-8f3b-5574-8587-f7ef2dcc9eae/main.webp",
+        "bytes": 11288,
+        "sha256": "ef1450dfdd6fd69ee2b05e5128790a3690f369c6310ddd8d4a836d9066c3848e",
+        "width": 275,
+        "height": 275
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T05:20:40.088786+00:00",
+        "basePrice": "70.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "02900c7a-bfa7-54a0-952b-5a0eb78c3473",
+        "slug": "butter-croissant",
+        "category_id": "f20e9cee-4747-5673-b382-8e158f7bbdcb",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000003",
+        "name": "Butter Croissant",
+        "description": "Classic flaky croissant with rich buttery layers.",
+        "base_price": "70.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "866e3891-d206-41ea-bd99-5962a479e693",
+        "alt_text": "Butter Croissant",
+        "product_id": "02900c7a-bfa7-54a0-952b-5a0eb78c3473",
+        "storage_path": "products/02900c7a-bfa7-54a0-952b-5a0eb78c3473/main.webp",
+        "bytes": 49866,
+        "sha256": "ca582786b7b78d6f66d26940e48410ddf6d5c4d6b3d917eaa8542edfe7e40916",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:13:35.230537+00:00",
+        "basePrice": "75.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "0679f6ac-1c99-55eb-8f4e-3bf356fb527b",
+        "slug": "ube-white-chocolate-cookie",
+        "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000005",
+        "name": "Ube White Choco",
+        "description": "soft and chewy ube cookie filled with creamy white chocolate.",
+        "base_price": "75.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "8cf8aec7-8da9-45df-a9a0-6c0016f96e46",
+        "alt_text": "Ube White Choco",
+        "product_id": "0679f6ac-1c99-55eb-8f4e-3bf356fb527b",
+        "storage_path": "products/0679f6ac-1c99-55eb-8f4e-3bf356fb527b/main.webp",
+        "bytes": 90534,
+        "sha256": "d09f07ae7f2c047e8d16582bb9c5824fbf1b236e53e24c941bf9ec82732e40bb",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:56:50.889595+00:00",
+        "basePrice": "99.00",
+        "placeholder": false,
+        "availability": true
+      },
+      "product": {
+        "id": "06d829c4-6a65-54af-88c1-44efc4c51fc1",
+        "slug": "menu-tocino-egg",
+        "category_id": "96aceed7-7d13-57d0-bdb0-2f3b83c474cb",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000014",
+        "name": "Tocino & Egg",
+        "description": "",
+        "base_price": "99.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": false
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "e0ebcd0b-6791-42dc-980f-18077bed5a34",
+        "alt_text": "Tocino & Egg",
+        "product_id": "06d829c4-6a65-54af-88c1-44efc4c51fc1",
+        "storage_path": "products/06d829c4-6a65-54af-88c1-44efc4c51fc1/main.webp",
+        "bytes": 28832,
+        "sha256": "8284847aabeff7ab034324a75bbed9f5a672f7b6bb108ddf1d880677b25d2594",
+        "width": 410,
+        "height": 410
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:44:43.909242+00:00",
+        "basePrice": "110.00",
+        "placeholder": false,
+        "availability": true
+      },
+      "product": {
+        "id": "088704d3-5df5-5909-84be-1d808cc0048d",
+        "slug": "menu-matcha-croffle",
+        "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000015",
+        "name": "Matcha Croffle",
+        "description": "",
+        "base_price": "110.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": false
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "1f55f317-2da3-424c-950c-a0ea69f55d2a",
+        "alt_text": "Matcha Croffle",
+        "product_id": "088704d3-5df5-5909-84be-1d808cc0048d",
+        "storage_path": "products/088704d3-5df5-5909-84be-1d808cc0048d/main.webp",
+        "bytes": 12368,
+        "sha256": "61fd6196770f8693f06131f019b950237a0d542d84fb5da32dab8784edbafe4b",
+        "width": 270,
+        "height": 270
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-18T13:25:39.940263+00:00",
+        "basePrice": "100.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "0e1d57c4-7392-59d4-940e-6d55267222f2",
+        "slug": "hot-sea-salt-latte",
+        "category_id": "a2e7e6f2-ed32-5bf5-8e7a-1243e9397910",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000012",
+        "name": "Sea Salt Latte",
+        "description": "Creamy coffee topped with a light sea salt cream for sweet-salty balance.",
+        "base_price": "100.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "ede2a4ed-38a4-51fd-a5bd-41dd07bc0efa",
+          "label": "8oz",
+          "price": "100.00",
+          "is_active": true,
+          "product_id": "0e1d57c4-7392-59d4-940e-6d55267222f2",
+          "sort_order": 0
+        },
+        {
+          "id": "4af6d69a-e897-54a7-8ec2-61993a8ea98f",
+          "label": "12oz",
+          "price": "115.00",
+          "is_active": true,
+          "product_id": "0e1d57c4-7392-59d4-940e-6d55267222f2",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "da208484-961a-4496-b9ab-9764c59ca692",
+        "alt_text": "Sea Salt Latte",
+        "product_id": "0e1d57c4-7392-59d4-940e-6d55267222f2",
+        "storage_path": "products/0e1d57c4-7392-59d4-940e-6d55267222f2/main.webp",
+        "bytes": 53444,
+        "sha256": "db0fd1b24d24edec09198193eb3bd3efce5eb5091ee3cd6ca92957f4c64af953",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:26:16.178985+00:00",
+        "basePrice": "120.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "0f980f99-8c9b-532e-a5c6-aa319498297c",
+        "slug": "strawberries-cream-frost",
+        "category_id": "22ea3c8b-0f9b-57f0-9c13-a507938e4bcb",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000009",
+        "name": "Strawberries & Cream Frost",
+        "description": "Fruity soda blended with creamy strawberry flavor.",
+        "base_price": "120.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "e8004f50-747c-45dc-9d9a-12a6ea64c64c",
+          "label": "16oz",
+          "price": "120.00",
+          "is_active": true,
+          "product_id": "0f980f99-8c9b-532e-a5c6-aa319498297c",
+          "sort_order": 0
+        },
+        {
+          "id": "0c0c4638-2012-4011-aa1a-7618a4cc3107",
+          "label": "22oz",
+          "price": "140.00",
+          "is_active": true,
+          "product_id": "0f980f99-8c9b-532e-a5c6-aa319498297c",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "503cd3a8-f523-4db0-a7aa-c407118529ec",
+        "alt_text": "Strawberries & Cream Frost",
+        "product_id": "0f980f99-8c9b-532e-a5c6-aa319498297c",
+        "storage_path": "products/0f980f99-8c9b-532e-a5c6-aa319498297c/main.webp",
+        "bytes": 44232,
+        "sha256": "97752a2e0d8e922470187b61d65622719c8b3e3e970dbb43de4c7a3b130beaf4",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:10:59.320274+00:00",
+        "basePrice": "70.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "114eb57a-9616-53bf-b995-6081377e5b91",
+        "slug": "ensaymada",
+        "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000005",
+        "name": "Ensaymada",
+        "description": "Soft brioche topped with butter and sugar.",
+        "base_price": "70.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "f6d85b4a-7f77-428c-b32b-07367f43872f",
+        "alt_text": "Ensaymada",
+        "product_id": "114eb57a-9616-53bf-b995-6081377e5b91",
+        "storage_path": "products/114eb57a-9616-53bf-b995-6081377e5b91/main.webp",
+        "bytes": 66116,
+        "sha256": "0ddb18f79c227d1477d90a6f6110a0b222ae2461f26d02aaab19aba8cd11511f",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:56:47.158466+00:00",
+        "basePrice": "119.00",
+        "placeholder": false,
+        "availability": true
+      },
+      "product": {
+        "id": "16560a09-4900-5ac3-84d4-3730342de4c7",
+        "slug": "menu-sisig-egg",
+        "category_id": "96aceed7-7d13-57d0-bdb0-2f3b83c474cb",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000014",
+        "name": "Sisig & Egg",
+        "description": "",
+        "base_price": "119.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": false
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "4bc65de0-0d8e-446b-84d6-1a19402a6f9d",
+        "alt_text": "Sisig & Egg",
+        "product_id": "16560a09-4900-5ac3-84d4-3730342de4c7",
+        "storage_path": "products/16560a09-4900-5ac3-84d4-3730342de4c7/main.webp",
+        "bytes": 29296,
+        "sha256": "902bb82b72210b0843124a9098e0bd8a6643949abec07b6b9cc34fef7585c06b",
+        "width": 420,
+        "height": 420
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:11:49.66286+00:00",
+        "basePrice": "60.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "178b61b6-3d12-5ef1-b092-460fba6caf5e",
+        "slug": "white-chocolate-cookie",
+        "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000005",
+        "name": "White Choco Cookies",
+        "description": "Soft-baked cookie loaded with white chocolate chunks.",
+        "base_price": "60.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "f0453f92-00e1-4583-8900-db50167e3259",
+        "alt_text": "White Choco Cookies",
+        "product_id": "178b61b6-3d12-5ef1-b092-460fba6caf5e",
+        "storage_path": "products/178b61b6-3d12-5ef1-b092-460fba6caf5e/main.webp",
+        "bytes": 45406,
+        "sha256": "3b208c6830938ea49ac78d624c807b3d9430e7fc2ac2281b30bc3fe8f8e25361",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-18T13:25:38.112422+00:00",
+        "basePrice": "110.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "18210a0e-a90e-55cd-8c1e-34c7023fa652",
+        "slug": "caramel-waffle",
+        "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000004",
+        "name": "Caramel Waffle",
+        "description": "Warm waffle drizzled with sweet caramel sauce.",
+        "base_price": "110.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "527bc4ba-e046-482a-9cb0-0cebb5036e55",
+        "alt_text": "Caramel Waffle",
+        "product_id": "18210a0e-a90e-55cd-8c1e-34c7023fa652",
+        "storage_path": "products/18210a0e-a90e-55cd-8c1e-34c7023fa652/main.webp",
+        "bytes": 61662,
+        "sha256": "7708fbdfbdbd5f5ed850ff2f381bfe68f13191344dbf54822b3bfa44351a9cd5",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:26:13.975535+00:00",
+        "basePrice": "115.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "1a8c301c-3adc-587b-8b4a-c5c020e3b621",
+        "slug": "matcha-frost",
+        "category_id": "22ea3c8b-0f9b-57f0-9c13-a507938e4bcb",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000009",
+        "name": "Matcha Frost",
+        "description": "Refreshing lightly fizzy matcha-based drink.",
+        "base_price": "115.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "af9fdc75-bd8c-4b64-a2f0-d82400ad4c81",
+          "label": "16oz",
+          "price": "115.00",
+          "is_active": true,
+          "product_id": "1a8c301c-3adc-587b-8b4a-c5c020e3b621",
+          "sort_order": 0
+        },
+        {
+          "id": "acd2f5aa-977b-430e-b5ad-10a320f7f050",
+          "label": "22oz",
+          "price": "130.00",
+          "is_active": true,
+          "product_id": "1a8c301c-3adc-587b-8b4a-c5c020e3b621",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "129a053e-1d3f-45f7-9a10-9d77455a8eba",
+        "alt_text": "Matcha Frost",
+        "product_id": "1a8c301c-3adc-587b-8b4a-c5c020e3b621",
+        "storage_path": "products/1a8c301c-3adc-587b-8b4a-c5c020e3b621/main.webp",
+        "bytes": 46720,
+        "sha256": "25d9853cb09a6fad8fdf40ea34228cb52a3aa4e90b6930ce3c3179520b33d2e9",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-18T13:25:39.913613+00:00",
+        "basePrice": "100.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "1ac6dbaf-54f9-54b3-b8bb-258c3e36f152",
+        "slug": "hazelnut-latte",
+        "category_id": "a2e7e6f2-ed32-5bf5-8e7a-1243e9397910",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000012",
+        "name": "Hazelnut Latte",
+        "description": "Creamy latte infused with nutty hazelnut flavor.",
+        "base_price": "100.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "53e11366-7c3e-5de1-8f95-3fe8aa8edb86",
+          "label": "8oz",
+          "price": "100.00",
+          "is_active": true,
+          "product_id": "1ac6dbaf-54f9-54b3-b8bb-258c3e36f152",
+          "sort_order": 0
+        },
+        {
+          "id": "4a31763d-8458-5589-b29a-4061296eeebc",
+          "label": "12oz",
+          "price": "115.00",
+          "is_active": true,
+          "product_id": "1ac6dbaf-54f9-54b3-b8bb-258c3e36f152",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "f8eaf5a5-1317-4135-8866-b77aacc91fa5",
+        "alt_text": "Hazelnut Latte",
+        "product_id": "1ac6dbaf-54f9-54b3-b8bb-258c3e36f152",
+        "storage_path": "products/1ac6dbaf-54f9-54b3-b8bb-258c3e36f152/main.webp",
+        "bytes": 51686,
+        "sha256": "65413eea18af306629b071e777795a2896de99035f502aa18841710eab66fa5b",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:26:10.983329+00:00",
+        "basePrice": "120.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "1d7481c0-8506-5794-8277-feb064a42310",
+        "slug": "cookies-cream-frost",
+        "category_id": "22ea3c8b-0f9b-57f0-9c13-a507938e4bcb",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000009",
+        "name": "Cookies & Cream Frost",
+        "description": "SCreamy blended drink loaded with cookie goodness.",
+        "base_price": "120.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "a024f355-456e-4d88-9a4a-fc6527cbcc06",
+          "label": "16oz",
+          "price": "120.00",
+          "is_active": true,
+          "product_id": "1d7481c0-8506-5794-8277-feb064a42310",
+          "sort_order": 0
+        },
+        {
+          "id": "23ed71be-f453-443d-bc78-906a09e0273f",
+          "label": "22oz",
+          "price": "140.00",
+          "is_active": true,
+          "product_id": "1d7481c0-8506-5794-8277-feb064a42310",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "feece256-6d37-4845-ad44-eda9b81bca37",
+        "alt_text": "Cookies & Cream Frost",
+        "product_id": "1d7481c0-8506-5794-8277-feb064a42310",
+        "storage_path": "products/1d7481c0-8506-5794-8277-feb064a42310/main.webp",
+        "bytes": 55200,
+        "sha256": "4015c97b00f98d28d8c40692f7954c5c837c002e70b37a338f2db13f4ab2ceb1",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:31:42.520599+00:00",
+        "basePrice": "95.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "1ef7a313-d2b1-57f4-8d35-00a699b29dbb",
+        "slug": "vanilla-cold-brew",
+        "category_id": "a2e7e6f2-ed32-5bf5-8e7a-1243e9397910",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000011",
+        "name": "Cold Brew Hazelnut,Vanilla,Almond",
+        "description": "Slow-brewed coffee served cold with smooth flavor options.",
+        "base_price": "95.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "68148f92-0cf1-47c4-8bca-e67daf0acad5",
+          "label": "16oz",
+          "price": "95.00",
+          "is_active": true,
+          "product_id": "1ef7a313-d2b1-57f4-8d35-00a699b29dbb",
+          "sort_order": 0
+        },
+        {
+          "id": "7c0f56bf-aa18-403c-b9cf-aee4a44bce26",
+          "label": "22oz",
+          "price": "105.00",
+          "is_active": true,
+          "product_id": "1ef7a313-d2b1-57f4-8d35-00a699b29dbb",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "47c4d75c-20f1-47a4-b289-b3f372033f6a",
+        "alt_text": "Cold Brew",
+        "product_id": "1ef7a313-d2b1-57f4-8d35-00a699b29dbb",
+        "storage_path": "products/1ef7a313-d2b1-57f4-8d35-00a699b29dbb/main.webp",
+        "bytes": 61630,
+        "sha256": "385d674f5fb3e658d8b6f41d1fcfd73f4f2dad01d45f97a2f1c93cbf2905f2ae",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-18T13:25:39.079697+00:00",
+        "basePrice": "120.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "1f653470-df05-5fa4-90c3-b270c9487049",
+        "slug": "nutty-choco-frost",
+        "category_id": "22ea3c8b-0f9b-57f0-9c13-a507938e4bcb",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000009",
+        "name": "Nutty Choco Frost",
+        "description": "Chocolate blended drink with nutty flavor notes.",
+        "base_price": "120.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "8a826463-fcd2-4c56-b99d-9b3688f75f21",
+          "label": "16oz",
+          "price": "120.00",
+          "is_active": true,
+          "product_id": "1f653470-df05-5fa4-90c3-b270c9487049",
+          "sort_order": 0
+        },
+        {
+          "id": "d49fea5d-f610-49ac-ac7b-933ca78a7bd0",
+          "label": "22oz",
+          "price": "140.00",
+          "is_active": true,
+          "product_id": "1f653470-df05-5fa4-90c3-b270c9487049",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "246f4bd2-2573-4e22-922d-f5a9580853ab",
+        "alt_text": "Nutty Choco Frost",
+        "product_id": "1f653470-df05-5fa4-90c3-b270c9487049",
+        "storage_path": "products/1f653470-df05-5fa4-90c3-b270c9487049/main.webp",
+        "bytes": 53738,
+        "sha256": "cc971a034c387f67268d0552adaf989ce26a540fcedaf46b2ed75d98129a5e82",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:56:46.43545+00:00",
+        "basePrice": "119.00",
+        "placeholder": false,
+        "availability": true
+      },
+      "product": {
+        "id": "1ff9d393-e6cf-5e36-870b-7a54b03cc982",
+        "slug": "menu-sausage-meal",
+        "category_id": "96aceed7-7d13-57d0-bdb0-2f3b83c474cb",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000014",
+        "name": "Sausage Meal",
+        "description": "",
+        "base_price": "119.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": false
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "9710b2f9-dca2-4bca-9f6a-d93475ca7761",
+        "alt_text": "Sausage Meal",
+        "product_id": "1ff9d393-e6cf-5e36-870b-7a54b03cc982",
+        "storage_path": "products/1ff9d393-e6cf-5e36-870b-7a54b03cc982/main.webp",
+        "bytes": 69756,
+        "sha256": "08e0cb8f7816963294542910e3e696639e23e152f4676ac896ca78ab9b2af807",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:14:24.021105+00:00",
+        "basePrice": "75.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "21a8bd7a-fee7-591b-9cb7-8d0b6e2954f3",
+        "slug": "smores-cookie",
+        "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000005",
+        "name": "Smore’s Cookie",
+        "description": "soft and chewy cookie loaded with chocolate chips and gooey toasted marshmallows.",
+        "base_price": "75.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "a6ee64f1-90a5-456c-9254-57f2aa162a91",
+        "alt_text": "Smore’s Cookie",
+        "product_id": "21a8bd7a-fee7-591b-9cb7-8d0b6e2954f3",
+        "storage_path": "products/21a8bd7a-fee7-591b-9cb7-8d0b6e2954f3/main.webp",
+        "bytes": 93692,
+        "sha256": "2e38a8ef8d6fb36ade0d2b7e0e4abc9fbb52b164094ce7274cafb0042b862c48",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:56:45.71948+00:00",
+        "basePrice": "99.00",
+        "placeholder": false,
+        "availability": true
+      },
+      "product": {
+        "id": "22f3b7c0-46cb-5a3a-82e1-4ce9acbee003",
+        "slug": "menu-longganisa-egg",
+        "category_id": "96aceed7-7d13-57d0-bdb0-2f3b83c474cb",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000014",
+        "name": "Longganisa & Egg",
+        "description": "",
+        "base_price": "99.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": false
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "5069d2a6-ae9a-4d2f-abf0-9e08465ed937",
+        "alt_text": "Longganisa & Egg",
+        "product_id": "22f3b7c0-46cb-5a3a-82e1-4ce9acbee003",
+        "storage_path": "products/22f3b7c0-46cb-5a3a-82e1-4ce9acbee003/main.webp",
+        "bytes": 28618,
+        "sha256": "48e91441232962cd0f36e009a5d3c0e02f392f474316a36766b2d5275e4c40a8",
+        "width": 420,
+        "height": 420
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:44:47.183698+00:00",
+        "basePrice": "110.00",
+        "placeholder": false,
+        "availability": true
+      },
+      "product": {
+        "id": "2514a230-ad18-5384-8893-1e1594af57dc",
+        "slug": "menu-chocolate-croffle",
+        "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000015",
+        "name": "Chocolate Croffle",
+        "description": "",
+        "base_price": "110.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": false
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "07c6a98a-1075-447e-87ee-c9f81f6ab1cb",
+        "alt_text": "Chocolate Croffle",
+        "product_id": "2514a230-ad18-5384-8893-1e1594af57dc",
+        "storage_path": "products/2514a230-ad18-5384-8893-1e1594af57dc/main.webp",
+        "bytes": 9862,
+        "sha256": "5f9f0b5ceeec8808b6e46063b43f9abc7717baec15235d32d6e3a473351a6aff",
+        "width": 245,
+        "height": 245
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T09:29:23.614661+00:00",
+        "basePrice": "105.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "295c8234-5ad4-5661-b428-3a20c6152969",
+        "slug": "hot-americano",
+        "category_id": "a2e7e6f2-ed32-5bf5-8e7a-1243e9397910",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000012",
+        "name": "Americano",
+        "description": "SBold espresso diluted with hot water for a smooth, classic black coffee.",
+        "base_price": "105.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "7b5c8362-e6f2-5ec6-a8e7-5a073c036b5e",
+          "label": "8oz",
+          "price": "105.00",
+          "is_active": true,
+          "product_id": "295c8234-5ad4-5661-b428-3a20c6152969",
+          "sort_order": 0
+        },
+        {
+          "id": "d927f11b-5757-5afd-9821-1fd3d6c0d66a",
+          "label": "12oz",
+          "price": "120.00",
+          "is_active": true,
+          "product_id": "295c8234-5ad4-5661-b428-3a20c6152969",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "f4047d4a-9e1a-4d71-922e-f2f967b1f365",
+        "alt_text": "Americano",
+        "product_id": "295c8234-5ad4-5661-b428-3a20c6152969",
+        "storage_path": "products/295c8234-5ad4-5661-b428-3a20c6152969/main.webp",
+        "bytes": 43778,
+        "sha256": "6a764184f0214e3299de2033edb0a7518ae3ff492b6e983f8bd3b7afc879a4a6",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:34:55.001508+00:00",
+        "basePrice": "115.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "2ae30bc6-9ab6-52e3-bdc4-8c96b7f947d8",
+        "slug": "vietnamese-coffee",
+        "category_id": "a2e7e6f2-ed32-5bf5-8e7a-1243e9397910",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000011",
+        "name": "Iced Vietnamese Latte",
+        "description": "Strong iced coffee with sweet condensed milk.",
+        "base_price": "115.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "dbb389ff-8fdf-4442-aefb-0fd71e29db6f",
+          "label": "16oz",
+          "price": "115.00",
+          "is_active": true,
+          "product_id": "2ae30bc6-9ab6-52e3-bdc4-8c96b7f947d8",
+          "sort_order": 0
+        },
+        {
+          "id": "b670a21d-bea5-490d-bd6f-d168241acef2",
+          "label": "22oz",
+          "price": "130.00",
+          "is_active": true,
+          "product_id": "2ae30bc6-9ab6-52e3-bdc4-8c96b7f947d8",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "15aad79d-77bf-475c-9401-9b6fdbcdc8ba",
+        "alt_text": "Iced Vietnamese Latte",
+        "product_id": "2ae30bc6-9ab6-52e3-bdc4-8c96b7f947d8",
+        "storage_path": "products/2ae30bc6-9ab6-52e3-bdc4-8c96b7f947d8/main.webp",
+        "bytes": 35968,
+        "sha256": "0a57d7fd1a051e06867e9464ada8ff40427608fee6a7ec6f1730ca51498c80a6",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:26:11.709135+00:00",
+        "basePrice": "120.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "2f47df16-bfb4-50b9-8668-d57fcc7ba5cc",
+        "slug": "dark-mocha-frost",
+        "category_id": "a2e7e6f2-ed32-5bf5-8e7a-1243e9397910",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000009",
+        "name": "Dark Mocha Frost",
+        "description": "Blended iced dark chocolate coffee, rich and refreshing.",
+        "base_price": "120.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "f74e1b6c-caee-4b55-b4c8-96ed12e74cc1",
+          "label": "16oz",
+          "price": "120.00",
+          "is_active": true,
+          "product_id": "2f47df16-bfb4-50b9-8668-d57fcc7ba5cc",
+          "sort_order": 0
+        },
+        {
+          "id": "61706c9b-2861-42f0-9d62-3de12c92b11e",
+          "label": "22oz",
+          "price": "140.00",
+          "is_active": true,
+          "product_id": "2f47df16-bfb4-50b9-8668-d57fcc7ba5cc",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "088ede59-8bd2-4f42-9639-19a63356fb69",
+        "alt_text": "Dark Mocha Frost",
+        "product_id": "2f47df16-bfb4-50b9-8668-d57fcc7ba5cc",
+        "storage_path": "products/2f47df16-bfb4-50b9-8668-d57fcc7ba5cc/main.webp",
+        "bytes": 51352,
+        "sha256": "422bc48ab203b198ca9c8ddaf22d119f0a8879b8f67383554fe572c998fd3843",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:56:42.379201+00:00",
+        "basePrice": "129.00",
+        "placeholder": false,
+        "availability": true
+      },
+      "product": {
+        "id": "2fb92697-ddf5-5c81-86a0-2fc827c68a70",
+        "slug": "menu-chicken-katsu-egg",
+        "category_id": "96aceed7-7d13-57d0-bdb0-2f3b83c474cb",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000014",
+        "name": "Chicken Katsu & Egg",
+        "description": "",
+        "base_price": "129.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": false
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "d558d98a-41ea-4258-ad5f-ae037c17ee10",
+        "alt_text": "Chicken Katsu & Egg",
+        "product_id": "2fb92697-ddf5-5c81-86a0-2fc827c68a70",
+        "storage_path": "products/2fb92697-ddf5-5c81-86a0-2fc827c68a70/main.webp",
+        "bytes": 24404,
+        "sha256": "58bdb6bfdcc74321d2367c5b6b0a294b3a41282bfcd2bec9ad3a5b50101479cd",
+        "width": 430,
+        "height": 430
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-18T13:25:38.050116+00:00",
+        "basePrice": "110.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "3053d9cb-d800-5b7a-b6cc-456cc5ca5363",
+        "slug": "chocolate-chip-waffle",
+        "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000004",
+        "name": "Chocolate Chip Waffle",
+        "description": "Fluffy waffle loaded with sweet chocolate chips.",
+        "base_price": "110.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "bd5fc5c1-0c77-40db-9ac4-c20b8292d265",
+        "alt_text": "Chocolate Chip Waffle",
+        "product_id": "3053d9cb-d800-5b7a-b6cc-456cc5ca5363",
+        "storage_path": "products/3053d9cb-d800-5b7a-b6cc-456cc5ca5363/main.webp",
+        "bytes": 62340,
+        "sha256": "9b64feadedbc391f97721aa3e83f7c0f77c93841279f841830ea1c9f729b9b51",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:58:03.290252+00:00",
+        "basePrice": "90.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "3889ff5f-d9cb-5cc1-858b-fc120f04b77e",
+        "slug": "hot-matcha-latte",
+        "category_id": "22ea3c8b-0f9b-57f0-9c13-a507938e4bcb",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000012",
+        "name": "Matcha Latte",
+        "description": "Premium matcha blended with steamed milk for a smooth earthy drink.",
+        "base_price": "90.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "26bdbbc8-26db-59e6-baa8-939c71ca7790",
+          "label": "8oz",
+          "price": "90.00",
+          "is_active": true,
+          "product_id": "3889ff5f-d9cb-5cc1-858b-fc120f04b77e",
+          "sort_order": 0
+        },
+        {
+          "id": "9864553b-07fb-565c-a33c-229fc406ddd6",
+          "label": "12oz",
+          "price": "110.00",
+          "is_active": true,
+          "product_id": "3889ff5f-d9cb-5cc1-858b-fc120f04b77e",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "67db69e1-4525-463f-b56c-b49f71d7065a",
+        "alt_text": "Matcha Latte",
+        "product_id": "3889ff5f-d9cb-5cc1-858b-fc120f04b77e",
+        "storage_path": "products/3889ff5f-d9cb-5cc1-858b-fc120f04b77e/main.webp",
+        "bytes": 53700,
+        "sha256": "03f30a2e4189d549452dfc6b8b504460c03522cad7cdaad6eb7d75e1f543b05d",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-18T13:25:37.987985+00:00",
+        "basePrice": "120.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "39124a1b-dee3-5ed8-a715-8d6da11a44f4",
+        "slug": "nutella-waffle",
+        "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000004",
+        "name": "Nutella Waffle",
+        "description": "Warm waffle topped with rich hazelnut chocolate spread.",
+        "base_price": "120.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "5d228f43-6f3b-43bf-b4ce-e7ff1d034584",
+        "alt_text": "Nutella Waffle",
+        "product_id": "39124a1b-dee3-5ed8-a715-8d6da11a44f4",
+        "storage_path": "products/39124a1b-dee3-5ed8-a715-8d6da11a44f4/main.webp",
+        "bytes": 65198,
+        "sha256": "089ec005ce00b14da9b6700a92974f8355a6fcab37d75bdf644298c27b5094f4",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T05:20:50.890577+00:00",
+        "basePrice": "150.00",
+        "placeholder": false,
+        "availability": true
+      },
+      "product": {
+        "id": "3b552860-5e1a-5618-a412-139442e6876d",
+        "slug": "cakes-biscoff",
+        "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000002",
+        "name": "Biscoff",
+        "description": "Creamy cake with caramelized biscuit flavor.",
+        "base_price": "150.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": false
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "9a845b70-a724-4d71-a95e-8c408876d890",
+        "alt_text": "Biscoff",
+        "product_id": "3b552860-5e1a-5618-a412-139442e6876d",
+        "storage_path": "products/3b552860-5e1a-5618-a412-139442e6876d/main.webp",
+        "bytes": 15128,
+        "sha256": "ab7e29b12457b4d68c34ab2b856491dc5ce00e9a96b067b9194431b87d066055",
+        "width": 409,
+        "height": 409
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:11:15.239278+00:00",
+        "basePrice": "70.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "3b82e1c4-f439-5303-bd99-8a3eabf43f2e",
+        "slug": "banana-bread-chocolate-chips",
+        "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000005",
+        "name": "Banana Bread",
+        "description": "Moist and fluffy banana loaf made with ripe bananas, lightly sweet and perfectly comforting",
+        "base_price": "70.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "bf6ae046-5384-4f87-93ee-640676d13562",
+        "alt_text": "Banana Bread",
+        "product_id": "3b82e1c4-f439-5303-bd99-8a3eabf43f2e",
+        "storage_path": "products/3b82e1c4-f439-5303-bd99-8a3eabf43f2e/main.webp",
+        "bytes": 68572,
+        "sha256": "311e49e3c52437938e3129f454b42909a3ae95e62a62aa51bd57253f833ba0e1",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-18T13:25:39.833561+00:00",
+        "basePrice": "100.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "3c13ec5d-2835-55b6-aac9-ae68b2e9e3cd",
+        "slug": "hot-white-mocha",
+        "category_id": "a2e7e6f2-ed32-5bf5-8e7a-1243e9397910",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000012",
+        "name": "White Mocha",
+        "description": "Espresso mixed with white chocolate and steamed milk, sweet and creamy.",
+        "base_price": "100.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "2122ba02-22ab-51cc-916d-ed57f0893952",
+          "label": "8oz",
+          "price": "100.00",
+          "is_active": true,
+          "product_id": "3c13ec5d-2835-55b6-aac9-ae68b2e9e3cd",
+          "sort_order": 0
+        },
+        {
+          "id": "792fd56b-dcc3-55e5-bba4-9752366b68fb",
+          "label": "12oz",
+          "price": "115.00",
+          "is_active": true,
+          "product_id": "3c13ec5d-2835-55b6-aac9-ae68b2e9e3cd",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "c7e87f14-b816-49be-a265-477fd8b35817",
+        "alt_text": "White Mocha",
+        "product_id": "3c13ec5d-2835-55b6-aac9-ae68b2e9e3cd",
+        "storage_path": "products/3c13ec5d-2835-55b6-aac9-ae68b2e9e3cd/main.webp",
+        "bytes": 52014,
+        "sha256": "0dcd3b95cfc1594bb968827cc278e28364b99ff83f1e677306f1b374411d34c2",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:56:44.637212+00:00",
+        "basePrice": "99.00",
+        "placeholder": false,
+        "availability": true
+      },
+      "product": {
+        "id": "3de0afc1-b21b-5b44-81f1-649625f0c015",
+        "slug": "menu-hotdog-egg",
+        "category_id": "96aceed7-7d13-57d0-bdb0-2f3b83c474cb",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000014",
+        "name": "Hotdog & Egg",
+        "description": "",
+        "base_price": "99.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": false
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "26ae0f28-0ccb-4a23-97f7-9185caeac1be",
+        "alt_text": "Hotdog & Egg",
+        "product_id": "3de0afc1-b21b-5b44-81f1-649625f0c015",
+        "storage_path": "products/3de0afc1-b21b-5b44-81f1-649625f0c015/main.webp",
+        "bytes": 28414,
+        "sha256": "dfa492eac69892b7389176b20dd40bf9b89408e5447cb6ab81efaecbabc88832",
+        "width": 412,
+        "height": 412
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:40:49.337905+00:00",
+        "basePrice": "150.00",
+        "placeholder": false,
+        "availability": true
+      },
+      "product": {
+        "id": "3e4f1a55-1b71-59e6-bb2a-ce30749079e5",
+        "slug": "signature-coffee-the-super-charged",
+        "category_id": "a2e7e6f2-ed32-5bf5-8e7a-1243e9397910",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000013",
+        "name": "The Super Charged",
+        "description": "\"25% more coffee , more strength to face the day, fully equipped and fearless.\"",
+        "base_price": "150.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": false
+      },
+      "sizes": [
+        {
+          "id": "5a614014-76b0-55a7-b37a-2c8459e79825",
+          "label": "12oz",
+          "price": "150.00",
+          "is_active": true,
+          "product_id": "3e4f1a55-1b71-59e6-bb2a-ce30749079e5",
+          "sort_order": 0
+        },
+        {
+          "id": "782d2317-79d3-5875-a07f-c8b194d9f6df",
+          "label": "22oz",
+          "price": "165.00",
+          "is_active": true,
+          "product_id": "3e4f1a55-1b71-59e6-bb2a-ce30749079e5",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "a9deaa1a-b53b-47cb-b69b-b26c789a0b38",
+        "alt_text": "The Super Charged",
+        "product_id": "3e4f1a55-1b71-59e6-bb2a-ce30749079e5",
+        "storage_path": "products/3e4f1a55-1b71-59e6-bb2a-ce30749079e5/main.webp",
+        "bytes": 15214,
+        "sha256": "598625b032779a52e6ce094a971dd28601fab374b7c68e83cfe6de666b0eb6d1",
+        "width": 272,
+        "height": 272
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:26:07.291886+00:00",
+        "basePrice": "90.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "3ea559cf-54e8-5b89-a9cb-21fecf282dc9",
+        "slug": "milo-dinosaur",
+        "category_id": "22ea3c8b-0f9b-57f0-9c13-a507938e4bcb",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000010",
+        "name": "Milo Dinosaur",
+        "description": "Creamy milk blended with caramelized biscuit flavor.",
+        "base_price": "90.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "665aed8e-f6d1-48c6-83de-ccd13b7ff7c5",
+          "label": "16oz",
+          "price": "90.00",
+          "is_active": true,
+          "product_id": "3ea559cf-54e8-5b89-a9cb-21fecf282dc9",
+          "sort_order": 0
+        },
+        {
+          "id": "196699a1-d540-4b16-b62d-e043330c6e12",
+          "label": "22oz",
+          "price": "100.00",
+          "is_active": true,
+          "product_id": "3ea559cf-54e8-5b89-a9cb-21fecf282dc9",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "2dfd70a8-7e2f-49ad-8f78-6f02adc08b00",
+        "alt_text": "Milo Dinosaur",
+        "product_id": "3ea559cf-54e8-5b89-a9cb-21fecf282dc9",
+        "storage_path": "products/3ea559cf-54e8-5b89-a9cb-21fecf282dc9/main.webp",
+        "bytes": 39596,
+        "sha256": "e52a27162192318d583ba5e027df90305c20ad49e5fe4c887d7d7c566e9d2e5c",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T04:26:49.755632+00:00",
+        "basePrice": "110.00",
+        "placeholder": true,
+        "availability": false
+      },
+      "product": {
+        "id": "43236afc-76f9-5b98-b054-8b078e24d97d",
+        "slug": "hot-cappuccino",
+        "category_id": "a2e7e6f2-ed32-5bf5-8e7a-1243e9397910",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000012",
+        "name": "Cappuccino",
+        "description": "Espresso with steamed milk and thick foam for a rich, balanced cup.",
+        "base_price": "110.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "3cd48da0-1c6c-5a3a-9fe6-737953dea621",
+          "label": "8oz",
+          "price": "110.00",
+          "is_active": true,
+          "product_id": "43236afc-76f9-5b98-b054-8b078e24d97d",
+          "sort_order": 0
+        },
+        {
+          "id": "f13de038-b40f-5986-a8af-49f760aa1c23",
+          "label": "12oz",
+          "price": "125.00",
+          "is_active": true,
+          "product_id": "43236afc-76f9-5b98-b054-8b078e24d97d",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "d769eea4-bdd2-464a-b200-92da81338b1e",
+        "alt_text": "Cappuccino",
+        "product_id": "43236afc-76f9-5b98-b054-8b078e24d97d",
+        "storage_path": "products/43236afc-76f9-5b98-b054-8b078e24d97d/main.webp",
+        "bytes": 35354,
+        "sha256": "e52cdb6a957d068377f7a6eb8055b7faa9bb9d60fe383842767c6e584ce3928d",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-18T13:25:38.081066+00:00",
+        "basePrice": "120.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "44cc9120-d288-5064-ad3c-88f46aae49fc",
+        "slug": "biscoff-waffle",
+        "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000004",
+        "name": "Biscoff Waffle",
+        "description": "Waffle topped with caramelized biscuit spread.",
+        "base_price": "120.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "fa217fd1-81f2-47ff-a942-795fd6d76b6a",
+        "alt_text": "Biscoff Waffle",
+        "product_id": "44cc9120-d288-5064-ad3c-88f46aae49fc",
+        "storage_path": "products/44cc9120-d288-5064-ad3c-88f46aae49fc/main.webp",
+        "bytes": 59760,
+        "sha256": "d8384b4e42454be84cc9009e35beb71a74b36ccafbe0a6e48251368019fd3cfd",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:15:23.777349+00:00",
+        "basePrice": "75.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "47260f63-3fac-56fe-bcab-4d73fcec78b0",
+        "slug": "matcha-cookie",
+        "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000005",
+        "name": "Matcha Cookie",
+        "description": "soft and chewy matcha cookie with a rich earthy flavor and creamy white chocolate.",
+        "base_price": "75.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "fb32efb8-cc35-4723-8a39-717d33036592",
+        "alt_text": "Matcha Cookie",
+        "product_id": "47260f63-3fac-56fe-bcab-4d73fcec78b0",
+        "storage_path": "products/47260f63-3fac-56fe-bcab-4d73fcec78b0/main.webp",
+        "bytes": 72880,
+        "sha256": "1be386217bfbd2440c5a8e47cc08fcdcb3e4079e533e0d1c1d498049d63360a2",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:34:39.728687+00:00",
+        "basePrice": "110.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "476d25c5-8601-50ef-ab69-bae70e8358d2",
+        "slug": "iced-latte",
+        "category_id": "a2e7e6f2-ed32-5bf5-8e7a-1243e9397910",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000011",
+        "name": "Iced Latte",
+        "description": "Espresso and chilled milk over ice for a smooth refreshing drink.",
+        "base_price": "110.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "3256c22c-43a5-42b6-967e-4906cd7fd097",
+          "label": "16oz",
+          "price": "110.00",
+          "is_active": true,
+          "product_id": "476d25c5-8601-50ef-ab69-bae70e8358d2",
+          "sort_order": 0
+        },
+        {
+          "id": "cd640af5-6d47-402a-a40d-feffbd782850",
+          "label": "22oz",
+          "price": "120.00",
+          "is_active": true,
+          "product_id": "476d25c5-8601-50ef-ab69-bae70e8358d2",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "e8b9671c-bf26-493e-8ea6-8991d16985b3",
+        "alt_text": "Iced Latte",
+        "product_id": "476d25c5-8601-50ef-ab69-bae70e8358d2",
+        "storage_path": "products/476d25c5-8601-50ef-ab69-bae70e8358d2/main.webp",
+        "bytes": 43752,
+        "sha256": "d35ad522f8cb81e7669533b156bf77bc4f6c7a1917f40ff539808711942b7575",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:44:45.410049+00:00",
+        "basePrice": "120.00",
+        "placeholder": false,
+        "availability": true
+      },
+      "product": {
+        "id": "486dc298-642e-5342-8380-4316a7e9a67e",
+        "slug": "menu-cookies-n-cream-croffle",
+        "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000015",
+        "name": "Cookies N Cream Croffle",
+        "description": "",
+        "base_price": "120.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": false
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "9910543e-6443-4d67-838a-d822a22d51ab",
+        "alt_text": "Cookies N Cream Croffle",
+        "product_id": "486dc298-642e-5342-8380-4316a7e9a67e",
+        "storage_path": "products/486dc298-642e-5342-8380-4316a7e9a67e/main.webp",
+        "bytes": 13200,
+        "sha256": "d5c0d675d1c388e76b38ed28f82477d0cd6cbd00ace39adf4b4f247ee87b031f",
+        "width": 285,
+        "height": 285
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-18T13:25:38.711356+00:00",
+        "basePrice": "80.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "4957b26b-d384-53eb-b806-915283508beb",
+        "slug": "ube-milk",
+        "category_id": "22ea3c8b-0f9b-57f0-9c13-a507938e4bcb",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000007",
+        "name": "Ube Milk",
+        "description": "Creamy milk blended with rich, sweet ube for a smooth and comforting purple treat.",
+        "base_price": "80.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "358d92ad-40f5-4aa2-99b2-78939c8331e4",
+          "label": "16oz",
+          "price": "80.00",
+          "is_active": true,
+          "product_id": "4957b26b-d384-53eb-b806-915283508beb",
+          "sort_order": 0
+        },
+        {
+          "id": "f1cfe36d-883d-4f41-b38c-ebeaec8b9fc5",
+          "label": "22oz",
+          "price": "100.00",
+          "is_active": true,
+          "product_id": "4957b26b-d384-53eb-b806-915283508beb",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "27f87d4d-227a-4497-9099-6ae43dc7a63c",
+        "alt_text": "Ube Milk",
+        "product_id": "4957b26b-d384-53eb-b806-915283508beb",
+        "storage_path": "products/4957b26b-d384-53eb-b806-915283508beb/main.webp",
+        "bytes": 33272,
+        "sha256": "f7514f9121a9cc3c0b958edf63b946193e55fbce09f34e6a9fc99842f4a4f6b2",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T05:20:50.073876+00:00",
+        "basePrice": "120.00",
+        "placeholder": false,
+        "availability": true
+      },
+      "product": {
+        "id": "4c6f7e96-8933-53d7-8c62-bd6d5d03ccca",
+        "slug": "cakes-tiramisu",
+        "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000002",
+        "name": "Tiramisu",
+        "description": "Coffee-soaked cake layered with cream and cocoa.",
+        "base_price": "120.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": false
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "69549c03-0d3b-42d2-928b-57247e50a404",
+        "alt_text": "Tiramisu",
+        "product_id": "4c6f7e96-8933-53d7-8c62-bd6d5d03ccca",
+        "storage_path": "products/4c6f7e96-8933-53d7-8c62-bd6d5d03ccca/main.webp",
+        "bytes": 23092,
+        "sha256": "ffa2ca2e2748030758b0e3c64bfcbb65c9d808137ae7b6eb8675ff72acf79095",
+        "width": 390,
+        "height": 390
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:15:45.553349+00:00",
+        "basePrice": "75.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "4cd9e27e-d1d7-5602-9e35-364d2559a104",
+        "slug": "nutella-cookie",
+        "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000005",
+        "name": "Nutella Cookie",
+        "description": "soft and chewy chocolate chip cookie drizzled with rich and creamy nutella.",
+        "base_price": "75.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "38788321-faa9-4cb7-b423-15b6a52d8f9c",
+        "alt_text": "Nutella Cookie",
+        "product_id": "4cd9e27e-d1d7-5602-9e35-364d2559a104",
+        "storage_path": "products/4cd9e27e-d1d7-5602-9e35-364d2559a104/main.webp",
+        "bytes": 97830,
+        "sha256": "afd6d74e4e0f54b499127283484330a9429efa233dedc596cbbf93e7505cea09",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:35:55.328224+00:00",
+        "basePrice": "115.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "4f3f934b-2a43-543c-8649-dbad40dbd649",
+        "slug": "iced-spanish-latte",
+        "category_id": "a2e7e6f2-ed32-5bf5-8e7a-1243e9397910",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000011",
+        "name": "Spanish Latte",
+        "description": "Iced espresso with creamy milk and sweet condensed milk.",
+        "base_price": "115.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "9dd0da45-f927-4fbb-9ad5-f3a527e2e319",
+          "label": "16oz",
+          "price": "115.00",
+          "is_active": true,
+          "product_id": "4f3f934b-2a43-543c-8649-dbad40dbd649",
+          "sort_order": 0
+        },
+        {
+          "id": "f1953e5e-4f90-4d57-a8a0-b2bac0d86446",
+          "label": "22oz",
+          "price": "130.00",
+          "is_active": true,
+          "product_id": "4f3f934b-2a43-543c-8649-dbad40dbd649",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "378367c6-3d12-4ef3-8530-d7f371baad1f",
+        "alt_text": "Spanish Latte",
+        "product_id": "4f3f934b-2a43-543c-8649-dbad40dbd649",
+        "storage_path": "products/4f3f934b-2a43-543c-8649-dbad40dbd649/main.webp",
+        "bytes": 37256,
+        "sha256": "67ddd2386fac3ee6f4dc5cddba0ae82f5879cae35641e539ed64f1601550dfa8",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-18T13:25:39.894056+00:00",
+        "basePrice": "100.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "56ef565d-b05a-5630-b9a5-e6c929b99f61",
+        "slug": "hot-spanish-latte",
+        "category_id": "a2e7e6f2-ed32-5bf5-8e7a-1243e9397910",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000012",
+        "name": "Spanish Latte",
+        "description": "Espresso with milk and condensed milk for a sweet, smooth finish.",
+        "base_price": "100.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "774315b3-8ad9-560d-8b0a-33874cd708b9",
+          "label": "8oz",
+          "price": "100.00",
+          "is_active": true,
+          "product_id": "56ef565d-b05a-5630-b9a5-e6c929b99f61",
+          "sort_order": 0
+        },
+        {
+          "id": "0e765878-b2eb-580b-955a-d066df399d81",
+          "label": "12oz",
+          "price": "115.00",
+          "is_active": true,
+          "product_id": "56ef565d-b05a-5630-b9a5-e6c929b99f61",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "ac5d90c5-74a0-447b-b04a-626e0c82b681",
+        "alt_text": "Spanish Latte",
+        "product_id": "56ef565d-b05a-5630-b9a5-e6c929b99f61",
+        "storage_path": "products/56ef565d-b05a-5630-b9a5-e6c929b99f61/main.webp",
+        "bytes": 59336,
+        "sha256": "acaf881cb811d0b503d2d0750159d68cef486aa4461579e817bf312d3b727f0b",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-18T13:25:38.018978+00:00",
+        "basePrice": "110.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "5703110e-c0e3-5237-88cf-57e86a5e242f",
+        "slug": "banana-walnut-waffle",
+        "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000004",
+        "name": "Banana Walnut Waffle",
+        "description": "Waffle topped with banana slices and crunchy walnuts.",
+        "base_price": "110.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "0a006c5f-d48a-461f-afd2-9292a0634bee",
+        "alt_text": "Banana Walnut Waffle",
+        "product_id": "5703110e-c0e3-5237-88cf-57e86a5e242f",
+        "storage_path": "products/5703110e-c0e3-5237-88cf-57e86a5e242f/main.webp",
+        "bytes": 61312,
+        "sha256": "a91c798a6a73d55f09ad34d3809f41c1b39ee2318ee3865de7fb0a38a0aaae43",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:26:14.627145+00:00",
+        "basePrice": "120.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "5736d6fa-8f1f-550e-baaa-1ef77fe8232d",
+        "slug": "mixed-berries-yogurt-frost",
+        "category_id": "22ea3c8b-0f9b-57f0-9c13-a507938e4bcb",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000009",
+        "name": "Mixed Berries Yogurt Frost",
+        "description": "Refreshing berry soda with yogurt-style creaminess.",
+        "base_price": "120.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "68b98f5e-c940-4231-84c9-fe7cab4075d3",
+          "label": "16oz",
+          "price": "120.00",
+          "is_active": true,
+          "product_id": "5736d6fa-8f1f-550e-baaa-1ef77fe8232d",
+          "sort_order": 0
+        },
+        {
+          "id": "8ed7384d-106c-40dc-9bc7-cf0d457ba8f0",
+          "label": "22oz",
+          "price": "140.00",
+          "is_active": true,
+          "product_id": "5736d6fa-8f1f-550e-baaa-1ef77fe8232d",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "dbc06766-d960-4ec6-b7b5-8a33625d4522",
+        "alt_text": "Mixed Berries Yogurt Frost",
+        "product_id": "5736d6fa-8f1f-550e-baaa-1ef77fe8232d",
+        "storage_path": "products/5736d6fa-8f1f-550e-baaa-1ef77fe8232d/main.webp",
+        "bytes": 44994,
+        "sha256": "3f02e1aadea4c06c2871ddec8648b62d206180e09675a602ce35165d89a65f95",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T05:21:11.286002+00:00",
+        "basePrice": "100.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "5834cb3b-95ff-5060-9bb0-6fc906802f10",
+        "slug": "ube-latte",
+        "category_id": "a2e7e6f2-ed32-5bf5-8e7a-1243e9397910",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000007",
+        "name": "Ube Latte",
+        "description": "Espresso meets creamy ube and milk for a perfectly balanced sweet and bold flavor.",
+        "base_price": "100.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "5df16bd5-a898-4c70-aa73-aa5011015437",
+          "label": "16oz",
+          "price": "100.00",
+          "is_active": true,
+          "product_id": "5834cb3b-95ff-5060-9bb0-6fc906802f10",
+          "sort_order": 0
+        },
+        {
+          "id": "05bb65fc-e144-4dbc-9c3e-e5114ed61ae8",
+          "label": "22oz",
+          "price": "120.00",
+          "is_active": true,
+          "product_id": "5834cb3b-95ff-5060-9bb0-6fc906802f10",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "45a80e56-4154-43d7-889d-8d662719238f",
+        "alt_text": "Ube Latte",
+        "product_id": "5834cb3b-95ff-5060-9bb0-6fc906802f10",
+        "storage_path": "products/5834cb3b-95ff-5060-9bb0-6fc906802f10/main.webp",
+        "bytes": 36052,
+        "sha256": "8c4e2bd6fdbc751804d1002b6912e0c45b9570613cc2a843e19c9c97d8072d3c",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:12:18.455216+00:00",
+        "basePrice": "120.00",
+        "placeholder": false,
+        "availability": true
+      },
+      "product": {
+        "id": "58e85ceb-618c-53a8-b11c-e1ec88ff811c",
+        "slug": "pastries-cookies-pistachio-cookie-a-la-mode",
+        "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000005",
+        "name": "Pistachio Cookie A La Mode",
+        "description": "Warm pistachio cookie with creamy vanilla ice cream.",
+        "base_price": "120.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": false
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "efe882b3-cc03-408d-b12a-449b04ad48a8",
+        "alt_text": "Pistachio Cookie A La Mode",
+        "product_id": "58e85ceb-618c-53a8-b11c-e1ec88ff811c",
+        "storage_path": "products/58e85ceb-618c-53a8-b11c-e1ec88ff811c/main.webp",
+        "bytes": 12908,
+        "sha256": "ed9aae8da5a65bf6614895608b435f7aaa040ea520c26ca92fca576c39db440c",
+        "width": 223,
+        "height": 223
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:56:40.088692+00:00",
+        "basePrice": "99.00",
+        "placeholder": false,
+        "availability": true
+      },
+      "product": {
+        "id": "5a0d9709-2f3b-5886-83a0-431f1a1c986d",
+        "slug": "menu-embutido-egg",
+        "category_id": "96aceed7-7d13-57d0-bdb0-2f3b83c474cb",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000014",
+        "name": "Embutido & Egg",
+        "description": "",
+        "base_price": "99.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": false
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "fe71ce9e-94fd-4363-8d30-3fe607db3c9a",
+        "alt_text": "Embutido & Egg",
+        "product_id": "5a0d9709-2f3b-5886-83a0-431f1a1c986d",
+        "storage_path": "products/5a0d9709-2f3b-5886-83a0-431f1a1c986d/main.webp",
+        "bytes": 23004,
+        "sha256": "c0da8a554f5b921f2ad437936a51d6e606eed00ec9a0cdf84f3ef9e0541bc9dd",
+        "width": 420,
+        "height": 420
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:11:32.506419+00:00",
+        "basePrice": "70.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "61421626-5c2e-584e-8cf4-46b2a540e168",
+        "slug": "banana-muffin",
+        "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000005",
+        "name": "Banana Walnut Muffin",
+        "description": "Banana muffin with crunchy walnut bits.",
+        "base_price": "70.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "d88214cc-7f3a-4cb5-b5f4-498599b3b1c3",
+        "alt_text": "Banana Walnut Muffin",
+        "product_id": "61421626-5c2e-584e-8cf4-46b2a540e168",
+        "storage_path": "products/61421626-5c2e-584e-8cf4-46b2a540e168/main.webp",
+        "bytes": 56734,
+        "sha256": "b6dc9643e72c6faebd42916fa5af0d8562ccf7b0df2608f1d4e6adf9c7ca82f4",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-18T13:25:38.802395+00:00",
+        "basePrice": "50.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "625a47a0-5a04-5415-9c81-567063aa9ea1",
+        "slug": "lemon-soda",
+        "category_id": "22ea3c8b-0f9b-57f0-9c13-a507938e4bcb",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000008",
+        "name": "Lemon Fruit Soda",
+        "description": "Fizzy lemon drink with a bright citrus kick, light and ultra refreshing.",
+        "base_price": "50.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "b3116738-54c5-4350-b147-91bc6a16d0ce",
+          "label": "16oz",
+          "price": "50.00",
+          "is_active": true,
+          "product_id": "625a47a0-5a04-5415-9c81-567063aa9ea1",
+          "sort_order": 0
+        },
+        {
+          "id": "edeed35c-9146-4ddc-889f-4c0d5fb53d75",
+          "label": "22oz",
+          "price": "70.00",
+          "is_active": true,
+          "product_id": "625a47a0-5a04-5415-9c81-567063aa9ea1",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "62b67df5-b2f1-4134-84ff-3c91791bbfc1",
+        "alt_text": "Lemon Fruit Soda",
+        "product_id": "625a47a0-5a04-5415-9c81-567063aa9ea1",
+        "storage_path": "products/625a47a0-5a04-5415-9c81-567063aa9ea1/main.webp",
+        "bytes": 35232,
+        "sha256": "f4b3f4b464b4d6a2e96ea85e17b0b977e1d2f9cbbacc380d5942003afd4567c1",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:10:24.15086+00:00",
+        "basePrice": "70.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "63a67de9-a7d8-53f1-ad08-4c6b6089df54",
+        "slug": "cinnamon-roll",
+        "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000005",
+        "name": "Cinnamon Roll",
+        "description": "Soft pastry swirled with cinnamon and sweet glaze.",
+        "base_price": "70.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "3acaed08-e351-4f06-b65a-c96de61249c6",
+        "alt_text": "Cinnamon Roll",
+        "product_id": "63a67de9-a7d8-53f1-ad08-4c6b6089df54",
+        "storage_path": "products/63a67de9-a7d8-53f1-ad08-4c6b6089df54/main.webp",
+        "bytes": 67100,
+        "sha256": "64d4f6d5c7779a3d103a1de06ab506e73c514fb38e0d2731468f99c7403525ce",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-18T13:25:38.896259+00:00",
+        "basePrice": "50.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "66053a74-f246-562e-b42c-7d71c854b58f",
+        "slug": "blueberry-soda",
+        "category_id": "22ea3c8b-0f9b-57f0-9c13-a507938e4bcb",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000008",
+        "name": "Blueberry Soda",
+        "description": "Sparkling blueberry yogurt-inspired cooler.",
+        "base_price": "50.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "dc39760e-c1e6-4fc6-8b26-c49499aa724f",
+          "label": "16oz",
+          "price": "50.00",
+          "is_active": true,
+          "product_id": "66053a74-f246-562e-b42c-7d71c854b58f",
+          "sort_order": 0
+        },
+        {
+          "id": "11835578-2acd-4dbc-8c5c-55b581064261",
+          "label": "22oz",
+          "price": "70.00",
+          "is_active": true,
+          "product_id": "66053a74-f246-562e-b42c-7d71c854b58f",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "571b0827-6fa1-471e-b88e-68a19c402871",
+        "alt_text": "Blueberry Soda",
+        "product_id": "66053a74-f246-562e-b42c-7d71c854b58f",
+        "storage_path": "products/66053a74-f246-562e-b42c-7d71c854b58f/main.webp",
+        "bytes": 50232,
+        "sha256": "50011590765a9f645df04fd161107b96ab8a7b9e89cd1f8e777345cc778d6e43",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-18T13:25:39.803442+00:00",
+        "basePrice": "100.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "68c6d5a2-1256-516a-936d-00c7027b5843",
+        "slug": "hot-dark-mocha",
+        "category_id": "a2e7e6f2-ed32-5bf5-8e7a-1243e9397910",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000012",
+        "name": "Dark Mocha",
+        "description": "Espresso with dark chocolate and milk, rich and deeply indulgent.",
+        "base_price": "100.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "cea48e00-d43b-5fb7-a789-6fba8413c8a3",
+          "label": "8oz",
+          "price": "100.00",
+          "is_active": true,
+          "product_id": "68c6d5a2-1256-516a-936d-00c7027b5843",
+          "sort_order": 0
+        },
+        {
+          "id": "2ffbd21a-1c9c-560e-9c2d-6106644edd76",
+          "label": "12oz",
+          "price": "115.00",
+          "is_active": true,
+          "product_id": "68c6d5a2-1256-516a-936d-00c7027b5843",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "da1ef52f-8d11-4b53-bb9c-830b0c530ad8",
+        "alt_text": "Dark Mocha",
+        "product_id": "68c6d5a2-1256-516a-936d-00c7027b5843",
+        "storage_path": "products/68c6d5a2-1256-516a-936d-00c7027b5843/main.webp",
+        "bytes": 64368,
+        "sha256": "f5c8a6d18720f119a646f08f7d6eeea3d7466ffb7551e0cc8c205449593fedae",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:34:49.284851+00:00",
+        "basePrice": "115.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "7068c125-6187-5350-891f-8443e27107ad",
+        "slug": "iced-sea-salt-latte",
+        "category_id": "a2e7e6f2-ed32-5bf5-8e7a-1243e9397910",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000011",
+        "name": "Iced Seasalt Latte",
+        "description": "Creamy iced coffee topped with lightly salted cream.",
+        "base_price": "115.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "c2a81a4a-7f95-48a4-8c62-6d95a0f3f77a",
+          "label": "16oz",
+          "price": "115.00",
+          "is_active": true,
+          "product_id": "7068c125-6187-5350-891f-8443e27107ad",
+          "sort_order": 0
+        },
+        {
+          "id": "22db58d6-a046-402c-bbe5-0bac1c50eb8b",
+          "label": "22oz",
+          "price": "130.00",
+          "is_active": true,
+          "product_id": "7068c125-6187-5350-891f-8443e27107ad",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "fd036521-91b5-4e80-a1f0-b72865430044",
+        "alt_text": "Iced Seasalt Latte",
+        "product_id": "7068c125-6187-5350-891f-8443e27107ad",
+        "storage_path": "products/7068c125-6187-5350-891f-8443e27107ad/main.webp",
+        "bytes": 36438,
+        "sha256": "125ea3d7299b40cd2af8f9dc424b804945c3cbbe47df4d3f3726f0272fc2f195",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:44:42.496302+00:00",
+        "basePrice": "120.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "707e94a4-a96c-5b0b-912b-c432270243ce",
+        "slug": "pistachio-croffle",
+        "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000015",
+        "name": "Pistachio Croffle",
+        "description": "",
+        "base_price": "120.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "777269d8-e1ec-4ca6-852e-fc458e8b1d83",
+        "alt_text": "Pistachio Croffle",
+        "product_id": "707e94a4-a96c-5b0b-912b-c432270243ce",
+        "storage_path": "products/707e94a4-a96c-5b0b-912b-c432270243ce/main.webp",
+        "bytes": 13426,
+        "sha256": "37fe10ebc9cd968e89bbce26f02c1d4835c0dd56b86429cbcf1a089d07d804e0",
+        "width": 270,
+        "height": 270
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:56:23.662945+00:00",
+        "basePrice": "150.00",
+        "placeholder": false,
+        "availability": true
+      },
+      "product": {
+        "id": "7482b214-742b-5dfc-92e7-3ed8697c7959",
+        "slug": "pasta-pesto-pasta",
+        "category_id": "eb200d8d-97dd-53c0-ab3c-9798edcf10b2",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000001",
+        "name": "Pesto Pasta",
+        "description": "Pasta tossed in fresh basil pesto sauce.",
+        "base_price": "150.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": false
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "0fef3137-4944-4de6-9b03-ac91165c96c5",
+        "alt_text": "Pesto Pasta",
+        "product_id": "7482b214-742b-5dfc-92e7-3ed8697c7959",
+        "storage_path": "products/7482b214-742b-5dfc-92e7-3ed8697c7959/main.webp",
+        "bytes": 42114,
+        "sha256": "0bfe20f2f1813d5d088c8019649ada418a9d8f0dc25e2bee59fcfd32eac21d85",
+        "width": 545,
+        "height": 545
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:34:23.587718+00:00",
+        "basePrice": "115.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "75deef4e-8e7b-5a40-a626-0c0ee4978372",
+        "slug": "iced-hazelnut-latte",
+        "category_id": "a2e7e6f2-ed32-5bf5-8e7a-1243e9397910",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000011",
+        "name": "Iced Hazelnut Latte",
+        "description": "Refreshing iced latte infused with hazelnut goodness.",
+        "base_price": "115.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "6ef4b477-c70a-4a81-bec0-ea8e8b802e9c",
+          "label": "16oz",
+          "price": "115.00",
+          "is_active": true,
+          "product_id": "75deef4e-8e7b-5a40-a626-0c0ee4978372",
+          "sort_order": 0
+        },
+        {
+          "id": "3ba38f8f-4dfd-4380-a9ae-91b824a6f7c2",
+          "label": "22oz",
+          "price": "130.00",
+          "is_active": true,
+          "product_id": "75deef4e-8e7b-5a40-a626-0c0ee4978372",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "114f1fb8-a7de-40c0-a229-843e859aae96",
+        "alt_text": "Iced Hazelnut Latte",
+        "product_id": "75deef4e-8e7b-5a40-a626-0c0ee4978372",
+        "storage_path": "products/75deef4e-8e7b-5a40-a626-0c0ee4978372/main.webp",
+        "bytes": 36066,
+        "sha256": "eb2005395a8d26cf7c72591c4bd80abba546a241f990689273b00827a4eb9c38",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:56:40.793739+00:00",
+        "basePrice": "129.00",
+        "placeholder": false,
+        "availability": true
+      },
+      "product": {
+        "id": "76aa23c8-db23-5e4d-8323-de93836b5fad",
+        "slug": "menu-ej-s-inasal-meal",
+        "category_id": "96aceed7-7d13-57d0-bdb0-2f3b83c474cb",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000014",
+        "name": "EJ's Inasal Meal",
+        "description": "",
+        "base_price": "129.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": false
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "f494018b-7553-42d7-91c2-1be763aaaa8a",
+        "alt_text": "EJ's Inasal Meal",
+        "product_id": "76aa23c8-db23-5e4d-8323-de93836b5fad",
+        "storage_path": "products/76aa23c8-db23-5e4d-8323-de93836b5fad/main.webp",
+        "bytes": 81410,
+        "sha256": "1546f60f13bf0771f08dedafba5d13be9283709505a251a93573e683e4fa99aa",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:56:43.957851+00:00",
+        "basePrice": "99.00",
+        "placeholder": false,
+        "availability": true
+      },
+      "product": {
+        "id": "76aab082-1dbd-54aa-85c4-661f6092e689",
+        "slug": "menu-ham-egg",
+        "category_id": "96aceed7-7d13-57d0-bdb0-2f3b83c474cb",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000014",
+        "name": "Ham & Egg",
+        "description": "",
+        "base_price": "99.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": false
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "4d28e065-14d6-42c5-a873-7e4c79028092",
+        "alt_text": "Ham & Egg",
+        "product_id": "76aab082-1dbd-54aa-85c4-661f6092e689",
+        "storage_path": "products/76aab082-1dbd-54aa-85c4-661f6092e689/main.webp",
+        "bytes": 25420,
+        "sha256": "4b8cd9a8ad03dd49d839eb392927f47b75eda859c9ac5a4ac670c1dfc53fb74c",
+        "width": 420,
+        "height": 420
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:56:41.409705+00:00",
+        "basePrice": "129.00",
+        "placeholder": false,
+        "availability": true
+      },
+      "product": {
+        "id": "80056f8e-3207-5133-8e7b-f7590b710c50",
+        "slug": "menu-daing-na-bangus-egg",
+        "category_id": "96aceed7-7d13-57d0-bdb0-2f3b83c474cb",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000014",
+        "name": "Daing na Bangus & Egg",
+        "description": "",
+        "base_price": "129.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": false
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "b46c14e1-90e3-455b-a672-a198f3a39a9c",
+        "alt_text": "Daing na Bangus & Egg",
+        "product_id": "80056f8e-3207-5133-8e7b-f7590b710c50",
+        "storage_path": "products/80056f8e-3207-5133-8e7b-f7590b710c50/main.webp",
+        "bytes": 32402,
+        "sha256": "b68015e980b26e3324751d62cb4e14c593a6897a3432f78e2a66f6e9485ed66f",
+        "width": 420,
+        "height": 420
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-18T13:25:37.957036+00:00",
+        "basePrice": "100.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "83bebe4f-3d66-5a6a-97a8-9803f4476874",
+        "slug": "sugar-waffle",
+        "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000004",
+        "name": "Classic Waffle",
+        "description": "Golden waffle served warm and fluffy.",
+        "base_price": "100.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "a22e893e-8269-4916-8418-3bf22c43be30",
+        "alt_text": "Classic Waffle",
+        "product_id": "83bebe4f-3d66-5a6a-97a8-9803f4476874",
+        "storage_path": "products/83bebe4f-3d66-5a6a-97a8-9803f4476874/main.webp",
+        "bytes": 69810,
+        "sha256": "6ff9e837e9a7cd8a9b1814ca85fcaabbd8521fabf814f779731d718addb1bb7c",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:10:36.383969+00:00",
+        "basePrice": "60.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "853b43ea-33ab-5b59-8c10-283a105821c7",
+        "slug": "pain-au-chocolat",
+        "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000005",
+        "name": "Pain Au Chocolat",
+        "description": "Buttery pastry filled with rich chocolate.",
+        "base_price": "60.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "a83e516a-d70b-4db6-acc3-ca069ffcdb2c",
+        "alt_text": "Pain Au Chocolat",
+        "product_id": "853b43ea-33ab-5b59-8c10-283a105821c7",
+        "storage_path": "products/853b43ea-33ab-5b59-8c10-283a105821c7/main.webp",
+        "bytes": 71010,
+        "sha256": "c0ff0231bfcfe6a150d2ff2b0abcf36a5497d4bf854736193a19286e7d356c4f",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-18T13:25:39.295011+00:00",
+        "basePrice": "115.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "887c699f-1e7a-574e-8d72-b4840ec137f7",
+        "slug": "strawberry-matcha",
+        "category_id": "22ea3c8b-0f9b-57f0-9c13-a507938e4bcb",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000010",
+        "name": "Strawberries & Matcha Latte",
+        "description": "Sweet strawberry meets earthy matcha in a creamy layered drink.",
+        "base_price": "115.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "244b35c7-e5b8-4d9a-bc09-e9497cf829d0",
+          "label": "16oz",
+          "price": "115.00",
+          "is_active": true,
+          "product_id": "887c699f-1e7a-574e-8d72-b4840ec137f7",
+          "sort_order": 0
+        },
+        {
+          "id": "3eeffb62-7343-4d34-bc22-ee44aec6947e",
+          "label": "22oz",
+          "price": "130.00",
+          "is_active": true,
+          "product_id": "887c699f-1e7a-574e-8d72-b4840ec137f7",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "2c9ec9f7-a8ea-4df2-961b-d9e0e31ff812",
+        "alt_text": "Strawberries & Matcha Latte",
+        "product_id": "887c699f-1e7a-574e-8d72-b4840ec137f7",
+        "storage_path": "products/887c699f-1e7a-574e-8d72-b4840ec137f7/main.webp",
+        "bytes": 41788,
+        "sha256": "aefa1ae8c4f0682a10e48d3895ebf97756aaa2111d505d8b82af97ddbb6f00b1",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:14:55.704641+00:00",
+        "basePrice": "75.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "8c94637c-6da9-587f-b428-aa9200b5ab95",
+        "slug": "biscoff-cookie",
+        "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000005",
+        "name": "Biscoff Cookie",
+        "description": "freshly baked cookie infused with biscoff flavor and a rich, spiced cookie butter taste.",
+        "base_price": "75.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "e56b8cf9-68cf-41da-a47c-7f8596a165c9",
+        "alt_text": "Biscoff Cookie",
+        "product_id": "8c94637c-6da9-587f-b428-aa9200b5ab95",
+        "storage_path": "products/8c94637c-6da9-587f-b428-aa9200b5ab95/main.webp",
+        "bytes": 69366,
+        "sha256": "11dc2e29f94506c5ddee58258f5f23ff7fcf94c6d71f9be73347d21b69eb2fdf",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:18:43.113954+00:00",
+        "basePrice": "120.00",
+        "placeholder": false,
+        "availability": true
+      },
+      "product": {
+        "id": "908acfa1-7f3e-52ea-a1ff-75bb7cdf3c97",
+        "slug": "sweet-new-additions-dubai-chewy-chocolate",
+        "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000005",
+        "name": "Dubai Chewy Chocolate",
+        "description": "rich chocolate treat with a chewy texture and a delicious pistachio kunafa filling.",
+        "base_price": "120.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": false
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "7392368a-1f82-4bc9-811b-624fa1c22759",
+        "alt_text": "Dubai Chewy Chocolate",
+        "product_id": "908acfa1-7f3e-52ea-a1ff-75bb7cdf3c97",
+        "storage_path": "products/908acfa1-7f3e-52ea-a1ff-75bb7cdf3c97/main.webp",
+        "bytes": 6360,
+        "sha256": "afd749150dd39519df171060bee198facb582d74e640a7ea1743b46928b0a38b",
+        "width": 186,
+        "height": 186
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:33:58.410788+00:00",
+        "basePrice": "115.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "9141d87f-4def-51ab-9168-2c58e5c2ffb1",
+        "slug": "iced-dark-mocha-photo-p062",
+        "category_id": "a2e7e6f2-ed32-5bf5-8e7a-1243e9397910",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000011",
+        "name": "Iced Dark Mocha",
+        "description": "Cold espresso with dark chocolate and milk, rich and cooling.",
+        "base_price": "115.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "28d40d93-5c87-47a6-b46b-4906a28e909b",
+          "label": "16oz",
+          "price": "115.00",
+          "is_active": true,
+          "product_id": "9141d87f-4def-51ab-9168-2c58e5c2ffb1",
+          "sort_order": 0
+        },
+        {
+          "id": "5ebcff7b-9892-44a6-b931-1a621662bc1e",
+          "label": "22oz",
+          "price": "130.00",
+          "is_active": true,
+          "product_id": "9141d87f-4def-51ab-9168-2c58e5c2ffb1",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "4aecdac7-6eca-45f9-80c9-365d8f51fc28",
+        "alt_text": "Iced Dark Mocha with Whipped Cream",
+        "product_id": "9141d87f-4def-51ab-9168-2c58e5c2ffb1",
+        "storage_path": "products/9141d87f-4def-51ab-9168-2c58e5c2ffb1/main.webp",
+        "bytes": 55700,
+        "sha256": "9fe18560279b8a78004af0ef21cb23694169d7a5b570662599972af64bfef198",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:33:15.380548+00:00",
+        "basePrice": "120.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "92f2c077-b2a0-58c1-aacb-24c9c90a0479",
+        "slug": "iced-biscoff-latte-photo-p053",
+        "category_id": "a2e7e6f2-ed32-5bf5-8e7a-1243e9397910",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000011",
+        "name": "Iced Biscoff Latte",
+        "description": "Espresso and milk with caramelized biscuit flavor, sweet and cozy.",
+        "base_price": "120.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "8f17bcf8-f3bb-4d70-beac-4726d5d396f4",
+          "label": "16oz",
+          "price": "120.00",
+          "is_active": true,
+          "product_id": "92f2c077-b2a0-58c1-aacb-24c9c90a0479",
+          "sort_order": 0
+        },
+        {
+          "id": "03068a28-7965-4621-a7ed-5767e62ed6ca",
+          "label": "22oz",
+          "price": "140.00",
+          "is_active": true,
+          "product_id": "92f2c077-b2a0-58c1-aacb-24c9c90a0479",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "28c0ff68-10c5-425b-8d0c-33c992602780",
+        "alt_text": "Iced Biscoff Latte with Caramel Drizzle",
+        "product_id": "92f2c077-b2a0-58c1-aacb-24c9c90a0479",
+        "storage_path": "products/92f2c077-b2a0-58c1-aacb-24c9c90a0479/main.webp",
+        "bytes": 48742,
+        "sha256": "90ab79fa5727f4db771b4ddd6481c898aa78c28df08fcd48943e520fb10ce514",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:26:05.889331+00:00",
+        "basePrice": "120.00",
+        "placeholder": false,
+        "availability": true
+      },
+      "product": {
+        "id": "940b7a0e-8e95-5429-8df0-96133f372e8d",
+        "slug": "non-coffee-iced-biscoff-matcha-latte",
+        "category_id": "22ea3c8b-0f9b-57f0-9c13-a507938e4bcb",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000010",
+        "name": "Iced Biscoff Matcha Latte",
+        "description": "smooth earthy matcha blended with milk and rich biscoff flavor, served over ice for a creamy and indulgent treat.",
+        "base_price": "120.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": false
+      },
+      "sizes": [
+        {
+          "id": "effca277-8665-5434-9470-7d7a2a0dd063",
+          "label": "16oz",
+          "price": "120.00",
+          "is_active": true,
+          "product_id": "940b7a0e-8e95-5429-8df0-96133f372e8d",
+          "sort_order": 0
+        },
+        {
+          "id": "1b4ba8e9-92b0-59e6-b21d-7f8572b5b102",
+          "label": "22oz",
+          "price": "140.00",
+          "is_active": true,
+          "product_id": "940b7a0e-8e95-5429-8df0-96133f372e8d",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "7a42105a-e5d4-444e-964b-a580ab4c5205",
+        "alt_text": "Iced Biscoff Matcha Latte",
+        "product_id": "940b7a0e-8e95-5429-8df0-96133f372e8d",
+        "storage_path": "products/940b7a0e-8e95-5429-8df0-96133f372e8d/main.webp",
+        "bytes": 17060,
+        "sha256": "68c13b9da5e223b24dafc5f76584fd8719f40692bbe490a1d72c0108cf70383a",
+        "width": 245,
+        "height": 245
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:10:49.090321+00:00",
+        "basePrice": "70.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "9ac62468-c769-53f1-ad14-cad467e33da0",
+        "slug": "bibingka",
+        "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000005",
+        "name": "Bibingka",
+        "description": "Soft Filipino rice cake, slightly sweet and comforting.",
+        "base_price": "70.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "85f75445-6dcf-4111-83df-2ef9d3a6eb06",
+        "alt_text": "Bibingka",
+        "product_id": "9ac62468-c769-53f1-ad14-cad467e33da0",
+        "storage_path": "products/9ac62468-c769-53f1-ad14-cad467e33da0/main.webp",
+        "bytes": 67768,
+        "sha256": "b43636cd6604b5393ab76effd2105350e9cca2a1672fc0f581e93a4ac775c85d",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-18T13:25:38.771854+00:00",
+        "basePrice": "50.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "a196159c-5af5-528c-a811-775ab2b3f6a4",
+        "slug": "lychee-soda",
+        "category_id": "22ea3c8b-0f9b-57f0-9c13-a507938e4bcb",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000008",
+        "name": "Lychee Soda",
+        "description": "Sweet and floral lychee flavor mixed with sparkling soda for a refreshing tropical sip.",
+        "base_price": "50.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "c8b8e0e3-a76d-44d0-987a-9834ee309f1e",
+          "label": "16oz",
+          "price": "50.00",
+          "is_active": true,
+          "product_id": "a196159c-5af5-528c-a811-775ab2b3f6a4",
+          "sort_order": 0
+        },
+        {
+          "id": "05dcf9b5-bc8d-4b06-89d8-adfe4d4b1409",
+          "label": "22oz",
+          "price": "70.00",
+          "is_active": true,
+          "product_id": "a196159c-5af5-528c-a811-775ab2b3f6a4",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "720f30f3-c8d0-4589-bdbf-4470b4bab93b",
+        "alt_text": "Lychee Soda",
+        "product_id": "a196159c-5af5-528c-a811-775ab2b3f6a4",
+        "storage_path": "products/a196159c-5af5-528c-a811-775ab2b3f6a4/main.webp",
+        "bytes": 38114,
+        "sha256": "a6fa0291ea03acc8677f50e8a81f30130ec8a6a2deb6588f9839969ebbfa92bb",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:35:51.497736+00:00",
+        "basePrice": "120.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "a804510d-7534-5b34-86de-a296f18b9521",
+        "slug": "iced-nutella-latte-photo-p068",
+        "category_id": "a2e7e6f2-ed32-5bf5-8e7a-1243e9397910",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000011",
+        "name": "Nutella Latte",
+        "description": "Chocolate-hazelnut espresso blend served cold and creamy.",
+        "base_price": "120.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "3fa30595-71b9-456f-af0e-7f973186784f",
+          "label": "16oz",
+          "price": "120.00",
+          "is_active": true,
+          "product_id": "a804510d-7534-5b34-86de-a296f18b9521",
+          "sort_order": 0
+        },
+        {
+          "id": "5707828a-0351-4a4a-9a5c-36893103d65e",
+          "label": "22oz",
+          "price": "140.00",
+          "is_active": true,
+          "product_id": "a804510d-7534-5b34-86de-a296f18b9521",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "5b7bde67-f708-42b7-bc88-003609c2e96e",
+        "alt_text": "Nutella Latte",
+        "product_id": "a804510d-7534-5b34-86de-a296f18b9521",
+        "storage_path": "products/a804510d-7534-5b34-86de-a296f18b9521/main.webp",
+        "bytes": 46194,
+        "sha256": "c8e02a535c1aae222f5d6bc8bb19c2bee1f18cd6af7f9bc79a27a81167d3db3b",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:22:59.640672+00:00",
+        "basePrice": "80.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "a822905e-4947-5fb8-bde0-f2a98d3eda64",
+        "slug": "vietnamese-egg-coffee",
+        "category_id": "a2e7e6f2-ed32-5bf5-8e7a-1243e9397910",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000006",
+        "name": "Vietnamese Egg Coffee",
+        "description": "rich vietnamese coffee topped with a smooth, creamy egg foam for a bold and velvety indulgence.",
+        "base_price": "80.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "10a41358-95c8-4a41-857a-fd04b657fe14",
+          "label": "16oz",
+          "price": "80.00",
+          "is_active": true,
+          "product_id": "a822905e-4947-5fb8-bde0-f2a98d3eda64",
+          "sort_order": 0
+        },
+        {
+          "id": "600b787e-f9f5-4d99-904c-daaf780ab918",
+          "label": "22oz",
+          "price": "100.00",
+          "is_active": true,
+          "product_id": "a822905e-4947-5fb8-bde0-f2a98d3eda64",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "85bf17d2-7e28-4bec-b096-2ee8e8ded030",
+        "alt_text": "Vietnamese Egg Coffee",
+        "product_id": "a822905e-4947-5fb8-bde0-f2a98d3eda64",
+        "storage_path": "products/a822905e-4947-5fb8-bde0-f2a98d3eda64/main.webp",
+        "bytes": 51098,
+        "sha256": "bd82093d6034a84dfe380c007b1ffd77190cfdd7645eb26850d91b8af3d8c16f",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:44:43.19311+00:00",
+        "basePrice": "120.00",
+        "placeholder": false,
+        "availability": true
+      },
+      "product": {
+        "id": "ac37b113-8dee-5a3c-8338-d39b00ca90e5",
+        "slug": "menu-nutella-croffle",
+        "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000015",
+        "name": "Nutella Croffle",
+        "description": "",
+        "base_price": "120.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": false
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "d9143c8e-5d08-4ffd-9101-81d04361e2eb",
+        "alt_text": "Nutella Croffle",
+        "product_id": "ac37b113-8dee-5a3c-8338-d39b00ca90e5",
+        "storage_path": "products/ac37b113-8dee-5a3c-8338-d39b00ca90e5/main.webp",
+        "bytes": 8248,
+        "sha256": "b9c557586e528830d35d8859854b592a4292ba44031c560d6cf19d679c153bc3",
+        "width": 245,
+        "height": 245
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:12:05.933686+00:00",
+        "basePrice": "90.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "adafb36f-6c3d-56d7-a123-e808ded4281d",
+        "slug": "cookie-a-la-mode",
+        "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000005",
+        "name": "Cookie A La Mode",
+        "description": "Warm cookie served with creamy ice cream.",
+        "base_price": "90.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "3fbbc259-7294-44fa-8e71-a8410dec2aa3",
+        "alt_text": "Cookie A La Mode",
+        "product_id": "adafb36f-6c3d-56d7-a123-e808ded4281d",
+        "storage_path": "products/adafb36f-6c3d-56d7-a123-e808ded4281d/main.webp",
+        "bytes": 60596,
+        "sha256": "5ce3f70c079aae430f38cb4b1261affd20a748fa3c3c4498a187bab9bf5c4146",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:24:10.895714+00:00",
+        "basePrice": "50.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "aeca5523-4714-5b2e-91e2-2d2655e055d3",
+        "slug": "peach-mango-soda",
+        "category_id": "22ea3c8b-0f9b-57f0-9c13-a507938e4bcb",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000008",
+        "name": "Peach Mango Soda",
+        "description": "A tropical mix of peach and mango flavors with a fizzy refreshing finish.",
+        "base_price": "50.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "9d7a9c1b-6dd4-5fbe-a4c5-80c170e88ef8",
+          "label": "8oz",
+          "price": "50.00",
+          "is_active": true,
+          "product_id": "aeca5523-4714-5b2e-91e2-2d2655e055d3",
+          "sort_order": 0
+        },
+        {
+          "id": "b2d1b1ef-ad94-503a-83dd-8d0cdb3b54da",
+          "label": "12oz",
+          "price": "70.00",
+          "is_active": true,
+          "product_id": "aeca5523-4714-5b2e-91e2-2d2655e055d3",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "441efa89-5f23-4b09-afcd-67a315459130",
+        "alt_text": "Peach Mango Soda",
+        "product_id": "aeca5523-4714-5b2e-91e2-2d2655e055d3",
+        "storage_path": "products/aeca5523-4714-5b2e-91e2-2d2655e055d3/main.webp",
+        "bytes": 39108,
+        "sha256": "4c88e3474953686d916d37f7dda2d96eddb79a2ee51bf9a4d80d0699ce820f78",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-18T13:25:39.772426+00:00",
+        "basePrice": "90.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "b066327f-0090-56d2-b9c8-354e9c9ded5f",
+        "slug": "hot-latte",
+        "category_id": "a2e7e6f2-ed32-5bf5-8e7a-1243e9397910",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000012",
+        "name": "Latte",
+        "description": "Smooth espresso blended with creamy steamed milk for a mellow coffee experience.",
+        "base_price": "90.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "957c41fd-abd4-500b-b6c1-f2de63ac3b9d",
+          "label": "8oz",
+          "price": "90.00",
+          "is_active": true,
+          "product_id": "b066327f-0090-56d2-b9c8-354e9c9ded5f",
+          "sort_order": 0
+        },
+        {
+          "id": "a57a4993-29d5-5cfe-9d19-8e2747a59d03",
+          "label": "12oz",
+          "price": "100.00",
+          "is_active": true,
+          "product_id": "b066327f-0090-56d2-b9c8-354e9c9ded5f",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "a6d18d9c-9b6b-49a5-b5d3-acd20a0c13fb",
+        "alt_text": "Latte",
+        "product_id": "b066327f-0090-56d2-b9c8-354e9c9ded5f",
+        "storage_path": "products/b066327f-0090-56d2-b9c8-354e9c9ded5f/main.webp",
+        "bytes": 42644,
+        "sha256": "adb3bea82d55767d902f180eadccc1bc1d3dac31833d10f77d8ae60733f3fb81",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T05:20:13.089739+00:00",
+        "basePrice": "90.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "b15e69e3-6c70-51d6-ab07-c24be65f676d",
+        "slug": "ham-cheese-croissant",
+        "category_id": "f20e9cee-4747-5673-b382-8e158f7bbdcb",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000003",
+        "name": "Ham & Cheese Croissant",
+        "description": "Buttery croissant filled with savory ham and melted cheese.",
+        "base_price": "90.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "0a89a94e-fb23-4453-b5a7-3d4cb5eb20c9",
+        "alt_text": "Ham & Cheese Croissant",
+        "product_id": "b15e69e3-6c70-51d6-ab07-c24be65f676d",
+        "storage_path": "products/b15e69e3-6c70-51d6-ab07-c24be65f676d/main.webp",
+        "bytes": 52188,
+        "sha256": "c5e8865b6bdbc1dd40a0c4cca48f09a59dc27bfac96bd3da8b27a9009ba85cec",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-18T13:25:38.8652+00:00",
+        "basePrice": "50.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "b87b8acd-ed1f-5b9c-8397-c1e27643bd28",
+        "slug": "strawberry-soda",
+        "category_id": "22ea3c8b-0f9b-57f0-9c13-a507938e4bcb",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000008",
+        "name": "Strawberry Soda",
+        "description": "Fruity strawberry soda bursting with sweet, refreshing flavor.",
+        "base_price": "50.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "195ff681-bd07-4a58-a4e0-5a380aab40db",
+          "label": "16oz",
+          "price": "50.00",
+          "is_active": true,
+          "product_id": "b87b8acd-ed1f-5b9c-8397-c1e27643bd28",
+          "sort_order": 0
+        },
+        {
+          "id": "0c7513e7-2de0-48af-a474-ef9b5dc8328c",
+          "label": "22oz",
+          "price": "70.00",
+          "is_active": true,
+          "product_id": "b87b8acd-ed1f-5b9c-8397-c1e27643bd28",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "c1d726e7-aa42-4d4a-b2e6-a9fffc29183e",
+        "alt_text": "Strawberry Soda",
+        "product_id": "b87b8acd-ed1f-5b9c-8397-c1e27643bd28",
+        "storage_path": "products/b87b8acd-ed1f-5b9c-8397-c1e27643bd28/main.webp",
+        "bytes": 48410,
+        "sha256": "444f78dcaf0f7a60807ad747143fce586ed6ab164646f143d0d5a2c63459b671",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-18T13:25:38.927471+00:00",
+        "basePrice": "50.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "bc89c586-7a31-511e-a564-e0747960dd92",
+        "slug": "mango-soda",
+        "category_id": "22ea3c8b-0f9b-57f0-9c13-a507938e4bcb",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000008",
+        "name": "Mango Soda",
+        "description": "Tropical mango goodness mixed with soda for a sweet and bubbly refreshment.",
+        "base_price": "50.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "9cbdd09a-042c-4cb9-bd9e-b4aff24206d1",
+          "label": "16oz",
+          "price": "50.00",
+          "is_active": true,
+          "product_id": "bc89c586-7a31-511e-a564-e0747960dd92",
+          "sort_order": 0
+        },
+        {
+          "id": "b01c9afe-a5ef-495a-b525-c44bf9c4319b",
+          "label": "22oz",
+          "price": "70.00",
+          "is_active": true,
+          "product_id": "bc89c586-7a31-511e-a564-e0747960dd92",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "958ecc68-8216-4f07-9978-6401dd8c07e5",
+        "alt_text": "Mango Soda",
+        "product_id": "bc89c586-7a31-511e-a564-e0747960dd92",
+        "storage_path": "products/bc89c586-7a31-511e-a564-e0747960dd92/main.webp",
+        "bytes": 43974,
+        "sha256": "944c99e795876ce09bec269115c9ab1120e13d5440ccf4e41c4c330862fa31a1",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:11:22.602922+00:00",
+        "basePrice": "60.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "bcd376c9-684b-5aa7-9988-d3d31fa11375",
+        "slug": "chocolate-muffin",
+        "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000005",
+        "name": "Choco Muffin",
+        "description": "Soft chocolate muffin, rich and satisfying.",
+        "base_price": "60.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "292592ca-6f66-425f-8539-e3f36b918567",
+        "alt_text": "Choco Muffin",
+        "product_id": "bcd376c9-684b-5aa7-9988-d3d31fa11375",
+        "storage_path": "products/bcd376c9-684b-5aa7-9988-d3d31fa11375/main.webp",
+        "bytes": 60702,
+        "sha256": "c26f4da7ff1ebeea38398a270c244fe98f1a9362994cc64a73b4835af10b6679",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T05:20:24.706506+00:00",
+        "basePrice": "90.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "c58af6e8-4c45-506a-8750-3a9e2ca29227",
+        "slug": "tuna-croissant",
+        "category_id": "f20e9cee-4747-5673-b382-8e158f7bbdcb",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000003",
+        "name": "Tuna Croissant",
+        "description": "Croissant filled with creamy seasoned tuna.",
+        "base_price": "90.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "c5c53366-b174-4f31-9473-eeb99769e8bd",
+        "alt_text": "Tuna Croissant",
+        "product_id": "c58af6e8-4c45-506a-8750-3a9e2ca29227",
+        "storage_path": "products/c58af6e8-4c45-506a-8750-3a9e2ca29227/main.webp",
+        "bytes": 59134,
+        "sha256": "20f36d06064a1ae5d0e4d0b9b0c41d4b70810c1fd091e20235a1c82ceaac9f16",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:40:48.215101+00:00",
+        "basePrice": "120.00",
+        "placeholder": false,
+        "availability": true
+      },
+      "product": {
+        "id": "c962cfc9-5638-5473-8105-ce7662cf998c",
+        "slug": "signature-coffee-earvin-s-brew",
+        "category_id": "a2e7e6f2-ed32-5bf5-8e7a-1243e9397910",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000013",
+        "name": "Earvin’s Brew",
+        "description": "Earvins Brew Special / Premium Roast (Hot/Ice)",
+        "base_price": "120.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": false
+      },
+      "sizes": [
+        {
+          "id": "cf88ce4b-ba14-5dd0-82ce-256618fca625",
+          "label": "8oz",
+          "price": "120.00",
+          "is_active": true,
+          "product_id": "c962cfc9-5638-5473-8105-ce7662cf998c",
+          "sort_order": 0
+        },
+        {
+          "id": "17eac313-72c1-5ab8-bff7-310c7b7b61da",
+          "label": "12oz",
+          "price": "130.00",
+          "is_active": true,
+          "product_id": "c962cfc9-5638-5473-8105-ce7662cf998c",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "b7fa60f5-49a8-42d5-ac58-0c07b525835b",
+        "alt_text": "Earvin’s Brew",
+        "product_id": "c962cfc9-5638-5473-8105-ce7662cf998c",
+        "storage_path": "products/c962cfc9-5638-5473-8105-ce7662cf998c/main.webp",
+        "bytes": 15364,
+        "sha256": "3618c520154206670eb0544651ab8fd52bd39e0cfac68f219aac5d94f27c8c49",
+        "width": 262,
+        "height": 262
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:56:50.371834+00:00",
+        "basePrice": "119.00",
+        "placeholder": false,
+        "availability": true
+      },
+      "product": {
+        "id": "ca3d1fbb-9338-59ca-8830-cb4b2c6b9441",
+        "slug": "menu-thick-bacon-egg",
+        "category_id": "96aceed7-7d13-57d0-bdb0-2f3b83c474cb",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000014",
+        "name": "Thick Bacon & Egg",
+        "description": "",
+        "base_price": "119.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": false
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "c3d7c245-924b-4ba1-a676-d98d9f1b9598",
+        "alt_text": "Thick Bacon & Egg",
+        "product_id": "ca3d1fbb-9338-59ca-8830-cb4b2c6b9441",
+        "storage_path": "products/ca3d1fbb-9338-59ca-8830-cb4b2c6b9441/main.webp",
+        "bytes": 24100,
+        "sha256": "3165822e6877e8812c32249d2dbeb4cfebbf941a5ffe5d327aa22aa923f13656",
+        "width": 420,
+        "height": 420
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:56:22.66887+00:00",
+        "basePrice": "190.00",
+        "placeholder": false,
+        "availability": true
+      },
+      "product": {
+        "id": "cb5b1ab6-059e-52b3-8d07-e818a9010e5b",
+        "slug": "pasta-creamy-truffle",
+        "category_id": "eb200d8d-97dd-53c0-ab3c-9798edcf10b2",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000001",
+        "name": "Creamy Truffle",
+        "description": "Creamy pasta infused with aromatic truffle flavor.",
+        "base_price": "190.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": false
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "f2744d5a-357f-4cf0-a395-9a8dab1359dc",
+        "alt_text": "Creamy Truffle",
+        "product_id": "cb5b1ab6-059e-52b3-8d07-e818a9010e5b",
+        "storage_path": "products/cb5b1ab6-059e-52b3-8d07-e818a9010e5b/main.webp",
+        "bytes": 40622,
+        "sha256": "9b6c572ab7a31d8f442639fe4c11037c07b8196c3b9e5cdc3e30bd699a243e1e",
+        "width": 496,
+        "height": 496
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:44:52.683335+00:00",
+        "basePrice": "220.00",
+        "placeholder": false,
+        "availability": true
+      },
+      "product": {
+        "id": "cf97554d-db58-5d44-8b5d-70e21c6d8a77",
+        "slug": "menu-loaded-nachos",
+        "category_id": "3e8a8db0-1203-50df-95de-2efd3dfe071b",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000016",
+        "name": "Loaded Nachos",
+        "description": "",
+        "base_price": "220.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": false
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "d2b72d99-7d96-4442-9dcd-6e9b1e93f256",
+        "alt_text": "Loaded Nachos",
+        "product_id": "cf97554d-db58-5d44-8b5d-70e21c6d8a77",
+        "storage_path": "products/cf97554d-db58-5d44-8b5d-70e21c6d8a77/main.webp",
+        "bytes": 113944,
+        "sha256": "14cbf1e5ced2453d01600b70723933e06a44f97f9c049a14c393d33c4e86fcbf",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:26:12.982431+00:00",
+        "basePrice": "120.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "d0b83871-2c87-5c3c-88be-700b92a18259",
+        "slug": "java-chip-frost",
+        "category_id": "a2e7e6f2-ed32-5bf5-8e7a-1243e9397910",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000009",
+        "name": "Java Chip Frost",
+        "description": "Coffee frappe blended with chocolate chips for extra texture.",
+        "base_price": "120.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "bcf2d419-0f10-4e09-ad07-4fc6e6dd8d4f",
+          "label": "16oz",
+          "price": "120.00",
+          "is_active": true,
+          "product_id": "d0b83871-2c87-5c3c-88be-700b92a18259",
+          "sort_order": 0
+        },
+        {
+          "id": "f795cab4-d26b-4cb0-a365-a7f410d1993c",
+          "label": "22oz",
+          "price": "140.00",
+          "is_active": true,
+          "product_id": "d0b83871-2c87-5c3c-88be-700b92a18259",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "9a779cc0-9238-4d70-966c-407f2961a820",
+        "alt_text": "Java Chip Frost",
+        "product_id": "d0b83871-2c87-5c3c-88be-700b92a18259",
+        "storage_path": "products/d0b83871-2c87-5c3c-88be-700b92a18259/main.webp",
+        "bytes": 49838,
+        "sha256": "8157eaf44575ffd479ffeeffc828bb038126d7db089755cafddce96b413e1747",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-18T13:25:38.834004+00:00",
+        "basePrice": "50.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "d2ae8eac-ab73-5326-ab7f-914859a6f106",
+        "slug": "green-apple-soda",
+        "category_id": "22ea3c8b-0f9b-57f0-9c13-a507938e4bcb",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000008",
+        "name": "Green Apple Soda",
+        "description": "Crisp green apple flavor blended with sparkling soda, sweet and tangy.",
+        "base_price": "50.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "94d7b5b5-fd4e-4110-a85e-589cd75bbf3f",
+          "label": "16oz",
+          "price": "50.00",
+          "is_active": true,
+          "product_id": "d2ae8eac-ab73-5326-ab7f-914859a6f106",
+          "sort_order": 0
+        },
+        {
+          "id": "f1114444-0def-4879-8ec8-daa142a50f1c",
+          "label": "22oz",
+          "price": "70.00",
+          "is_active": true,
+          "product_id": "d2ae8eac-ab73-5326-ab7f-914859a6f106",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "4c546f9e-e550-4ffe-ae32-78d65694cca0",
+        "alt_text": "Green Apple Soda",
+        "product_id": "d2ae8eac-ab73-5326-ab7f-914859a6f106",
+        "storage_path": "products/d2ae8eac-ab73-5326-ab7f-914859a6f106/main.webp",
+        "bytes": 37616,
+        "sha256": "df76c3acadbfdc45fcd8e970f7592d5978d1eab44136cc8068e73ff18f830031",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:32:04.61223+00:00",
+        "basePrice": "90.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "d3b4f94f-44a4-5dc4-a63a-f099cd4b2c21",
+        "slug": "iced-americano",
+        "category_id": "a2e7e6f2-ed32-5bf5-8e7a-1243e9397910",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000011",
+        "name": "Iced Americano",
+        "description": "Chilled espresso and water served over ice for a crisp coffee kick.",
+        "base_price": "90.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "ec97bfb6-5828-4347-b3db-f782415e022c",
+          "label": "16oz",
+          "price": "90.00",
+          "is_active": true,
+          "product_id": "d3b4f94f-44a4-5dc4-a63a-f099cd4b2c21",
+          "sort_order": 0
+        },
+        {
+          "id": "4f8f89af-1b50-48e5-8a00-53ef84026b14",
+          "label": "22oz",
+          "price": "100.00",
+          "is_active": true,
+          "product_id": "d3b4f94f-44a4-5dc4-a63a-f099cd4b2c21",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "04bd743c-9ffb-4639-9113-cc681010f9e5",
+        "alt_text": "Iced Americano",
+        "product_id": "d3b4f94f-44a4-5dc4-a63a-f099cd4b2c21",
+        "storage_path": "products/d3b4f94f-44a4-5dc4-a63a-f099cd4b2c21/main.webp",
+        "bytes": 52512,
+        "sha256": "d99ebb5a0f3b0e6b77154cbda474b0fa3e6c80c96df5b44554e950809060a5c5",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-18T13:25:39.961975+00:00",
+        "basePrice": "100.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "d4187386-725e-5dbb-876c-776c3b80bbf0",
+        "slug": "hot-caramel-macchiato",
+        "category_id": "a2e7e6f2-ed32-5bf5-8e7a-1243e9397910",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000012",
+        "name": "Caramel Macchiato",
+        "description": "Espresso layered with milk and caramel drizzle, sweet and smooth.",
+        "base_price": "100.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "c5d396bf-8f9c-510e-a6db-d515075bd871",
+          "label": "8oz",
+          "price": "100.00",
+          "is_active": true,
+          "product_id": "d4187386-725e-5dbb-876c-776c3b80bbf0",
+          "sort_order": 0
+        },
+        {
+          "id": "bffc2626-67b3-5f0f-ba20-ea99638ddfbc",
+          "label": "12oz",
+          "price": "115.00",
+          "is_active": true,
+          "product_id": "d4187386-725e-5dbb-876c-776c3b80bbf0",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "c1ff9a0e-0299-4599-8cdb-b882a2e55681",
+        "alt_text": "Caramel Macchiato",
+        "product_id": "d4187386-725e-5dbb-876c-776c3b80bbf0",
+        "storage_path": "products/d4187386-725e-5dbb-876c-776c3b80bbf0/main.webp",
+        "bytes": 51980,
+        "sha256": "07159ee0b1e6e711e4e0e315f412e8812d5995ffd7bfcf21c7d8afd63855c7e8",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:28:46.581028+00:00",
+        "basePrice": "115.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "d75160ac-ae11-5e95-b644-cb304a55ebb4",
+        "slug": "iced-caramel-macchiato",
+        "category_id": "a2e7e6f2-ed32-5bf5-8e7a-1243e9397910",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000011",
+        "name": "Caramel Macchiato",
+        "description": "Layered iced espresso, milk, and caramel drizzle.",
+        "base_price": "115.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "07270911-38c4-54b8-b7b5-c4af0217b389",
+          "label": "8oz",
+          "price": "115.00",
+          "is_active": true,
+          "product_id": "d75160ac-ae11-5e95-b644-cb304a55ebb4",
+          "sort_order": 0
+        },
+        {
+          "id": "85ecfbce-c2bc-5af3-a5c0-b8bb28e5a782",
+          "label": "12oz",
+          "price": "130.00",
+          "is_active": true,
+          "product_id": "d75160ac-ae11-5e95-b644-cb304a55ebb4",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "75a0011c-f7bc-4263-9414-fb4c700d8ab2",
+        "alt_text": "Caramel Macchiato",
+        "product_id": "d75160ac-ae11-5e95-b644-cb304a55ebb4",
+        "storage_path": "products/d75160ac-ae11-5e95-b644-cb304a55ebb4/main.webp",
+        "bytes": 35644,
+        "sha256": "6961e327fca2180a7ca8b76373edb05179e61e4b02faf8c046360647610a1120",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:44:41.219385+00:00",
+        "basePrice": "90.00",
+        "placeholder": false,
+        "availability": true
+      },
+      "product": {
+        "id": "dae58e8e-1e06-544f-8f89-dddca57f6165",
+        "slug": "menu-sugar-croffle",
+        "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000015",
+        "name": "Sugar Croffle",
+        "description": "",
+        "base_price": "90.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": false
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "08d5ebe8-72d7-4f90-9077-25b3105ed0a6",
+        "alt_text": "Sugar Croffle",
+        "product_id": "dae58e8e-1e06-544f-8f89-dddca57f6165",
+        "storage_path": "products/dae58e8e-1e06-544f-8f89-dddca57f6165/main.webp",
+        "bytes": 10710,
+        "sha256": "cefb837802925ae62bafe39a99a1ee88c42042dc98c4e5779d653f52a87a006a",
+        "width": 265,
+        "height": 265
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T05:20:46.764954+00:00",
+        "basePrice": "90.00",
+        "placeholder": false,
+        "availability": true
+      },
+      "product": {
+        "id": "dc69e67e-1485-5032-8078-06a0de88e0dc",
+        "slug": "bacon-cheese-croissant",
+        "category_id": "f20e9cee-4747-5673-b382-8e158f7bbdcb",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000003",
+        "name": "Bacon & Cheese Croissant",
+        "description": "Crispy bacon and cheese inside a warm flaky croissant.",
+        "base_price": "90.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": false
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "92c0304b-e066-4e01-a2a7-26268db3dfd0",
+        "alt_text": "Bacon & Cheese Croissant",
+        "product_id": "dc69e67e-1485-5032-8078-06a0de88e0dc",
+        "storage_path": "products/dc69e67e-1485-5032-8078-06a0de88e0dc/main.webp",
+        "bytes": 57526,
+        "sha256": "7e795f07e3cb2384d64806476e48a69ee94b14c912e26de4ef7cb3aeb086cc09",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:45:00.208342+00:00",
+        "basePrice": "120.00",
+        "placeholder": false,
+        "availability": true
+      },
+      "product": {
+        "id": "e1b07ec5-7f70-5bd8-8fbe-b99f89dc4da3",
+        "slug": "menu-blueberry-croffle",
+        "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000015",
+        "name": "Blueberry Croffle",
+        "description": "",
+        "base_price": "120.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": false
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "f6d79b74-030c-48e0-9ba9-befa10ab74c9",
+        "alt_text": "Blueberry Croffle",
+        "product_id": "e1b07ec5-7f70-5bd8-8fbe-b99f89dc4da3",
+        "storage_path": "products/e1b07ec5-7f70-5bd8-8fbe-b99f89dc4da3/main.webp",
+        "bytes": 11086,
+        "sha256": "be77f8b07be7b1fa700444b8c5d58d8aa5f70fecf6568e1711f88d0016977f3e",
+        "width": 255,
+        "height": 255
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:56:48.337284+00:00",
+        "basePrice": "129.00",
+        "placeholder": false,
+        "availability": true
+      },
+      "product": {
+        "id": "e485d6bd-5eac-5e8e-800c-ef771a85c4ef",
+        "slug": "menu-tapa-egg",
+        "category_id": "96aceed7-7d13-57d0-bdb0-2f3b83c474cb",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000014",
+        "name": "Tapa & Egg",
+        "description": "",
+        "base_price": "129.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": false
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "54d047ae-17cc-4a5f-a507-bdfdbce36ae0",
+        "alt_text": "Tapa & Egg",
+        "product_id": "e485d6bd-5eac-5e8e-800c-ef771a85c4ef",
+        "storage_path": "products/e485d6bd-5eac-5e8e-800c-ef771a85c4ef/main.webp",
+        "bytes": 28698,
+        "sha256": "eb40a8b478fd6175f061432c128094fdbf061c422149f02ed18433e972c137d0",
+        "width": 420,
+        "height": 420
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:26:06.614093+00:00",
+        "basePrice": "110.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "e6970f60-383f-5247-9129-6f1bba4289ce",
+        "slug": "iced-matcha",
+        "category_id": "22ea3c8b-0f9b-57f0-9c13-a507938e4bcb",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000010",
+        "name": "Iced Matcha Latte",
+        "description": "Smooth earthy matcha with milk, served hot or iced.",
+        "base_price": "110.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "dc9f9a85-b55e-4a69-83fb-ae0d92dc318a",
+          "label": "16oz",
+          "price": "110.00",
+          "is_active": true,
+          "product_id": "e6970f60-383f-5247-9129-6f1bba4289ce",
+          "sort_order": 0
+        },
+        {
+          "id": "dfabd1a6-bc60-4a94-86a0-d4e7dce612c9",
+          "label": "22oz",
+          "price": "120.00",
+          "is_active": true,
+          "product_id": "e6970f60-383f-5247-9129-6f1bba4289ce",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "aa4eee04-e345-4b7b-b5b6-a874758489bd",
+        "alt_text": "Iced Matcha Latte",
+        "product_id": "e6970f60-383f-5247-9129-6f1bba4289ce",
+        "storage_path": "products/e6970f60-383f-5247-9129-6f1bba4289ce/main.webp",
+        "bytes": 34352,
+        "sha256": "f1f804f823c768b59412f6446834d3dc1770487b73dc3dca683c8e5db98906f3",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-18T13:25:39.864233+00:00",
+        "basePrice": "100.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "e88e0ae3-1cd6-516b-bcfa-014c54c4edca",
+        "slug": "hot-vietnamese-latte",
+        "category_id": "a2e7e6f2-ed32-5bf5-8e7a-1243e9397910",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000012",
+        "name": "Vietnamese Latte",
+        "description": "Strong coffee with sweet condensed milk, bold and silky.",
+        "base_price": "100.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "93c672fb-4a5d-507d-b384-feccfb385e51",
+          "label": "8oz",
+          "price": "100.00",
+          "is_active": true,
+          "product_id": "e88e0ae3-1cd6-516b-bcfa-014c54c4edca",
+          "sort_order": 0
+        },
+        {
+          "id": "5b9039c2-1267-503f-8c17-81a8fc1bb185",
+          "label": "12oz",
+          "price": "115.00",
+          "is_active": true,
+          "product_id": "e88e0ae3-1cd6-516b-bcfa-014c54c4edca",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "ae3ce217-d266-4507-a61c-071bd7f6722f",
+        "alt_text": "Vietnamese Latte",
+        "product_id": "e88e0ae3-1cd6-516b-bcfa-014c54c4edca",
+        "storage_path": "products/e88e0ae3-1cd6-516b-bcfa-014c54c4edca/main.webp",
+        "bytes": 62716,
+        "sha256": "6f6abda53abb2e491d75f969d05b0d83af7c2baa672f239f299020351356b37a",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:11:54.535223+00:00",
+        "basePrice": "60.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "ea46b70d-d07f-558c-a856-ac3463dfa559",
+        "slug": "red-velvet-cookie",
+        "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000005",
+        "name": "Red Velvet Cookies",
+        "description": "Rich red velvet cookie with soft chewy center.",
+        "base_price": "60.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "ad667ac4-5ab9-4fe3-9d37-62d4acdb8bb7",
+        "alt_text": "Red Velvet Cookies",
+        "product_id": "ea46b70d-d07f-558c-a856-ac3463dfa559",
+        "storage_path": "products/ea46b70d-d07f-558c-a856-ac3463dfa559/main.webp",
+        "bytes": 76720,
+        "sha256": "695555b4581475ddd1f592ce79e06dc8a4d0b1ad6f8c1adf0a3b430364b1778a",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:11:36.761264+00:00",
+        "basePrice": "60.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "eb624e04-d97e-58f0-b8d3-484eded882cc",
+        "slug": "cheese-roll",
+        "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000005",
+        "name": "Cheese Roll",
+        "description": "Soft bread roll filled with creamy cheese.",
+        "base_price": "60.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "b246e3c9-65c0-4103-96bf-5b131f6f6690",
+        "alt_text": "Cheese Roll",
+        "product_id": "eb624e04-d97e-58f0-b8d3-484eded882cc",
+        "storage_path": "products/eb624e04-d97e-58f0-b8d3-484eded882cc/main.webp",
+        "bytes": 39990,
+        "sha256": "2b7fa348993caa0f29bbd2b3f404c95306a61f9e203f56b539cf1c9500c2a1bc",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:56:24.307216+00:00",
+        "basePrice": "100.00",
+        "placeholder": false,
+        "availability": true
+      },
+      "product": {
+        "id": "ec130dbd-82f6-5f88-b742-8b530d442787",
+        "slug": "pasta-spaghetti",
+        "category_id": "eb200d8d-97dd-53c0-ab3c-9798edcf10b2",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000001",
+        "name": "Spaghetti",
+        "description": "Classic pasta in rich tomato sauce.",
+        "base_price": "100.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": false
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "5812aee8-fffb-4c75-b91d-bada9f36d620",
+        "alt_text": "Spaghetti",
+        "product_id": "ec130dbd-82f6-5f88-b742-8b530d442787",
+        "storage_path": "products/ec130dbd-82f6-5f88-b742-8b530d442787/main.webp",
+        "bytes": 51186,
+        "sha256": "5c5837b1c86f78d411cf0f62af8c6e25cc8f2feb38c12097b7630b73a5efe7c8",
+        "width": 508,
+        "height": 508
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T04:06:23.993761+00:00",
+        "basePrice": "105.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "ee2f5d5e-354e-5016-8439-cc5d284751b8",
+        "slug": "pistachio-cookie",
+        "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000005",
+        "name": "Pistachio Cookie",
+        "description": "soft and chewy cookie loaded with crunchy pistachios and rich chocolate chunks for the perfect nutty and chocolatey treat.",
+        "base_price": "105.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "679d9bff-baf4-4faf-9b82-e004e8114f24",
+        "alt_text": "Pistachio Cookie",
+        "product_id": "ee2f5d5e-354e-5016-8439-cc5d284751b8",
+        "storage_path": "products/ee2f5d5e-354e-5016-8439-cc5d284751b8/main.webp",
+        "bytes": 102830,
+        "sha256": "80a8d113340835657e5d4287215393a76bee45d5179d46747256a32c7c3ab2d2",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-18T13:25:39.248428+00:00",
+        "basePrice": "110.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "ef637cc2-d7d0-5467-ab81-53d7efe72384",
+        "slug": "biscoff-milk",
+        "category_id": "22ea3c8b-0f9b-57f0-9c13-a507938e4bcb",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000010",
+        "name": "Biscoff Milk Grab",
+        "description": "Creamy milk blended with caramelized biscuit flavor.",
+        "base_price": "110.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "9308a8d3-2a28-496c-8d6d-fe1cd2aa3882",
+          "label": "16oz",
+          "price": "110.00",
+          "is_active": true,
+          "product_id": "ef637cc2-d7d0-5467-ab81-53d7efe72384",
+          "sort_order": 0
+        },
+        {
+          "id": "88422675-4807-4b98-8254-5e415f2180a4",
+          "label": "22oz",
+          "price": "120.00",
+          "is_active": true,
+          "product_id": "ef637cc2-d7d0-5467-ab81-53d7efe72384",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "43e1d07a-cc89-4224-b844-bedf4a7e58d1",
+        "alt_text": "Biscoff Milk Grab",
+        "product_id": "ef637cc2-d7d0-5467-ab81-53d7efe72384",
+        "storage_path": "products/ef637cc2-d7d0-5467-ab81-53d7efe72384/main.webp",
+        "bytes": 41528,
+        "sha256": "b61d4391ec048ad5002766ac4b6d644c56a2b9e27fba17a461b396203f83cde1",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:56:26.663145+00:00",
+        "basePrice": "130.00",
+        "placeholder": false,
+        "availability": true
+      },
+      "product": {
+        "id": "f0431f89-9690-5f9f-a940-747703255f26",
+        "slug": "pasta-carbonara",
+        "category_id": "eb200d8d-97dd-53c0-ab3c-9798edcf10b2",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000001",
+        "name": "Carbonara",
+        "description": "Creamy pasta with savory sauce and cheese.",
+        "base_price": "130.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": false
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "124b3fe2-14dd-4df2-aa8d-14ed10464787",
+        "alt_text": "Carbonara",
+        "product_id": "f0431f89-9690-5f9f-a940-747703255f26",
+        "storage_path": "products/f0431f89-9690-5f9f-a940-747703255f26/main.webp",
+        "bytes": 52296,
+        "sha256": "c45b364cc72bbee59f91289b5a298570685f695a9bbaaec57cb6434e9e08830f",
+        "width": 496,
+        "height": 496
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:35:20.690665+00:00",
+        "basePrice": "115.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "f09a166c-650b-5f5a-9f0a-56257a67f35f",
+        "slug": "iced-white-mocha-photo-p075",
+        "category_id": "a2e7e6f2-ed32-5bf5-8e7a-1243e9397910",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000011",
+        "name": "Iced White Mocha",
+        "description": "Iced espresso blended with creamy white chocolate milk.",
+        "base_price": "115.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "162a121d-66fd-42cd-a33b-b988941522a0",
+          "label": "16oz",
+          "price": "115.00",
+          "is_active": true,
+          "product_id": "f09a166c-650b-5f5a-9f0a-56257a67f35f",
+          "sort_order": 0
+        },
+        {
+          "id": "52c2a1a7-32ac-4100-95d6-3f2e76542c0d",
+          "label": "22oz",
+          "price": "130.00",
+          "is_active": true,
+          "product_id": "f09a166c-650b-5f5a-9f0a-56257a67f35f",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "ceb08702-07cf-446b-a15e-f399301dbfe3",
+        "alt_text": "Iced White Mocha with Whipped Cream",
+        "product_id": "f09a166c-650b-5f5a-9f0a-56257a67f35f",
+        "storage_path": "products/f09a166c-650b-5f5a-9f0a-56257a67f35f/main.webp",
+        "bytes": 37058,
+        "sha256": "f98c4ff58a88f40649fa0f1868ca70174adadd69d37bfa70330c8e56fab9e882",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T05:20:13.928191+00:00",
+        "basePrice": "195.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "f418818d-9235-5c78-8a23-05f91dcf328a",
+        "slug": "clubhouse-sandwich",
+        "category_id": "f20e9cee-4747-5673-b382-8e158f7bbdcb",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000003",
+        "name": "Clubhouse",
+        "description": "Loaded sandwich with meat, veggies, and sauce on toasted bread.",
+        "base_price": "195.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "cc28daa7-cb9b-429f-943e-467fed0c876c",
+        "alt_text": "Clubhouse",
+        "product_id": "f418818d-9235-5c78-8a23-05f91dcf328a",
+        "storage_path": "products/f418818d-9235-5c78-8a23-05f91dcf328a/main.webp",
+        "bytes": 83522,
+        "sha256": "6b79fb4a1bccf3e5c783092d2849765d8031c947afb2f242d7c11a349562e396",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:26:10.196791+00:00",
+        "basePrice": "120.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "f4bf46e7-062b-5c0a-8b9d-595c8820bbe9",
+        "slug": "blueberry-yogurt-frost",
+        "category_id": "22ea3c8b-0f9b-57f0-9c13-a507938e4bcb",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000009",
+        "name": "Blueberry Yogurt Frost",
+        "description": "Sparkling blueberry yogurt-inspired cooler.",
+        "base_price": "120.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "2ef14545-225a-43a0-93e7-ab2ede074063",
+          "label": "16oz",
+          "price": "120.00",
+          "is_active": true,
+          "product_id": "f4bf46e7-062b-5c0a-8b9d-595c8820bbe9",
+          "sort_order": 0
+        },
+        {
+          "id": "f300e851-9f69-41e7-a4ee-69e6360a214b",
+          "label": "22oz",
+          "price": "140.00",
+          "is_active": true,
+          "product_id": "f4bf46e7-062b-5c0a-8b9d-595c8820bbe9",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "7ba97aa1-52b1-495d-915b-5f90c8519078",
+        "alt_text": "Blueberry Yogurt Frost",
+        "product_id": "f4bf46e7-062b-5c0a-8b9d-595c8820bbe9",
+        "storage_path": "products/f4bf46e7-062b-5c0a-8b9d-595c8820bbe9/main.webp",
+        "bytes": 40460,
+        "sha256": "6dba496461408e4f80edf3d0b4ad66ae4975b2fbf569df625bff9032cb708383",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:56:48.961984+00:00",
+        "basePrice": "119.00",
+        "placeholder": false,
+        "availability": true
+      },
+      "product": {
+        "id": "f67f8a65-b31b-594c-8e21-67686c0f3450",
+        "slug": "menu-spam-egg",
+        "category_id": "96aceed7-7d13-57d0-bdb0-2f3b83c474cb",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000014",
+        "name": "Spam & Egg",
+        "description": "",
+        "base_price": "119.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": false
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "62cad04d-066c-469d-8127-9d8d6c5cf895",
+        "alt_text": "Spam & Egg",
+        "product_id": "f67f8a65-b31b-594c-8e21-67686c0f3450",
+        "storage_path": "products/f67f8a65-b31b-594c-8e21-67686c0f3450/main.webp",
+        "bytes": 27676,
+        "sha256": "e63e0e0864faab6359aa37f081032f0e93dc4d4629f5fecb3aa457c6c066ab09",
+        "width": 420,
+        "height": 420
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T05:20:28.190726+00:00",
+        "basePrice": "80.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "f6ee38fc-e97a-54f8-902a-91fa77aecd22",
+        "slug": "tuna-sandwich",
+        "category_id": "f20e9cee-4747-5673-b382-8e158f7bbdcb",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000003",
+        "name": "Tuna Sandwich",
+        "description": "Creamy tuna filling served on soft bread for a light bite.",
+        "base_price": "80.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "ca6311e2-077a-4e94-af0a-5fbd82fcab5b",
+        "alt_text": "Tuna Sandwich",
+        "product_id": "f6ee38fc-e97a-54f8-902a-91fa77aecd22",
+        "storage_path": "products/f6ee38fc-e97a-54f8-902a-91fa77aecd22/main.webp",
+        "bytes": 70844,
+        "sha256": "5f43f708df829c86e7b3e5dec5d651e81fb3fc4cfb98a07b911222b36b4caec6",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:52:19.369903+00:00",
+        "basePrice": "120.00",
+        "placeholder": false,
+        "availability": true
+      },
+      "product": {
+        "id": "f8102dd3-2a3c-5e79-815d-a97a29598020",
+        "slug": "cakes-tiramisu-matcha",
+        "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000002",
+        "name": "Tiramisu Matcha",
+        "description": "Coffee-soaked cake layered with cream and matcha.",
+        "base_price": "120.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": false
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "5696f5f7-1e20-4f6e-b970-36b9181cf3b3",
+        "alt_text": "Tiramisu Matcha",
+        "product_id": "f8102dd3-2a3c-5e79-815d-a97a29598020",
+        "storage_path": "products/f8102dd3-2a3c-5e79-815d-a97a29598020/main.webp",
+        "bytes": 22170,
+        "sha256": "07cbe2cbac248c149dbbe997b048361189a486585981c17b0af3f6905f19a6ea",
+        "width": 421,
+        "height": 421
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:53:19.78864+00:00",
+        "basePrice": "120.00",
+        "placeholder": false,
+        "availability": true
+      },
+      "product": {
+        "id": "f9387999-3975-5674-8557-9e605979eb4e",
+        "slug": "menu-biscoff-croffle",
+        "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000015",
+        "name": "Biscoff Croffle",
+        "description": "",
+        "base_price": "120.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": false
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "1cb069da-bb32-4e23-a569-579ea9fd782c",
+        "alt_text": "Biscoff Croffle",
+        "product_id": "f9387999-3975-5674-8557-9e605979eb4e",
+        "storage_path": "products/f9387999-3975-5674-8557-9e605979eb4e/main.webp",
+        "bytes": 11006,
+        "sha256": "ce582b2111494d4ec91d5c395ce12832c7f11e13011f5a9e1b7626da00567a2f",
+        "width": 275,
+        "height": 275
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-18T13:25:38.487158+00:00",
+        "basePrice": "100.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "fa152e68-a90d-5257-84a8-958b4a43da5f",
+        "slug": "matcha-egg-creme",
+        "category_id": "22ea3c8b-0f9b-57f0-9c13-a507938e4bcb",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000006",
+        "name": "Matcha Egg Creme",
+        "description": "earthy matcha blended with milk and topped with rich, creamy egg foam for a smooth and delightful green tea treat.",
+        "base_price": "100.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "e58c965d-efb5-4bf3-9cb0-b76c4054c612",
+          "label": "16oz",
+          "price": "100.00",
+          "is_active": true,
+          "product_id": "fa152e68-a90d-5257-84a8-958b4a43da5f",
+          "sort_order": 0
+        },
+        {
+          "id": "5fa63cd9-d406-43fc-b262-6ea2c96d0678",
+          "label": "22oz",
+          "price": "120.00",
+          "is_active": true,
+          "product_id": "fa152e68-a90d-5257-84a8-958b4a43da5f",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "ea8d5666-c673-46d9-ba77-ea99dca7ad33",
+        "alt_text": "Matcha Egg Creme",
+        "product_id": "fa152e68-a90d-5257-84a8-958b4a43da5f",
+        "storage_path": "products/fa152e68-a90d-5257-84a8-958b4a43da5f/main.webp",
+        "bytes": 58888,
+        "sha256": "9d8320b7c820c966c060aa1581ccfcfefefb739610e55dec61144e2f2af1c858",
+        "width": 640,
+        "height": 640
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:44:46.597766+00:00",
+        "basePrice": "80.00",
+        "placeholder": false,
+        "availability": true
+      },
+      "product": {
+        "id": "fc9de43c-0819-5b89-8a80-e1a735bfe63a",
+        "slug": "menu-classic-croffle",
+        "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000015",
+        "name": "Classic Croffle",
+        "description": "",
+        "base_price": "80.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": false
+      },
+      "sizes": [],
+      "sweetness": [],
+      "image": {
+        "id": "83753157-8813-47cd-a70f-ac592a990728",
+        "alt_text": "Classic Croffle",
+        "product_id": "fc9de43c-0819-5b89-8a80-e1a735bfe63a",
+        "storage_path": "products/fc9de43c-0819-5b89-8a80-e1a735bfe63a/main.webp",
+        "bytes": 8104,
+        "sha256": "3c0ac95e1ab3aca87bd4f4c9249e529769b8230a1c01cc80d7f370dc84be2f15",
+        "width": 240,
+        "height": 240
+      }
+    },
+    {
+      "source": {
+        "updatedAt": "2026-10-21T03:33:34.4129+00:00",
+        "basePrice": "105.00",
+        "placeholder": true,
+        "availability": true
+      },
+      "product": {
+        "id": "fe0dc64a-dc70-5c87-bfb7-85c5a774e80d",
+        "slug": "iced-cappuccino",
+        "category_id": "a2e7e6f2-ed32-5bf5-8e7a-1243e9397910",
+        "menu_section_id": "eb100010-0000-5000-8000-000000000011",
+        "name": "Iced Cappuccino",
+        "description": "Iced espresso with milk and foam, refreshing and creamy.",
+        "base_price": "105.00",
+        "is_archived": false,
+        "is_available": false,
+        "catalog_publication_state": "draft",
+        "price_is_approved": false,
+        "price_is_test_placeholder": true
+      },
+      "sizes": [
+        {
+          "id": "0756b46d-b32f-481c-90b5-5905ed7862a3",
+          "label": "16oz",
+          "price": "105.00",
+          "is_active": true,
+          "product_id": "fe0dc64a-dc70-5c87-bfb7-85c5a774e80d",
+          "sort_order": 0
+        },
+        {
+          "id": "d7477a72-bffe-4dc1-97fb-ace84241ea92",
+          "label": "22oz",
+          "price": "115.00",
+          "is_active": true,
+          "product_id": "fe0dc64a-dc70-5c87-bfb7-85c5a774e80d",
+          "sort_order": 1
+        }
+      ],
+      "sweetness": [],
+      "image": {
+        "id": "fe535957-5162-42eb-ac29-e4bf0c5ef40b",
+        "alt_text": "Iced Cappuccino",
+        "product_id": "fe0dc64a-dc70-5c87-bfb7-85c5a774e80d",
+        "storage_path": "products/fe0dc64a-dc70-5c87-bfb7-85c5a774e80d/main.webp",
+        "bytes": 46238,
+        "sha256": "adf3623da5d7bce46bee21a0dcefed8718e66350a0e4e94207bf3d3a0639e775",
+        "width": 640,
+        "height": 640
+      }
+    }
+  ]
+}

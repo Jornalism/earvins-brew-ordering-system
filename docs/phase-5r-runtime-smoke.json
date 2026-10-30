@@ -1,0 +1,30 @@
+{
+  "passed": 12,
+  "results": [
+    {
+      "runtime": "Next.js",
+      "port": 3002,
+      "checks": [
+        "catalog 112 products / 16 sections",
+        "private photo bytes / ETag",
+        "admin catalog requires authentication",
+        "admin photos require authentication",
+        "real Table 5 QR resolves server-side",
+        "cross-origin checkout denied"
+      ]
+    },
+    {
+      "runtime": "vinext/workerd",
+      "port": 3110,
+      "checks": [
+        "catalog 112 products / 16 sections",
+        "private photo bytes / ETag",
+        "admin catalog requires authentication",
+        "admin photos require authentication",
+        "real Table 5 QR resolves server-side",
+        "cross-origin checkout denied"
+      ]
+    }
+  ],
+  "readOnly": true
+}

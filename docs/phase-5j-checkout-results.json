@@ -1,0 +1,25 @@
+{
+  "passed": 17,
+  "checks": [
+    "authoritative 22oz PHP120 x2 = PHP240",
+    "same-key retry returns same order and queue",
+    "owned order retrieval retains size, price and note",
+    "foreign guest denied",
+    "missing required size denied",
+    "foreign size denied",
+    "browser-supplied price denied",
+    "invalid table QR denied",
+    "archive product denied",
+    "hold product denied",
+    "currently unavailable product denied",
+    "direct order update denied",
+    "actual production guest login rejects unapproved PDF price",
+    "HTTP tampered price rejected 400",
+    "HTTP cross-origin rejected 403",
+    "HTTP foreign/nonexistent order rejected 404",
+    "all order fixtures rolled back; three originals remain"
+  ],
+  "successfulHttpOrderSubmitted": false,
+  "realRestrictedDatabaseOrderTransaction": true,
+  "rollbackOnly": true
+}

@@ -1,0 +1,20 @@
+{
+  "passed": 9,
+  "checks": [
+    "actual application processor bundled without native Sharp",
+    "actual Workers adapter decodes and proportionally resizes",
+    "same-input retry returns stable cached bytes/ETag",
+    "oversize rejected",
+    "corrupt rejected",
+    "forged MIME PNG rejected",
+    "RIFF length mismatch denied",
+    "animation chunk denied",
+    "real existing café derivative decodes through binding without source changes"
+  ],
+  "applicationProcessor": true,
+  "localWorkerd": true,
+  "lowFidelityImages": true,
+  "hosted": false,
+  "cpuMeasured": false,
+  "isolateMemoryMeasured": false
+}

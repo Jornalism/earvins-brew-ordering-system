@@ -1,0 +1,1652 @@
+{
+  "sections": [
+    {
+      "id": "eb100010-0000-5000-8000-000000000001",
+      "name": "Pasta",
+      "sort_order": 0
+    },
+    {
+      "id": "eb100010-0000-5000-8000-000000000002",
+      "name": "Cakes",
+      "sort_order": 1
+    },
+    {
+      "id": "eb100010-0000-5000-8000-000000000003",
+      "name": "Croissants / Sandwiches",
+      "sort_order": 2
+    },
+    {
+      "id": "eb100010-0000-5000-8000-000000000004",
+      "name": "Belgian Waffle",
+      "sort_order": 3
+    },
+    {
+      "id": "eb100010-0000-5000-8000-000000000005",
+      "name": "Pastries / Cookies",
+      "sort_order": 4
+    },
+    {
+      "id": "eb100010-0000-5000-8000-000000000006",
+      "name": "Egg Creme Series",
+      "sort_order": 5
+    },
+    {
+      "id": "eb100010-0000-5000-8000-000000000007",
+      "name": "Seasonal Drinks",
+      "sort_order": 6
+    },
+    {
+      "id": "eb100010-0000-5000-8000-000000000008",
+      "name": "Fruit Soda",
+      "sort_order": 7
+    },
+    {
+      "id": "eb100010-0000-5000-8000-000000000009",
+      "name": "Ice Blended",
+      "sort_order": 8
+    },
+    {
+      "id": "eb100010-0000-5000-8000-000000000010",
+      "name": "Non-Coffee",
+      "sort_order": 9
+    },
+    {
+      "id": "eb100010-0000-5000-8000-000000000011",
+      "name": "Iced Coffee",
+      "sort_order": 10
+    },
+    {
+      "id": "eb100010-0000-5000-8000-000000000012",
+      "name": "Hot Coffee",
+      "sort_order": 11
+    },
+    {
+      "id": "eb100010-0000-5000-8000-000000000013",
+      "name": "Signature Coffee",
+      "sort_order": 12
+    },
+    {
+      "id": "eb100010-0000-5000-8000-000000000014",
+      "name": "Meals",
+      "sort_order": 13
+    },
+    {
+      "id": "eb100010-0000-5000-8000-000000000015",
+      "name": "Croffles",
+      "sort_order": 14
+    },
+    {
+      "id": "eb100010-0000-5000-8000-000000000016",
+      "name": "Nachos",
+      "sort_order": 15
+    }
+  ],
+  "mapping": [
+    {
+      "id": "ec130dbd-82f6-5f88-b742-8b530d442787",
+      "sectionId": "eb100010-0000-5000-8000-000000000001",
+      "source": "PDF page 1",
+      "sourceGroup": "Pasta"
+    },
+    {
+      "id": "f0431f89-9690-5f9f-a940-747703255f26",
+      "sectionId": "eb100010-0000-5000-8000-000000000001",
+      "source": "PDF page 1",
+      "sourceGroup": "Pasta"
+    },
+    {
+      "id": "7482b214-742b-5dfc-92e7-3ed8697c7959",
+      "sectionId": "eb100010-0000-5000-8000-000000000001",
+      "source": "PDF page 1",
+      "sourceGroup": "Pasta"
+    },
+    {
+      "id": "cb5b1ab6-059e-52b3-8d07-e818a9010e5b",
+      "sectionId": "eb100010-0000-5000-8000-000000000001",
+      "source": "PDF page 1",
+      "sourceGroup": "Pasta"
+    },
+    {
+      "id": "4c6f7e96-8933-53d7-8c62-bd6d5d03ccca",
+      "sectionId": "eb100010-0000-5000-8000-000000000002",
+      "source": "PDF page 2",
+      "sourceGroup": "Cakes"
+    },
+    {
+      "id": "3b552860-5e1a-5618-a412-139442e6876d",
+      "sectionId": "eb100010-0000-5000-8000-000000000002",
+      "source": "PDF page 2",
+      "sourceGroup": "Cakes"
+    },
+    {
+      "id": "f8102dd3-2a3c-5e79-815d-a97a29598020",
+      "sectionId": "eb100010-0000-5000-8000-000000000002",
+      "source": "PDF page 2",
+      "sourceGroup": "Cakes"
+    },
+    {
+      "id": "02900c7a-bfa7-54a0-952b-5a0eb78c3473",
+      "sectionId": "eb100010-0000-5000-8000-000000000003",
+      "source": "PDF page 3",
+      "sourceGroup": "Croissant / Sandwiches"
+    },
+    {
+      "id": "b15e69e3-6c70-51d6-ab07-c24be65f676d",
+      "sectionId": "eb100010-0000-5000-8000-000000000003",
+      "source": "PDF page 3",
+      "sourceGroup": "Croissant / Sandwiches"
+    },
+    {
+      "id": "dc69e67e-1485-5032-8078-06a0de88e0dc",
+      "sectionId": "eb100010-0000-5000-8000-000000000003",
+      "source": "PDF page 3",
+      "sourceGroup": "Croissant / Sandwiches"
+    },
+    {
+      "id": "c58af6e8-4c45-506a-8750-3a9e2ca29227",
+      "sectionId": "eb100010-0000-5000-8000-000000000003",
+      "source": "PDF page 3",
+      "sourceGroup": "Croissant / Sandwiches"
+    },
+    {
+      "id": "f418818d-9235-5c78-8a23-05f91dcf328a",
+      "sectionId": "eb100010-0000-5000-8000-000000000003",
+      "source": "PDF page 3",
+      "sourceGroup": "Croissant / Sandwiches"
+    },
+    {
+      "id": "f6ee38fc-e97a-54f8-902a-91fa77aecd22",
+      "sectionId": "eb100010-0000-5000-8000-000000000003",
+      "source": "PDF page 3",
+      "sourceGroup": "Croissant / Sandwiches"
+    },
+    {
+      "id": "83bebe4f-3d66-5a6a-97a8-9803f4476874",
+      "sectionId": "eb100010-0000-5000-8000-000000000004",
+      "source": "PDF page 4",
+      "sourceGroup": "Belgian Waffle"
+    },
+    {
+      "id": "39124a1b-dee3-5ed8-a715-8d6da11a44f4",
+      "sectionId": "eb100010-0000-5000-8000-000000000004",
+      "source": "PDF page 4",
+      "sourceGroup": "Belgian Waffle"
+    },
+    {
+      "id": "5703110e-c0e3-5237-88cf-57e86a5e242f",
+      "sectionId": "eb100010-0000-5000-8000-000000000004",
+      "source": "PDF page 4",
+      "sourceGroup": "Belgian Waffle"
+    },
+    {
+      "id": "3053d9cb-d800-5b7a-b6cc-456cc5ca5363",
+      "sectionId": "eb100010-0000-5000-8000-000000000004",
+      "source": "PDF page 4",
+      "sourceGroup": "Belgian Waffle"
+    },
+    {
+      "id": "44cc9120-d288-5064-ad3c-88f46aae49fc",
+      "sectionId": "eb100010-0000-5000-8000-000000000004",
+      "source": "PDF page 4",
+      "sourceGroup": "Belgian Waffle"
+    },
+    {
+      "id": "18210a0e-a90e-55cd-8c1e-34c7023fa652",
+      "sectionId": "eb100010-0000-5000-8000-000000000004",
+      "source": "PDF page 4",
+      "sourceGroup": "Belgian Waffle"
+    },
+    {
+      "id": "63a67de9-a7d8-53f1-ad08-4c6b6089df54",
+      "sectionId": "eb100010-0000-5000-8000-000000000005",
+      "source": "PDF page 5",
+      "sourceGroup": "Pastries / Cookies"
+    },
+    {
+      "id": "853b43ea-33ab-5b59-8c10-283a105821c7",
+      "sectionId": "eb100010-0000-5000-8000-000000000005",
+      "source": "PDF page 5",
+      "sourceGroup": "Pastries / Cookies"
+    },
+    {
+      "id": "9ac62468-c769-53f1-ad14-cad467e33da0",
+      "sectionId": "eb100010-0000-5000-8000-000000000005",
+      "source": "PDF page 5",
+      "sourceGroup": "Pastries / Cookies"
+    },
+    {
+      "id": "114eb57a-9616-53bf-b995-6081377e5b91",
+      "sectionId": "eb100010-0000-5000-8000-000000000005",
+      "source": "PDF page 5",
+      "sourceGroup": "Pastries / Cookies"
+    },
+    {
+      "id": "3b82e1c4-f439-5303-bd99-8a3eabf43f2e",
+      "sectionId": "eb100010-0000-5000-8000-000000000005",
+      "source": "PDF page 5",
+      "sourceGroup": "Pastries / Cookies"
+    },
+    {
+      "id": "bcd376c9-684b-5aa7-9988-d3d31fa11375",
+      "sectionId": "eb100010-0000-5000-8000-000000000005",
+      "source": "PDF page 5",
+      "sourceGroup": "Pastries / Cookies"
+    },
+    {
+      "id": "61421626-5c2e-584e-8cf4-46b2a540e168",
+      "sectionId": "eb100010-0000-5000-8000-000000000005",
+      "source": "PDF page 5",
+      "sourceGroup": "Pastries / Cookies"
+    },
+    {
+      "id": "eb624e04-d97e-58f0-b8d3-484eded882cc",
+      "sectionId": "eb100010-0000-5000-8000-000000000005",
+      "source": "PDF page 5",
+      "sourceGroup": "Pastries / Cookies"
+    },
+    {
+      "id": "178b61b6-3d12-5ef1-b092-460fba6caf5e",
+      "sectionId": "eb100010-0000-5000-8000-000000000005",
+      "source": "PDF page 5",
+      "sourceGroup": "Pastries / Cookies"
+    },
+    {
+      "id": "ea46b70d-d07f-558c-a856-ac3463dfa559",
+      "sectionId": "eb100010-0000-5000-8000-000000000005",
+      "source": "PDF page 5",
+      "sourceGroup": "Pastries / Cookies"
+    },
+    {
+      "id": "adafb36f-6c3d-56d7-a123-e808ded4281d",
+      "sectionId": "eb100010-0000-5000-8000-000000000005",
+      "source": "PDF page 5",
+      "sourceGroup": "Pastries / Cookies"
+    },
+    {
+      "id": "58e85ceb-618c-53a8-b11c-e1ec88ff811c",
+      "sectionId": "eb100010-0000-5000-8000-000000000005",
+      "source": "PDF page 5",
+      "sourceGroup": "Pastries / Cookies"
+    },
+    {
+      "id": "a822905e-4947-5fb8-bde0-f2a98d3eda64",
+      "sectionId": "eb100010-0000-5000-8000-000000000006",
+      "source": "PDF page 6",
+      "sourceGroup": "Egg Creme Series"
+    },
+    {
+      "id": "fa152e68-a90d-5257-84a8-958b4a43da5f",
+      "sectionId": "eb100010-0000-5000-8000-000000000006",
+      "source": "PDF page 6",
+      "sourceGroup": "Egg Creme Series"
+    },
+    {
+      "id": "0679f6ac-1c99-55eb-8f4e-3bf356fb527b",
+      "sectionId": "eb100010-0000-5000-8000-000000000005",
+      "source": "PDF page 7",
+      "sourceGroup": "Sweet New Additions"
+    },
+    {
+      "id": "21a8bd7a-fee7-591b-9cb7-8d0b6e2954f3",
+      "sectionId": "eb100010-0000-5000-8000-000000000005",
+      "source": "PDF page 7",
+      "sourceGroup": "Sweet New Additions"
+    },
+    {
+      "id": "8c94637c-6da9-587f-b428-aa9200b5ab95",
+      "sectionId": "eb100010-0000-5000-8000-000000000005",
+      "source": "PDF page 7",
+      "sourceGroup": "Sweet New Additions"
+    },
+    {
+      "id": "47260f63-3fac-56fe-bcab-4d73fcec78b0",
+      "sectionId": "eb100010-0000-5000-8000-000000000005",
+      "source": "PDF page 7",
+      "sourceGroup": "Sweet New Additions"
+    },
+    {
+      "id": "4cd9e27e-d1d7-5602-9e35-364d2559a104",
+      "sectionId": "eb100010-0000-5000-8000-000000000005",
+      "source": "PDF page 7",
+      "sourceGroup": "Sweet New Additions"
+    },
+    {
+      "id": "ee2f5d5e-354e-5016-8439-cc5d284751b8",
+      "sectionId": "eb100010-0000-5000-8000-000000000005",
+      "source": "PDF page 7",
+      "sourceGroup": "Sweet New Additions"
+    },
+    {
+      "id": "908acfa1-7f3e-52ea-a1ff-75bb7cdf3c97",
+      "sectionId": "eb100010-0000-5000-8000-000000000005",
+      "source": "PDF page 7",
+      "sourceGroup": "Sweet New Additions"
+    },
+    {
+      "id": "4957b26b-d384-53eb-b806-915283508beb",
+      "sectionId": "eb100010-0000-5000-8000-000000000007",
+      "source": "PDF page 8",
+      "sourceGroup": "Seasonal Drinks"
+    },
+    {
+      "id": "5834cb3b-95ff-5060-9bb0-6fc906802f10",
+      "sectionId": "eb100010-0000-5000-8000-000000000007",
+      "source": "PDF page 8",
+      "sourceGroup": "Seasonal Drinks"
+    },
+    {
+      "id": "a196159c-5af5-528c-a811-775ab2b3f6a4",
+      "sectionId": "eb100010-0000-5000-8000-000000000008",
+      "source": "PDF page 9",
+      "sourceGroup": "Fruit Soda"
+    },
+    {
+      "id": "625a47a0-5a04-5415-9c81-567063aa9ea1",
+      "sectionId": "eb100010-0000-5000-8000-000000000008",
+      "source": "PDF page 9",
+      "sourceGroup": "Fruit Soda"
+    },
+    {
+      "id": "d2ae8eac-ab73-5326-ab7f-914859a6f106",
+      "sectionId": "eb100010-0000-5000-8000-000000000008",
+      "source": "PDF page 9",
+      "sourceGroup": "Fruit Soda"
+    },
+    {
+      "id": "b87b8acd-ed1f-5b9c-8397-c1e27643bd28",
+      "sectionId": "eb100010-0000-5000-8000-000000000008",
+      "source": "PDF page 9",
+      "sourceGroup": "Fruit Soda"
+    },
+    {
+      "id": "66053a74-f246-562e-b42c-7d71c854b58f",
+      "sectionId": "eb100010-0000-5000-8000-000000000008",
+      "source": "PDF page 9",
+      "sourceGroup": "Fruit Soda"
+    },
+    {
+      "id": "bc89c586-7a31-511e-a564-e0747960dd92",
+      "sectionId": "eb100010-0000-5000-8000-000000000008",
+      "source": "PDF page 9",
+      "sourceGroup": "Fruit Soda"
+    },
+    {
+      "id": "aeca5523-4714-5b2e-91e2-2d2655e055d3",
+      "sectionId": "eb100010-0000-5000-8000-000000000008",
+      "source": "PDF page 9",
+      "sourceGroup": "Fruit Soda"
+    },
+    {
+      "id": "2f47df16-bfb4-50b9-8668-d57fcc7ba5cc",
+      "sectionId": "eb100010-0000-5000-8000-000000000009",
+      "source": "PDF page 10",
+      "sourceGroup": "Ice Blended"
+    },
+    {
+      "id": "1d7481c0-8506-5794-8277-feb064a42310",
+      "sectionId": "eb100010-0000-5000-8000-000000000009",
+      "source": "PDF page 10",
+      "sourceGroup": "Ice Blended"
+    },
+    {
+      "id": "d0b83871-2c87-5c3c-88be-700b92a18259",
+      "sectionId": "eb100010-0000-5000-8000-000000000009",
+      "source": "PDF page 10",
+      "sourceGroup": "Ice Blended"
+    },
+    {
+      "id": "1f653470-df05-5fa4-90c3-b270c9487049",
+      "sectionId": "eb100010-0000-5000-8000-000000000009",
+      "source": "PDF page 10",
+      "sourceGroup": "Ice Blended"
+    },
+    {
+      "id": "0f980f99-8c9b-532e-a5c6-aa319498297c",
+      "sectionId": "eb100010-0000-5000-8000-000000000009",
+      "source": "PDF page 10",
+      "sourceGroup": "Ice Blended"
+    },
+    {
+      "id": "1a8c301c-3adc-587b-8b4a-c5c020e3b621",
+      "sectionId": "eb100010-0000-5000-8000-000000000009",
+      "source": "PDF page 10",
+      "sourceGroup": "Ice Blended"
+    },
+    {
+      "id": "f4bf46e7-062b-5c0a-8b9d-595c8820bbe9",
+      "sectionId": "eb100010-0000-5000-8000-000000000009",
+      "source": "PDF page 10",
+      "sourceGroup": "Ice Blended"
+    },
+    {
+      "id": "5736d6fa-8f1f-550e-baaa-1ef77fe8232d",
+      "sectionId": "eb100010-0000-5000-8000-000000000009",
+      "source": "PDF page 10",
+      "sourceGroup": "Ice Blended"
+    },
+    {
+      "id": "3ea559cf-54e8-5b89-a9cb-21fecf282dc9",
+      "sectionId": "eb100010-0000-5000-8000-000000000010",
+      "source": "PDF page 11",
+      "sourceGroup": "Non-Coffee"
+    },
+    {
+      "id": "ef637cc2-d7d0-5467-ab81-53d7efe72384",
+      "sectionId": "eb100010-0000-5000-8000-000000000010",
+      "source": "PDF page 11",
+      "sourceGroup": "Non-Coffee"
+    },
+    {
+      "id": "e6970f60-383f-5247-9129-6f1bba4289ce",
+      "sectionId": "eb100010-0000-5000-8000-000000000010",
+      "source": "PDF page 11",
+      "sourceGroup": "Non-Coffee"
+    },
+    {
+      "id": "887c699f-1e7a-574e-8d72-b4840ec137f7",
+      "sectionId": "eb100010-0000-5000-8000-000000000010",
+      "source": "PDF page 11",
+      "sourceGroup": "Non-Coffee"
+    },
+    {
+      "id": "940b7a0e-8e95-5429-8df0-96133f372e8d",
+      "sectionId": "eb100010-0000-5000-8000-000000000010",
+      "source": "PDF page 11",
+      "sourceGroup": "Non-Coffee"
+    },
+    {
+      "id": "92f2c077-b2a0-58c1-aacb-24c9c90a0479",
+      "sectionId": "eb100010-0000-5000-8000-000000000011",
+      "source": "PDF page 12",
+      "sourceGroup": "Iced Coffee"
+    },
+    {
+      "id": "a804510d-7534-5b34-86de-a296f18b9521",
+      "sectionId": "eb100010-0000-5000-8000-000000000011",
+      "source": "PDF page 12",
+      "sourceGroup": "Iced Coffee"
+    },
+    {
+      "id": "2ae30bc6-9ab6-52e3-bdc4-8c96b7f947d8",
+      "sectionId": "eb100010-0000-5000-8000-000000000011",
+      "source": "PDF page 12",
+      "sourceGroup": "Iced Coffee"
+    },
+    {
+      "id": "4f3f934b-2a43-543c-8649-dbad40dbd649",
+      "sectionId": "eb100010-0000-5000-8000-000000000011",
+      "source": "PDF page 12",
+      "sourceGroup": "Iced Coffee"
+    },
+    {
+      "id": "75deef4e-8e7b-5a40-a626-0c0ee4978372",
+      "sectionId": "eb100010-0000-5000-8000-000000000011",
+      "source": "PDF page 12",
+      "sourceGroup": "Iced Coffee"
+    },
+    {
+      "id": "7068c125-6187-5350-891f-8443e27107ad",
+      "sectionId": "eb100010-0000-5000-8000-000000000011",
+      "source": "PDF page 12",
+      "sourceGroup": "Iced Coffee"
+    },
+    {
+      "id": "d75160ac-ae11-5e95-b644-cb304a55ebb4",
+      "sectionId": "eb100010-0000-5000-8000-000000000011",
+      "source": "PDF page 12",
+      "sourceGroup": "Iced Coffee"
+    },
+    {
+      "id": "d3b4f94f-44a4-5dc4-a63a-f099cd4b2c21",
+      "sectionId": "eb100010-0000-5000-8000-000000000011",
+      "source": "PDF page 13",
+      "sourceGroup": "Iced Coffee"
+    },
+    {
+      "id": "1ef7a313-d2b1-57f4-8d35-00a699b29dbb",
+      "sectionId": "eb100010-0000-5000-8000-000000000011",
+      "source": "PDF page 13",
+      "sourceGroup": "Iced Coffee"
+    },
+    {
+      "id": "fe0dc64a-dc70-5c87-bfb7-85c5a774e80d",
+      "sectionId": "eb100010-0000-5000-8000-000000000011",
+      "source": "PDF page 13",
+      "sourceGroup": "Iced Coffee"
+    },
+    {
+      "id": "476d25c5-8601-50ef-ab69-bae70e8358d2",
+      "sectionId": "eb100010-0000-5000-8000-000000000011",
+      "source": "PDF page 13",
+      "sourceGroup": "Iced Coffee"
+    },
+    {
+      "id": "9141d87f-4def-51ab-9168-2c58e5c2ffb1",
+      "sectionId": "eb100010-0000-5000-8000-000000000011",
+      "source": "PDF page 13",
+      "sourceGroup": "Iced Coffee"
+    },
+    {
+      "id": "f09a166c-650b-5f5a-9f0a-56257a67f35f",
+      "sectionId": "eb100010-0000-5000-8000-000000000011",
+      "source": "PDF page 13",
+      "sourceGroup": "Iced Coffee"
+    },
+    {
+      "id": "295c8234-5ad4-5661-b428-3a20c6152969",
+      "sectionId": "eb100010-0000-5000-8000-000000000012",
+      "source": "PDF page 14",
+      "sourceGroup": "Hot Coffee"
+    },
+    {
+      "id": "43236afc-76f9-5b98-b054-8b078e24d97d",
+      "sectionId": "eb100010-0000-5000-8000-000000000012",
+      "source": "PDF page 14",
+      "sourceGroup": "Hot Coffee"
+    },
+    {
+      "id": "b066327f-0090-56d2-b9c8-354e9c9ded5f",
+      "sectionId": "eb100010-0000-5000-8000-000000000012",
+      "source": "PDF page 14",
+      "sourceGroup": "Hot Coffee"
+    },
+    {
+      "id": "68c6d5a2-1256-516a-936d-00c7027b5843",
+      "sectionId": "eb100010-0000-5000-8000-000000000012",
+      "source": "PDF page 14",
+      "sourceGroup": "Hot Coffee"
+    },
+    {
+      "id": "3c13ec5d-2835-55b6-aac9-ae68b2e9e3cd",
+      "sectionId": "eb100010-0000-5000-8000-000000000012",
+      "source": "PDF page 14",
+      "sourceGroup": "Hot Coffee"
+    },
+    {
+      "id": "e88e0ae3-1cd6-516b-bcfa-014c54c4edca",
+      "sectionId": "eb100010-0000-5000-8000-000000000012",
+      "source": "PDF page 14",
+      "sourceGroup": "Hot Coffee"
+    },
+    {
+      "id": "56ef565d-b05a-5630-b9a5-e6c929b99f61",
+      "sectionId": "eb100010-0000-5000-8000-000000000012",
+      "source": "PDF page 14",
+      "sourceGroup": "Hot Coffee"
+    },
+    {
+      "id": "1ac6dbaf-54f9-54b3-b8bb-258c3e36f152",
+      "sectionId": "eb100010-0000-5000-8000-000000000012",
+      "source": "PDF page 14",
+      "sourceGroup": "Hot Coffee"
+    },
+    {
+      "id": "0e1d57c4-7392-59d4-940e-6d55267222f2",
+      "sectionId": "eb100010-0000-5000-8000-000000000012",
+      "source": "PDF page 14",
+      "sourceGroup": "Hot Coffee"
+    },
+    {
+      "id": "d4187386-725e-5dbb-876c-776c3b80bbf0",
+      "sectionId": "eb100010-0000-5000-8000-000000000012",
+      "source": "PDF page 14",
+      "sourceGroup": "Hot Coffee"
+    },
+    {
+      "id": "3889ff5f-d9cb-5cc1-858b-fc120f04b77e",
+      "sectionId": "eb100010-0000-5000-8000-000000000012",
+      "source": "PDF page 14",
+      "sourceGroup": "Hot Coffee"
+    },
+    {
+      "id": "c962cfc9-5638-5473-8105-ce7662cf998c",
+      "sectionId": "eb100010-0000-5000-8000-000000000013",
+      "source": "PDF page 15",
+      "sourceGroup": "Signature Coffee"
+    },
+    {
+      "id": "3e4f1a55-1b71-59e6-bb2a-ce30749079e5",
+      "sectionId": "eb100010-0000-5000-8000-000000000013",
+      "source": "PDF page 15",
+      "sourceGroup": "Signature Coffee"
+    },
+    {
+      "id": "fc9de43c-0819-5b89-8a80-e1a735bfe63a",
+      "sectionId": "eb100010-0000-5000-8000-000000000015",
+      "source": "croffle.jpg"
+    },
+    {
+      "id": "dae58e8e-1e06-544f-8f89-dddca57f6165",
+      "sectionId": "eb100010-0000-5000-8000-000000000015",
+      "source": "croffle.jpg"
+    },
+    {
+      "id": "ac37b113-8dee-5a3c-8338-d39b00ca90e5",
+      "sectionId": "eb100010-0000-5000-8000-000000000015",
+      "source": "croffle.jpg"
+    },
+    {
+      "id": "00b3c178-8f3b-5574-8587-f7ef2dcc9eae",
+      "sectionId": "eb100010-0000-5000-8000-000000000015",
+      "source": "croffle.jpg"
+    },
+    {
+      "id": "088704d3-5df5-5909-84be-1d808cc0048d",
+      "sectionId": "eb100010-0000-5000-8000-000000000015",
+      "source": "croffle.jpg"
+    },
+    {
+      "id": "f9387999-3975-5674-8557-9e605979eb4e",
+      "sectionId": "eb100010-0000-5000-8000-000000000015",
+      "source": "croffle.jpg"
+    },
+    {
+      "id": "2514a230-ad18-5384-8893-1e1594af57dc",
+      "sectionId": "eb100010-0000-5000-8000-000000000015",
+      "source": "croffle.jpg"
+    },
+    {
+      "id": "486dc298-642e-5342-8380-4316a7e9a67e",
+      "sectionId": "eb100010-0000-5000-8000-000000000015",
+      "source": "croffle.jpg"
+    },
+    {
+      "id": "e1b07ec5-7f70-5bd8-8fbe-b99f89dc4da3",
+      "sectionId": "eb100010-0000-5000-8000-000000000015",
+      "source": "croffle.jpg"
+    },
+    {
+      "id": "707e94a4-a96c-5b0b-912b-c432270243ce",
+      "sectionId": "eb100010-0000-5000-8000-000000000015",
+      "source": "croffle.jpg"
+    },
+    {
+      "id": "3de0afc1-b21b-5b44-81f1-649625f0c015",
+      "sectionId": "eb100010-0000-5000-8000-000000000014",
+      "source": "Rice Meals.jpg"
+    },
+    {
+      "id": "06d829c4-6a65-54af-88c1-44efc4c51fc1",
+      "sectionId": "eb100010-0000-5000-8000-000000000014",
+      "source": "Rice Meals.jpg"
+    },
+    {
+      "id": "22f3b7c0-46cb-5a3a-82e1-4ce9acbee003",
+      "sectionId": "eb100010-0000-5000-8000-000000000014",
+      "source": "Rice Meals.jpg"
+    },
+    {
+      "id": "f67f8a65-b31b-594c-8e21-67686c0f3450",
+      "sectionId": "eb100010-0000-5000-8000-000000000014",
+      "source": "Rice Meals.jpg"
+    },
+    {
+      "id": "76aab082-1dbd-54aa-85c4-661f6092e689",
+      "sectionId": "eb100010-0000-5000-8000-000000000014",
+      "source": "Rice Meals.jpg"
+    },
+    {
+      "id": "e485d6bd-5eac-5e8e-800c-ef771a85c4ef",
+      "sectionId": "eb100010-0000-5000-8000-000000000014",
+      "source": "Rice Meals.jpg"
+    },
+    {
+      "id": "80056f8e-3207-5133-8e7b-f7590b710c50",
+      "sectionId": "eb100010-0000-5000-8000-000000000014",
+      "source": "Rice Meals.jpg"
+    },
+    {
+      "id": "ca3d1fbb-9338-59ca-8830-cb4b2c6b9441",
+      "sectionId": "eb100010-0000-5000-8000-000000000014",
+      "source": "Rice Meals.jpg"
+    },
+    {
+      "id": "16560a09-4900-5ac3-84d4-3730342de4c7",
+      "sectionId": "eb100010-0000-5000-8000-000000000014",
+      "source": "Rice Meals.jpg"
+    },
+    {
+      "id": "5a0d9709-2f3b-5886-83a0-431f1a1c986d",
+      "sectionId": "eb100010-0000-5000-8000-000000000014",
+      "source": "Rice Meals.jpg"
+    },
+    {
+      "id": "2fb92697-ddf5-5c81-86a0-2fc827c68a70",
+      "sectionId": "eb100010-0000-5000-8000-000000000014",
+      "source": "Rice Meals.jpg"
+    },
+    {
+      "id": "1ff9d393-e6cf-5e36-870b-7a54b03cc982",
+      "sectionId": "eb100010-0000-5000-8000-000000000014",
+      "source": "Sausage Meal.jpg"
+    },
+    {
+      "id": "76aa23c8-db23-5e4d-8323-de93836b5fad",
+      "sectionId": "eb100010-0000-5000-8000-000000000014",
+      "source": "Ej's Inasal Meal.jpg"
+    },
+    {
+      "id": "cf97554d-db58-5d44-8b5d-70e21c6d8a77",
+      "sectionId": "eb100010-0000-5000-8000-000000000016",
+      "source": "Loaded Nachos.jpg"
+    }
+  ],
+  "sqlPlan": {
+    "version": 1,
+    "entries": [
+      {
+        "action": "create",
+        "target": {
+          "id": "fc9de43c-0819-5b89-8a80-e1a735bfe63a",
+          "slug": "menu-classic-croffle",
+          "details": {
+            "name": "Classic Croffle",
+            "description": "",
+            "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+            "base_price": 80,
+            "is_available": false,
+            "is_archived": false
+          },
+          "sizes": [],
+          "sweetness": [],
+          "image": {
+            "storage_path": "products/fc9de43c-0819-5b89-8a80-e1a735bfe63a/main.webp",
+            "alt_text": "Classic Croffle"
+          }
+        }
+      },
+      {
+        "action": "create",
+        "target": {
+          "id": "dae58e8e-1e06-544f-8f89-dddca57f6165",
+          "slug": "menu-sugar-croffle",
+          "details": {
+            "name": "Sugar Croffle",
+            "description": "",
+            "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+            "base_price": 90,
+            "is_available": false,
+            "is_archived": false
+          },
+          "sizes": [],
+          "sweetness": [],
+          "image": {
+            "storage_path": "products/dae58e8e-1e06-544f-8f89-dddca57f6165/main.webp",
+            "alt_text": "Sugar Croffle"
+          }
+        }
+      },
+      {
+        "action": "create",
+        "target": {
+          "id": "ac37b113-8dee-5a3c-8338-d39b00ca90e5",
+          "slug": "menu-nutella-croffle",
+          "details": {
+            "name": "Nutella Croffle",
+            "description": "",
+            "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+            "base_price": 120,
+            "is_available": false,
+            "is_archived": false
+          },
+          "sizes": [],
+          "sweetness": [],
+          "image": {
+            "storage_path": "products/ac37b113-8dee-5a3c-8338-d39b00ca90e5/main.webp",
+            "alt_text": "Nutella Croffle"
+          }
+        }
+      },
+      {
+        "action": "create",
+        "target": {
+          "id": "00b3c178-8f3b-5574-8587-f7ef2dcc9eae",
+          "slug": "menu-strawberry-croffle",
+          "details": {
+            "name": "Strawberry Croffle",
+            "description": "",
+            "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+            "base_price": 120,
+            "is_available": false,
+            "is_archived": false
+          },
+          "sizes": [],
+          "sweetness": [],
+          "image": {
+            "storage_path": "products/00b3c178-8f3b-5574-8587-f7ef2dcc9eae/main.webp",
+            "alt_text": "Strawberry Croffle"
+          }
+        }
+      },
+      {
+        "action": "create",
+        "target": {
+          "id": "088704d3-5df5-5909-84be-1d808cc0048d",
+          "slug": "menu-matcha-croffle",
+          "details": {
+            "name": "Matcha Croffle",
+            "description": "",
+            "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+            "base_price": 110,
+            "is_available": false,
+            "is_archived": false
+          },
+          "sizes": [],
+          "sweetness": [],
+          "image": {
+            "storage_path": "products/088704d3-5df5-5909-84be-1d808cc0048d/main.webp",
+            "alt_text": "Matcha Croffle"
+          }
+        }
+      },
+      {
+        "action": "create",
+        "target": {
+          "id": "f9387999-3975-5674-8557-9e605979eb4e",
+          "slug": "menu-biscoff-croffle",
+          "details": {
+            "name": "Biscoff Croffle",
+            "description": "",
+            "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+            "base_price": 120,
+            "is_available": false,
+            "is_archived": false
+          },
+          "sizes": [],
+          "sweetness": [],
+          "image": {
+            "storage_path": "products/f9387999-3975-5674-8557-9e605979eb4e/main.webp",
+            "alt_text": "Biscoff Croffle"
+          }
+        }
+      },
+      {
+        "action": "create",
+        "target": {
+          "id": "2514a230-ad18-5384-8893-1e1594af57dc",
+          "slug": "menu-chocolate-croffle",
+          "details": {
+            "name": "Chocolate Croffle",
+            "description": "",
+            "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+            "base_price": 110,
+            "is_available": false,
+            "is_archived": false
+          },
+          "sizes": [],
+          "sweetness": [],
+          "image": {
+            "storage_path": "products/2514a230-ad18-5384-8893-1e1594af57dc/main.webp",
+            "alt_text": "Chocolate Croffle"
+          }
+        }
+      },
+      {
+        "action": "create",
+        "target": {
+          "id": "486dc298-642e-5342-8380-4316a7e9a67e",
+          "slug": "menu-cookies-n-cream-croffle",
+          "details": {
+            "name": "Cookies N Cream Croffle",
+            "description": "",
+            "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+            "base_price": 120,
+            "is_available": false,
+            "is_archived": false
+          },
+          "sizes": [],
+          "sweetness": [],
+          "image": {
+            "storage_path": "products/486dc298-642e-5342-8380-4316a7e9a67e/main.webp",
+            "alt_text": "Cookies N Cream Croffle"
+          }
+        }
+      },
+      {
+        "action": "create",
+        "target": {
+          "id": "e1b07ec5-7f70-5bd8-8fbe-b99f89dc4da3",
+          "slug": "menu-blueberry-croffle",
+          "details": {
+            "name": "Blueberry Croffle",
+            "description": "",
+            "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+            "base_price": 120,
+            "is_available": false,
+            "is_archived": false
+          },
+          "sizes": [],
+          "sweetness": [],
+          "image": {
+            "storage_path": "products/e1b07ec5-7f70-5bd8-8fbe-b99f89dc4da3/main.webp",
+            "alt_text": "Blueberry Croffle"
+          }
+        }
+      },
+      {
+        "action": "update",
+        "before": {
+          "id": "707e94a4-a96c-5b0b-912b-c432270243ce",
+          "slug": "pistachio-croffle",
+          "image": {
+            "alt_text": "Pistachio Croffle",
+            "storage_path": "products/707e94a4-a96c-5b0b-912b-c432270243ce/main.webp"
+          },
+          "sizes": [],
+          "details": {
+            "name": "Pistachio Croffle",
+            "base_price": 1,
+            "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+            "description": "",
+            "is_archived": true,
+            "is_available": false
+          },
+          "sweetness": []
+        },
+        "expected_updated_at": "2026-10-18 09:40:57.903404+00",
+        "target": {
+          "id": "707e94a4-a96c-5b0b-912b-c432270243ce",
+          "slug": "pistachio-croffle",
+          "details": {
+            "name": "Pistachio Croffle",
+            "description": "",
+            "category_id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+            "base_price": 120,
+            "is_available": false,
+            "is_archived": false
+          },
+          "sizes": [],
+          "sweetness": [],
+          "image": {
+            "storage_path": "products/707e94a4-a96c-5b0b-912b-c432270243ce/main.webp",
+            "alt_text": "Pistachio Croffle"
+          }
+        }
+      },
+      {
+        "action": "create",
+        "target": {
+          "id": "3de0afc1-b21b-5b44-81f1-649625f0c015",
+          "slug": "menu-hotdog-egg",
+          "details": {
+            "name": "Hotdog & Egg",
+            "description": "",
+            "category_id": "96aceed7-7d13-57d0-bdb0-2f3b83c474cb",
+            "base_price": 99,
+            "is_available": false,
+            "is_archived": false
+          },
+          "sizes": [],
+          "sweetness": [],
+          "image": {
+            "storage_path": "products/3de0afc1-b21b-5b44-81f1-649625f0c015/main.webp",
+            "alt_text": "Hotdog & Egg"
+          }
+        }
+      },
+      {
+        "action": "create",
+        "target": {
+          "id": "06d829c4-6a65-54af-88c1-44efc4c51fc1",
+          "slug": "menu-tocino-egg",
+          "details": {
+            "name": "Tocino & Egg",
+            "description": "",
+            "category_id": "96aceed7-7d13-57d0-bdb0-2f3b83c474cb",
+            "base_price": 99,
+            "is_available": false,
+            "is_archived": false
+          },
+          "sizes": [],
+          "sweetness": [],
+          "image": {
+            "storage_path": "products/06d829c4-6a65-54af-88c1-44efc4c51fc1/main.webp",
+            "alt_text": "Tocino & Egg"
+          }
+        }
+      },
+      {
+        "action": "create",
+        "target": {
+          "id": "22f3b7c0-46cb-5a3a-82e1-4ce9acbee003",
+          "slug": "menu-longganisa-egg",
+          "details": {
+            "name": "Longganisa & Egg",
+            "description": "",
+            "category_id": "96aceed7-7d13-57d0-bdb0-2f3b83c474cb",
+            "base_price": 99,
+            "is_available": false,
+            "is_archived": false
+          },
+          "sizes": [],
+          "sweetness": [],
+          "image": {
+            "storage_path": "products/22f3b7c0-46cb-5a3a-82e1-4ce9acbee003/main.webp",
+            "alt_text": "Longganisa & Egg"
+          }
+        }
+      },
+      {
+        "action": "create",
+        "target": {
+          "id": "f67f8a65-b31b-594c-8e21-67686c0f3450",
+          "slug": "menu-spam-egg",
+          "details": {
+            "name": "Spam & Egg",
+            "description": "",
+            "category_id": "96aceed7-7d13-57d0-bdb0-2f3b83c474cb",
+            "base_price": 119,
+            "is_available": false,
+            "is_archived": false
+          },
+          "sizes": [],
+          "sweetness": [],
+          "image": {
+            "storage_path": "products/f67f8a65-b31b-594c-8e21-67686c0f3450/main.webp",
+            "alt_text": "Spam & Egg"
+          }
+        }
+      },
+      {
+        "action": "create",
+        "target": {
+          "id": "76aab082-1dbd-54aa-85c4-661f6092e689",
+          "slug": "menu-ham-egg",
+          "details": {
+            "name": "Ham & Egg",
+            "description": "",
+            "category_id": "96aceed7-7d13-57d0-bdb0-2f3b83c474cb",
+            "base_price": 99,
+            "is_available": false,
+            "is_archived": false
+          },
+          "sizes": [],
+          "sweetness": [],
+          "image": {
+            "storage_path": "products/76aab082-1dbd-54aa-85c4-661f6092e689/main.webp",
+            "alt_text": "Ham & Egg"
+          }
+        }
+      },
+      {
+        "action": "create",
+        "target": {
+          "id": "e485d6bd-5eac-5e8e-800c-ef771a85c4ef",
+          "slug": "menu-tapa-egg",
+          "details": {
+            "name": "Tapa & Egg",
+            "description": "",
+            "category_id": "96aceed7-7d13-57d0-bdb0-2f3b83c474cb",
+            "base_price": 129,
+            "is_available": false,
+            "is_archived": false
+          },
+          "sizes": [],
+          "sweetness": [],
+          "image": {
+            "storage_path": "products/e485d6bd-5eac-5e8e-800c-ef771a85c4ef/main.webp",
+            "alt_text": "Tapa & Egg"
+          }
+        }
+      },
+      {
+        "action": "create",
+        "target": {
+          "id": "80056f8e-3207-5133-8e7b-f7590b710c50",
+          "slug": "menu-daing-na-bangus-egg",
+          "details": {
+            "name": "Daing na Bangus & Egg",
+            "description": "",
+            "category_id": "96aceed7-7d13-57d0-bdb0-2f3b83c474cb",
+            "base_price": 129,
+            "is_available": false,
+            "is_archived": false
+          },
+          "sizes": [],
+          "sweetness": [],
+          "image": {
+            "storage_path": "products/80056f8e-3207-5133-8e7b-f7590b710c50/main.webp",
+            "alt_text": "Daing na Bangus & Egg"
+          }
+        }
+      },
+      {
+        "action": "create",
+        "target": {
+          "id": "ca3d1fbb-9338-59ca-8830-cb4b2c6b9441",
+          "slug": "menu-thick-bacon-egg",
+          "details": {
+            "name": "Thick Bacon & Egg",
+            "description": "",
+            "category_id": "96aceed7-7d13-57d0-bdb0-2f3b83c474cb",
+            "base_price": 119,
+            "is_available": false,
+            "is_archived": false
+          },
+          "sizes": [],
+          "sweetness": [],
+          "image": {
+            "storage_path": "products/ca3d1fbb-9338-59ca-8830-cb4b2c6b9441/main.webp",
+            "alt_text": "Thick Bacon & Egg"
+          }
+        }
+      },
+      {
+        "action": "create",
+        "target": {
+          "id": "16560a09-4900-5ac3-84d4-3730342de4c7",
+          "slug": "menu-sisig-egg",
+          "details": {
+            "name": "Sisig & Egg",
+            "description": "",
+            "category_id": "96aceed7-7d13-57d0-bdb0-2f3b83c474cb",
+            "base_price": 119,
+            "is_available": false,
+            "is_archived": false
+          },
+          "sizes": [],
+          "sweetness": [],
+          "image": {
+            "storage_path": "products/16560a09-4900-5ac3-84d4-3730342de4c7/main.webp",
+            "alt_text": "Sisig & Egg"
+          }
+        }
+      },
+      {
+        "action": "create",
+        "target": {
+          "id": "5a0d9709-2f3b-5886-83a0-431f1a1c986d",
+          "slug": "menu-embutido-egg",
+          "details": {
+            "name": "Embutido & Egg",
+            "description": "",
+            "category_id": "96aceed7-7d13-57d0-bdb0-2f3b83c474cb",
+            "base_price": 99,
+            "is_available": false,
+            "is_archived": false
+          },
+          "sizes": [],
+          "sweetness": [],
+          "image": {
+            "storage_path": "products/5a0d9709-2f3b-5886-83a0-431f1a1c986d/main.webp",
+            "alt_text": "Embutido & Egg"
+          }
+        }
+      },
+      {
+        "action": "create",
+        "target": {
+          "id": "2fb92697-ddf5-5c81-86a0-2fc827c68a70",
+          "slug": "menu-chicken-katsu-egg",
+          "details": {
+            "name": "Chicken Katsu & Egg",
+            "description": "",
+            "category_id": "96aceed7-7d13-57d0-bdb0-2f3b83c474cb",
+            "base_price": 129,
+            "is_available": false,
+            "is_archived": false
+          },
+          "sizes": [],
+          "sweetness": [],
+          "image": {
+            "storage_path": "products/2fb92697-ddf5-5c81-86a0-2fc827c68a70/main.webp",
+            "alt_text": "Chicken Katsu & Egg"
+          }
+        }
+      },
+      {
+        "action": "create",
+        "target": {
+          "id": "1ff9d393-e6cf-5e36-870b-7a54b03cc982",
+          "slug": "menu-sausage-meal",
+          "details": {
+            "name": "Sausage Meal",
+            "description": "",
+            "category_id": "96aceed7-7d13-57d0-bdb0-2f3b83c474cb",
+            "base_price": 119,
+            "is_available": false,
+            "is_archived": false
+          },
+          "sizes": [],
+          "sweetness": [],
+          "image": {
+            "storage_path": "products/1ff9d393-e6cf-5e36-870b-7a54b03cc982/main.webp",
+            "alt_text": "Sausage Meal"
+          }
+        }
+      },
+      {
+        "action": "create",
+        "target": {
+          "id": "76aa23c8-db23-5e4d-8323-de93836b5fad",
+          "slug": "menu-ej-s-inasal-meal",
+          "details": {
+            "name": "EJ's Inasal Meal",
+            "description": "",
+            "category_id": "96aceed7-7d13-57d0-bdb0-2f3b83c474cb",
+            "base_price": 129,
+            "is_available": false,
+            "is_archived": false
+          },
+          "sizes": [],
+          "sweetness": [],
+          "image": {
+            "storage_path": "products/76aa23c8-db23-5e4d-8323-de93836b5fad/main.webp",
+            "alt_text": "EJ's Inasal Meal"
+          }
+        }
+      },
+      {
+        "action": "create",
+        "target": {
+          "id": "cf97554d-db58-5d44-8b5d-70e21c6d8a77",
+          "slug": "menu-loaded-nachos",
+          "details": {
+            "name": "Loaded Nachos",
+            "description": "",
+            "category_id": "3e8a8db0-1203-50df-95de-2efd3dfe071b",
+            "base_price": 220,
+            "is_available": false,
+            "is_archived": false
+          },
+          "sizes": [],
+          "sweetness": [],
+          "image": {
+            "storage_path": "products/cf97554d-db58-5d44-8b5d-70e21c6d8a77/main.webp",
+            "alt_text": "Loaded Nachos"
+          }
+        }
+      }
+    ]
+  },
+  "sha256": "4cc6b595c795b4b620ec745484b58ec71214aa664275fc17379a157bf9f940b6",
+  "images": [
+    {
+      "id": "fc9de43c-0819-5b89-8a80-e1a735bfe63a",
+      "name": "Classic Croffle",
+      "source": "C:\\Users\\nico\\Downloads\\grab menu all images\\croffle.jpg",
+      "sourceSha256": "3a4b4d67a24bd8a1ea760f7455757c9bc9fcd45d6981456ab08d79032f1b9be9",
+      "path": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\phase5k\\fc9de43c-0819-5b89-8a80-e1a735bfe63a.webp",
+      "sha256": "3c0ac95e1ab3aca87bd4f4c9249e529769b8230a1c01cc80d7f370dc84be2f15",
+      "bytes": 8104,
+      "crop": {
+        "left": 20,
+        "top": 230,
+        "width": 240,
+        "height": 175
+      },
+      "review": "pending visual crop review"
+    },
+    {
+      "id": "dae58e8e-1e06-544f-8f89-dddca57f6165",
+      "name": "Sugar Croffle",
+      "source": "C:\\Users\\nico\\Downloads\\grab menu all images\\croffle.jpg",
+      "sourceSha256": "3a4b4d67a24bd8a1ea760f7455757c9bc9fcd45d6981456ab08d79032f1b9be9",
+      "path": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\phase5k\\dae58e8e-1e06-544f-8f89-dddca57f6165.webp",
+      "sha256": "cefb837802925ae62bafe39a99a1ee88c42042dc98c4e5779d653f52a87a006a",
+      "bytes": 10710,
+      "crop": {
+        "left": 265,
+        "top": 225,
+        "width": 265,
+        "height": 190
+      },
+      "review": "pending visual crop review"
+    },
+    {
+      "id": "ac37b113-8dee-5a3c-8338-d39b00ca90e5",
+      "name": "Nutella Croffle",
+      "source": "C:\\Users\\nico\\Downloads\\grab menu all images\\croffle.jpg",
+      "sourceSha256": "3a4b4d67a24bd8a1ea760f7455757c9bc9fcd45d6981456ab08d79032f1b9be9",
+      "path": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\phase5k\\ac37b113-8dee-5a3c-8338-d39b00ca90e5.webp",
+      "sha256": "b9c557586e528830d35d8859854b592a4292ba44031c560d6cf19d679c153bc3",
+      "bytes": 8248,
+      "crop": {
+        "left": 535,
+        "top": 235,
+        "width": 245,
+        "height": 190
+      },
+      "review": "pending visual crop review"
+    },
+    {
+      "id": "00b3c178-8f3b-5574-8587-f7ef2dcc9eae",
+      "name": "Strawberry Croffle",
+      "source": "C:\\Users\\nico\\Downloads\\grab menu all images\\croffle.jpg",
+      "sourceSha256": "3a4b4d67a24bd8a1ea760f7455757c9bc9fcd45d6981456ab08d79032f1b9be9",
+      "path": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\phase5k\\00b3c178-8f3b-5574-8587-f7ef2dcc9eae.webp",
+      "sha256": "ef1450dfdd6fd69ee2b05e5128790a3690f369c6310ddd8d4a836d9066c3848e",
+      "bytes": 11288,
+      "crop": {
+        "left": 790,
+        "top": 225,
+        "width": 275,
+        "height": 190
+      },
+      "review": "pending visual crop review"
+    },
+    {
+      "id": "088704d3-5df5-5909-84be-1d808cc0048d",
+      "name": "Matcha Croffle",
+      "source": "C:\\Users\\nico\\Downloads\\grab menu all images\\croffle.jpg",
+      "sourceSha256": "3a4b4d67a24bd8a1ea760f7455757c9bc9fcd45d6981456ab08d79032f1b9be9",
+      "path": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\phase5k\\088704d3-5df5-5909-84be-1d808cc0048d.webp",
+      "sha256": "61fd6196770f8693f06131f019b950237a0d542d84fb5da32dab8784edbafe4b",
+      "bytes": 12368,
+      "crop": {
+        "left": 15,
+        "top": 500,
+        "width": 270,
+        "height": 180
+      },
+      "review": "pending visual crop review"
+    },
+    {
+      "id": "f9387999-3975-5674-8557-9e605979eb4e",
+      "name": "Biscoff Croffle",
+      "source": "C:\\Users\\nico\\Downloads\\grab menu all images\\croffle.jpg",
+      "sourceSha256": "3a4b4d67a24bd8a1ea760f7455757c9bc9fcd45d6981456ab08d79032f1b9be9",
+      "path": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\phase5k\\f9387999-3975-5674-8557-9e605979eb4e.webp",
+      "sha256": "ce582b2111494d4ec91d5c395ce12832c7f11e13011f5a9e1b7626da00567a2f",
+      "bytes": 11006,
+      "crop": {
+        "left": 285,
+        "top": 510,
+        "width": 275,
+        "height": 170
+      },
+      "review": "pending visual crop review"
+    },
+    {
+      "id": "2514a230-ad18-5384-8893-1e1594af57dc",
+      "name": "Chocolate Croffle",
+      "source": "C:\\Users\\nico\\Downloads\\grab menu all images\\croffle.jpg",
+      "sourceSha256": "3a4b4d67a24bd8a1ea760f7455757c9bc9fcd45d6981456ab08d79032f1b9be9",
+      "path": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\phase5k\\2514a230-ad18-5384-8893-1e1594af57dc.webp",
+      "sha256": "5f9f0b5ceeec8808b6e46063b43f9abc7717baec15235d32d6e3a473351a6aff",
+      "bytes": 9862,
+      "crop": {
+        "left": 550,
+        "top": 505,
+        "width": 245,
+        "height": 180
+      },
+      "review": "pending visual crop review"
+    },
+    {
+      "id": "486dc298-642e-5342-8380-4316a7e9a67e",
+      "name": "Cookies N Cream Croffle",
+      "source": "C:\\Users\\nico\\Downloads\\grab menu all images\\croffle.jpg",
+      "sourceSha256": "3a4b4d67a24bd8a1ea760f7455757c9bc9fcd45d6981456ab08d79032f1b9be9",
+      "path": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\phase5k\\486dc298-642e-5342-8380-4316a7e9a67e.webp",
+      "sha256": "d5c0d675d1c388e76b38ed28f82477d0cd6cbd00ace39adf4b4f247ee87b031f",
+      "bytes": 13200,
+      "crop": {
+        "left": 795,
+        "top": 495,
+        "width": 285,
+        "height": 190
+      },
+      "review": "pending visual crop review"
+    },
+    {
+      "id": "e1b07ec5-7f70-5bd8-8fbe-b99f89dc4da3",
+      "name": "Blueberry Croffle",
+      "source": "C:\\Users\\nico\\Downloads\\grab menu all images\\croffle.jpg",
+      "sourceSha256": "3a4b4d67a24bd8a1ea760f7455757c9bc9fcd45d6981456ab08d79032f1b9be9",
+      "path": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\phase5k\\e1b07ec5-7f70-5bd8-8fbe-b99f89dc4da3.webp",
+      "sha256": "be77f8b07be7b1fa700444b8c5d58d8aa5f70fecf6568e1711f88d0016977f3e",
+      "bytes": 11086,
+      "crop": {
+        "left": 235,
+        "top": 765,
+        "width": 255,
+        "height": 180
+      },
+      "review": "pending visual crop review"
+    },
+    {
+      "id": "707e94a4-a96c-5b0b-912b-c432270243ce",
+      "name": "Pistachio Croffle",
+      "source": "C:\\Users\\nico\\Downloads\\grab menu all images\\croffle.jpg",
+      "sourceSha256": "3a4b4d67a24bd8a1ea760f7455757c9bc9fcd45d6981456ab08d79032f1b9be9",
+      "path": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\phase5k\\707e94a4-a96c-5b0b-912b-c432270243ce.webp",
+      "sha256": "37fe10ebc9cd968e89bbce26f02c1d4835c0dd56b86429cbcf1a089d07d804e0",
+      "bytes": 13426,
+      "crop": {
+        "left": 630,
+        "top": 775,
+        "width": 270,
+        "height": 180
+      },
+      "review": "pending visual crop review"
+    },
+    {
+      "id": "3de0afc1-b21b-5b44-81f1-649625f0c015",
+      "name": "Hotdog & Egg",
+      "source": "C:\\Users\\nico\\Downloads\\grab menu all images\\Rice Meals.jpg",
+      "sourceSha256": "8d10e3ba95a2c2910c161c9d8c5adea65ca028aed08d8ae982603e9cfea68f1c",
+      "path": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\phase5k\\3de0afc1-b21b-5b44-81f1-649625f0c015.webp",
+      "sha256": "dfa492eac69892b7389176b20dd40bf9b89408e5447cb6ab81efaecbabc88832",
+      "bytes": 28414,
+      "crop": {
+        "left": 117,
+        "top": 444,
+        "width": 412,
+        "height": 335
+      },
+      "review": "pending visual crop review"
+    },
+    {
+      "id": "06d829c4-6a65-54af-88c1-44efc4c51fc1",
+      "name": "Tocino & Egg",
+      "source": "C:\\Users\\nico\\Downloads\\grab menu all images\\Rice Meals.jpg",
+      "sourceSha256": "8d10e3ba95a2c2910c161c9d8c5adea65ca028aed08d8ae982603e9cfea68f1c",
+      "path": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\phase5k\\06d829c4-6a65-54af-88c1-44efc4c51fc1.webp",
+      "sha256": "8284847aabeff7ab034324a75bbed9f5a672f7b6bb108ddf1d880677b25d2594",
+      "bytes": 28832,
+      "crop": {
+        "left": 567,
+        "top": 444,
+        "width": 410,
+        "height": 335
+      },
+      "review": "pending visual crop review"
+    },
+    {
+      "id": "22f3b7c0-46cb-5a3a-82e1-4ce9acbee003",
+      "name": "Longganisa & Egg",
+      "source": "C:\\Users\\nico\\Downloads\\grab menu all images\\Rice Meals.jpg",
+      "sourceSha256": "8d10e3ba95a2c2910c161c9d8c5adea65ca028aed08d8ae982603e9cfea68f1c",
+      "path": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\phase5k\\22f3b7c0-46cb-5a3a-82e1-4ce9acbee003.webp",
+      "sha256": "48e91441232962cd0f36e009a5d3c0e02f392f474316a36766b2d5275e4c40a8",
+      "bytes": 28618,
+      "crop": {
+        "left": 989,
+        "top": 444,
+        "width": 420,
+        "height": 335
+      },
+      "review": "pending visual crop review"
+    },
+    {
+      "id": "f67f8a65-b31b-594c-8e21-67686c0f3450",
+      "name": "Spam & Egg",
+      "source": "C:\\Users\\nico\\Downloads\\grab menu all images\\Rice Meals.jpg",
+      "sourceSha256": "8d10e3ba95a2c2910c161c9d8c5adea65ca028aed08d8ae982603e9cfea68f1c",
+      "path": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\phase5k\\f67f8a65-b31b-594c-8e21-67686c0f3450.webp",
+      "sha256": "e63e0e0864faab6359aa37f081032f0e93dc4d4629f5fecb3aa457c6c066ab09",
+      "bytes": 27676,
+      "crop": {
+        "left": 115,
+        "top": 900,
+        "width": 420,
+        "height": 330
+      },
+      "review": "pending visual crop review"
+    },
+    {
+      "id": "76aab082-1dbd-54aa-85c4-661f6092e689",
+      "name": "Ham & Egg",
+      "source": "C:\\Users\\nico\\Downloads\\grab menu all images\\Rice Meals.jpg",
+      "sourceSha256": "8d10e3ba95a2c2910c161c9d8c5adea65ca028aed08d8ae982603e9cfea68f1c",
+      "path": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\phase5k\\76aab082-1dbd-54aa-85c4-661f6092e689.webp",
+      "sha256": "4b8cd9a8ad03dd49d839eb392927f47b75eda859c9ac5a4ac670c1dfc53fb74c",
+      "bytes": 25420,
+      "crop": {
+        "left": 564,
+        "top": 900,
+        "width": 420,
+        "height": 330
+      },
+      "review": "pending visual crop review"
+    },
+    {
+      "id": "e485d6bd-5eac-5e8e-800c-ef771a85c4ef",
+      "name": "Tapa & Egg",
+      "source": "C:\\Users\\nico\\Downloads\\grab menu all images\\Rice Meals.jpg",
+      "sourceSha256": "8d10e3ba95a2c2910c161c9d8c5adea65ca028aed08d8ae982603e9cfea68f1c",
+      "path": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\phase5k\\e485d6bd-5eac-5e8e-800c-ef771a85c4ef.webp",
+      "sha256": "eb40a8b478fd6175f061432c128094fdbf061c422149f02ed18433e972c137d0",
+      "bytes": 28698,
+      "crop": {
+        "left": 989,
+        "top": 900,
+        "width": 420,
+        "height": 330
+      },
+      "review": "pending visual crop review"
+    },
+    {
+      "id": "80056f8e-3207-5133-8e7b-f7590b710c50",
+      "name": "Daing na Bangus & Egg",
+      "source": "C:\\Users\\nico\\Downloads\\grab menu all images\\Rice Meals.jpg",
+      "sourceSha256": "8d10e3ba95a2c2910c161c9d8c5adea65ca028aed08d8ae982603e9cfea68f1c",
+      "path": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\phase5k\\80056f8e-3207-5133-8e7b-f7590b710c50.webp",
+      "sha256": "b68015e980b26e3324751d62cb4e14c593a6897a3432f78e2a66f6e9485ed66f",
+      "bytes": 32402,
+      "crop": {
+        "left": 115,
+        "top": 1330,
+        "width": 420,
+        "height": 335
+      },
+      "review": "pending visual crop review"
+    },
+    {
+      "id": "ca3d1fbb-9338-59ca-8830-cb4b2c6b9441",
+      "name": "Thick Bacon & Egg",
+      "source": "C:\\Users\\nico\\Downloads\\grab menu all images\\Rice Meals.jpg",
+      "sourceSha256": "8d10e3ba95a2c2910c161c9d8c5adea65ca028aed08d8ae982603e9cfea68f1c",
+      "path": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\phase5k\\ca3d1fbb-9338-59ca-8830-cb4b2c6b9441.webp",
+      "sha256": "3165822e6877e8812c32249d2dbeb4cfebbf941a5ffe5d327aa22aa923f13656",
+      "bytes": 24100,
+      "crop": {
+        "left": 564,
+        "top": 1330,
+        "width": 420,
+        "height": 335
+      },
+      "review": "pending visual crop review"
+    },
+    {
+      "id": "16560a09-4900-5ac3-84d4-3730342de4c7",
+      "name": "Sisig & Egg",
+      "source": "C:\\Users\\nico\\Downloads\\grab menu all images\\Rice Meals.jpg",
+      "sourceSha256": "8d10e3ba95a2c2910c161c9d8c5adea65ca028aed08d8ae982603e9cfea68f1c",
+      "path": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\phase5k\\16560a09-4900-5ac3-84d4-3730342de4c7.webp",
+      "sha256": "902bb82b72210b0843124a9098e0bd8a6643949abec07b6b9cc34fef7585c06b",
+      "bytes": 29296,
+      "crop": {
+        "left": 989,
+        "top": 1330,
+        "width": 420,
+        "height": 335
+      },
+      "review": "pending visual crop review"
+    },
+    {
+      "id": "5a0d9709-2f3b-5886-83a0-431f1a1c986d",
+      "name": "Embutido & Egg",
+      "source": "C:\\Users\\nico\\Downloads\\grab menu all images\\Rice Meals.jpg",
+      "sourceSha256": "8d10e3ba95a2c2910c161c9d8c5adea65ca028aed08d8ae982603e9cfea68f1c",
+      "path": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\phase5k\\5a0d9709-2f3b-5886-83a0-431f1a1c986d.webp",
+      "sha256": "c0da8a554f5b921f2ad437936a51d6e606eed00ec9a0cdf84f3ef9e0541bc9dd",
+      "bytes": 23004,
+      "crop": {
+        "left": 322,
+        "top": 1760,
+        "width": 420,
+        "height": 260
+      },
+      "review": "pending visual crop review"
+    },
+    {
+      "id": "2fb92697-ddf5-5c81-86a0-2fc827c68a70",
+      "name": "Chicken Katsu & Egg",
+      "source": "C:\\Users\\nico\\Downloads\\grab menu all images\\Rice Meals.jpg",
+      "sourceSha256": "8d10e3ba95a2c2910c161c9d8c5adea65ca028aed08d8ae982603e9cfea68f1c",
+      "path": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\phase5k\\2fb92697-ddf5-5c81-86a0-2fc827c68a70.webp",
+      "sha256": "58bdb6bfdcc74321d2367c5b6b0a294b3a41282bfcd2bec9ad3a5b50101479cd",
+      "bytes": 24404,
+      "crop": {
+        "left": 817,
+        "top": 1760,
+        "width": 430,
+        "height": 260
+      },
+      "review": "pending visual crop review"
+    },
+    {
+      "id": "1ff9d393-e6cf-5e36-870b-7a54b03cc982",
+      "name": "Sausage Meal",
+      "source": "C:\\Users\\nico\\Downloads\\grab menu all images\\Sausage Meal.jpg",
+      "sourceSha256": "b9a06599760ab2d0be7244c0593361fca732eb7c394b88b06de0b21438bbf538",
+      "path": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\phase5k\\1ff9d393-e6cf-5e36-870b-7a54b03cc982.webp",
+      "sha256": "08e0cb8f7816963294542910e3e696639e23e152f4676ac896ca78ab9b2af807",
+      "bytes": 69756,
+      "crop": {
+        "left": 280,
+        "top": 665,
+        "width": 1020,
+        "height": 800
+      },
+      "review": "pending visual crop review"
+    },
+    {
+      "id": "76aa23c8-db23-5e4d-8323-de93836b5fad",
+      "name": "EJ's Inasal Meal",
+      "source": "C:\\Users\\nico\\Downloads\\grab menu all images\\Ej's Inasal Meal.jpg",
+      "sourceSha256": "42d47f02f8c3b9b80e0027c535fac9642b0074496ae1170cdb807e8d5267e245",
+      "path": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\phase5k\\76aa23c8-db23-5e4d-8323-de93836b5fad.webp",
+      "sha256": "1546f60f13bf0771f08dedafba5d13be9283709505a251a93573e683e4fa99aa",
+      "bytes": 81410,
+      "crop": {
+        "left": 220,
+        "top": 735,
+        "width": 1060,
+        "height": 680
+      },
+      "review": "pending visual crop review"
+    },
+    {
+      "id": "cf97554d-db58-5d44-8b5d-70e21c6d8a77",
+      "name": "Loaded Nachos",
+      "source": "C:\\Users\\nico\\Downloads\\grab menu all images\\Loaded Nachos.jpg",
+      "sourceSha256": "c8d509a753d55c4db18ba855ca68bb6db6af3606693d67350bbbb27be11e8819",
+      "path": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\phase5k\\cf97554d-db58-5d44-8b5d-70e21c6d8a77.webp",
+      "sha256": "14cbf1e5ced2453d01600b70723933e06a44f97f9c049a14c393d33c4e86fcbf",
+      "bytes": 113944,
+      "crop": {
+        "left": 180,
+        "top": 5,
+        "width": 825,
+        "height": 835
+      },
+      "review": "pending visual crop review"
+    }
+  ],
+  "newProducts": 23,
+  "restoredProducts": 1,
+  "productionApproval": false
+}

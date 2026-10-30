@@ -1,0 +1,15 @@
+{
+  "passed": 8,
+  "checks": [
+    "isolated database has no network or host ports",
+    "simultaneous same-key requests commit one stable product",
+    "one durable retry receipt",
+    "four independent distinct creations have unique IDs",
+    "simultaneous duplicate identity rejects without partial product",
+    "failed transaction rolls back request reservation",
+    "all committed fixture drafts remain unavailable and unapproved",
+    "restored historical orders remain unchanged"
+  ],
+  "isolatedContainerRemoved": true,
+  "localSupabaseUntouched": true
+}

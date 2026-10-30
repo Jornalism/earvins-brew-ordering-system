@@ -1,0 +1,14 @@
+{
+  "success": true,
+  "existingProductsPreserved": 143,
+  "protectedTables": 19,
+  "originalStorageFilesPreserved": 143,
+  "counts": {
+    "drafts": 1,
+    "images": 144,
+    "orders": 3,
+    "tables": 8,
+    "products": 144,
+    "registered": 139
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "sizes": 0,
+  "images": 108,
+  "tables": 8,
+  "products": 108,
+  "uniqueQr": 8,
+  "sweetness": 0,
+  "placeholders": 108,
+  "catalogOrders": 0,
+  "retainedOwners": 1,
+  "identityReviews": 42,
+  "secureQrDefault": true,
+  "uploaderSessions": 0,
+  "unbannedUploaders": 0,
+  "activeUploaderRoles": 0,
+  "storedImagesVerified": 108,
+  "all108ApprovalGateRejected": true,
+  "publicImageHttpStatus": 400,
+  "localOnly": true
+}

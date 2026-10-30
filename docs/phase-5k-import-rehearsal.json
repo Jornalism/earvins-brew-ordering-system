@@ -1,0 +1,11 @@
+{
+  "success": true,
+  "sha256": "4cc6b595c795b4b620ec745484b58ec71214aa664275fc17379a157bf9f940b6",
+  "rollbackPreserved": true,
+  "observed": {
+    "archives": 27,
+    "products": 143,
+    "registered": 112,
+    "newUnavailable": 24
+  }
+}

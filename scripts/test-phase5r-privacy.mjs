@@ -1,0 +1,25 @@
+import assert from'node:assert/strict';import{writeFile}from'node:fs/promises';import{guardLocal,adminSql,run,ROOT}from'./local-guest-db-tools.mjs';
+await guardLocal();const raw=await run(process.execPath,['node_modules/supabase/dist/supabase.js','status','-o','json']);const status=JSON.parse(raw.slice(raw.indexOf('{')));assert.equal(status.API_URL,'http://127.0.0.1:54321');
+const key=status.ANON_KEY||status.PUBLISHABLE_KEY,headers={apikey:key,Authorization:'Bearer '+key},ids=JSON.parse(await adminSql('select jsonb_agg(product_id)from private.product_identity_holds;'));assert.equal(ids.length,4);const checks=[];
+for(const table of['products','product_sizes','product_sweetness_options','product_images']){
+ const r=await fetch(status.API_URL+'/rest/v1/'+table+'?'+(table==='products'?'id':'product_id')+'=in.('+ids.join(',')+')&select=*',{headers,signal:AbortSignal.timeout(5000)});assert.equal(r.status,200);assert.equal((await r.json()).length,0);checks.push('held '+table+' hidden from direct REST');
+}
+let r=await fetch(status.API_URL+'/rest/v1/products?id=in.('+ids.join(',')+')&select=id,product_sizes(*),product_sweetness_options(*),product_images(*)',{headers});assert.equal(r.status,200);assert.equal((await r.json()).length,0);checks.push('embedded child metadata hidden');
+for(const id of ids){for(const kind of['authenticated','public']){r=await fetch(status.API_URL+'/storage/v1/object/'+kind+'/earvins-product-images/products/'+id+'/main.webp',{headers,signal:AbortSignal.timeout(5000)});assert(!r.ok);await r.body?.cancel();checks.push('held photo '+kind+' URL denied');}r=await fetch('http://127.0.0.1:3002/api/catalog-image/'+id);assert.equal(r.status,404);checks.push('held customer image API denied');}
+r=await fetch(status.API_URL+'/rest/v1/rpc/customer_product_visible',{method:'POST',headers:{...headers,'Content-Type':'application/json'},body:JSON.stringify({p_id:ids[0]})});assert.equal(r.status,404);checks.push('private visibility function not public RPC');
+r=await fetch(status.API_URL+'/graphql/v1',{method:'POST',headers:{...headers,'Content-Type':'application/json'},body:JSON.stringify({query:`{ productsCollection(filter:{id:{eq:"${ids[0]}"}}){edges{node{id name}}} }`})});
+assert.equal(r.status,200);const graphql=await r.json();let graphqlResult;
+if(graphql.errors?.length){assert(graphql.errors.every(e=>e.message==='pg_graphql extension is not enabled.'));graphqlResult={available:false,reason:'pg_graphql extension is not enabled; no extension or privilege change made'};}
+else{assert.equal(graphql.data?.productsCollection?.edges?.length,0,'GraphQL must hide held product');checks.push('anonymous GraphQL held identity hidden');graphqlResult={available:true,heldIdentityHidden:true};}
+r=await fetch('http://127.0.0.1:3002/api/catalog');assert.equal(r.status,200);const etag=r.headers.get('etag'),catalog=await r.json();assert.equal(catalog.products.length,112);assert(!catalog.products.some(p=>ids.includes(p.id)));assert.equal(catalog.sections.length,16);checks.push('112 published menu entries and 16 sections retained');
+r=await fetch('http://127.0.0.1:3002/api/catalog',{headers:{'If-None-Match':etag}});assert.equal(r.status,304);checks.push('catalog ETag revalidation preserved');
+const product=catalog.products[0];r=await fetch('http://127.0.0.1:3002/api/catalog-image/'+product.id);assert.equal(r.status,200);const imageTag=r.headers.get('etag');await r.arrayBuffer();r=await fetch('http://127.0.0.1:3002/api/catalog-image/'+product.id,{headers:{'If-None-Match':imageTag}});assert.equal(r.status,304);checks.push('legitimate photo and image ETag work');
+const qa=JSON.parse(await adminSql("select jsonb_agg(id)from public.products where name='LOCAL QA Draft — Phase 5R (not for sale)' and catalog_publication_state='draft' and not is_available and not price_is_approved and is_archived;"));
+assert.equal(qa?.length,1,'exact archived private QA fixture required');
+for(const table of['products','product_sizes','product_sweetness_options','product_images']){
+ r=await fetch(status.API_URL+'/rest/v1/'+table+'?'+(table==='products'?'id':'product_id')+'=eq.'+qa[0]+'&select=*',{headers,signal:AbortSignal.timeout(5000)});assert.equal(r.status,200);assert.equal((await r.json()).length,0);checks.push('archived Phase 5R QA '+table+' hidden');
+}
+r=await fetch(status.API_URL+'/storage/v1/object/authenticated/earvins-product-images/products/'+qa[0]+'/main.webp',{headers,signal:AbortSignal.timeout(5000)});assert(!r.ok);await r.body?.cancel();checks.push('archived Phase 5R QA Storage photo denied');
+r=await fetch('http://127.0.0.1:3002/api/catalog-image/'+qa[0],{signal:AbortSignal.timeout(5000)});assert.equal(r.status,404);checks.push('archived Phase 5R QA customer photo denied');
+assert(!catalog.products.some(p=>p.id===qa[0]));checks.push('archived Phase 5R QA absent from customer catalog');
+const report={passed:checks.length,checks,graphql:graphqlResult,localOnly:true,signedUrlsIssued:false};await writeFile(new URL('docs/phase-5r-http-privacy.json',ROOT),JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report));

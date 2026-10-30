@@ -1,0 +1,19 @@
+{
+  "localOnly": true,
+  "userApprovedIdentityMapping": "2026-10-17",
+  "productId": "2ae30bc6-9ab6-52e3-bdc4-8c96b7f947d8",
+  "productName": "Iced Vietnamese Latte",
+  "sizesToInsert": [
+    "16oz",
+    "22oz"
+  ],
+  "sweetnessToInsert": [
+    "Original",
+    "Less Sweet",
+    "Sweeter"
+  ],
+  "sizePrice": 1,
+  "ownerPriceApproval": false,
+  "applied": true,
+  "initializerRemoved": true
+}

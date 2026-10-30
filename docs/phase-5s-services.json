@@ -1,0 +1,21 @@
+{
+  "localOnly": true,
+  "passed": 12,
+  "checks": [
+    "/auth/v1/health HTTP 200",
+    "/storage/v1/status HTTP 200",
+    "/menu page HTTP 200 (not proof of authenticated access)",
+    "/admin/products page HTTP 200 (not proof of authenticated access)",
+    "/admin/orders page HTTP 200 (not proof of authenticated access)",
+    "/admin/tables page HTTP 200 (not proof of authenticated access)",
+    "112 customer products and 16 menu sections",
+    "authorized customer photo and ETag revalidation",
+    "unauthenticated admin API denied",
+    "unauthenticated admin API denied",
+    "Table 5 server-side QR validation",
+    "cross-origin order submission denied without creating an order"
+  ],
+  "newAccounts": 0,
+  "newProducts": 0,
+  "newOrders": 0
+}

@@ -1,0 +1,33 @@
+// Read-only installed-state checks plus a temporary-table backup comparison.
+import {readFile,writeFile}from 'node:fs/promises';
+import {join}from 'node:path';
+import {createHash}from 'node:crypto';
+import assert from 'node:assert/strict';
+import {guardLocal,adminSql,run,DB,q}from './local-guest-db-tools.mjs';
+await guardLocal();const root=new URL('../',import.meta.url),load=async p=>JSON.parse(await readFile(new URL(p,root),'utf8'));
+const plan=await load('docs/phase-5k-plan.json'),pointer=await load('tmp/phase5k-backup-current.json'),baseline=JSON.parse(await readFile(join(pointer.backupFolder,'fingerprints.json'),'utf8'));
+const protectedTables=['public.orders','public.order_items','public.order_item_customizations','public.order_status_history','public.order_refunds','public.daily_queue_counters','public.cafe_tables','public.user_roles','public.categories','auth.mfa_factors'];
+for(const t of protectedTables){const current=JSON.parse(await adminSql(`select jsonb_build_object('count',count(*),'hash',md5(coalesce(string_agg(row_to_json(x)::text,E'\\n'order by row_to_json(x)::text collate "C"),'')))from ${t} x;`));assert.deepEqual(current,baseline[t],`Protected table changed: ${t}`);}
+// Read only the products COPY stream from the verified backup; restore to a
+// transaction-scoped temp table, never replace any live table or disable triggers.
+const dump=await readFile(join(pointer.backupFolder,'database.dump'));
+const authExport=await run('docker',['exec','-i',DB,'pg_restore','--data-only','--table=users','--file=-'],dump);
+const authStart=authExport.indexOf('COPY auth.users ('),authEnd=authExport.indexOf('\n\\.',authStart);assert(authStart>=0&&authEnd>authStart);
+const authCopy=authExport.slice(authStart,authEnd+3).replace('COPY auth.users (','COPY pg_temp.phase5k_users_before (');
+const authComparison=JSON.parse(await adminSql(`begin;create temp table phase5k_users_before(like auth.users including generated);${authCopy}\nselect jsonb_build_object('before',(select count(*)from pg_temp.phase5k_users_before),'after',(select count(*)from auth.users),'sameIds',(select count(*)from auth.users u join pg_temp.phase5k_users_before b using(id)),'changedColumns',(select coalesce(jsonb_agg(distinct k),'[]')from auth.users u join pg_temp.phase5k_users_before b using(id),lateral jsonb_object_keys(to_jsonb(u))k where to_jsonb(u)->k is distinct from to_jsonb(b)->k));rollback;`).then(s=>s.split(/\r?\n/).findLast(l=>l.startsWith('{'))));
+console.log(JSON.stringify({authAccountCountsMatch:authComparison.before===authComparison.after,changedAuthColumns:authComparison.changedColumns}));
+assert.equal(authComparison.before,authComparison.after);assert.equal(authComparison.sameIds,authComparison.before);assert(authComparison.changedColumns.every(k=>['updated_at','last_sign_in_at'].includes(k)),'Unexpected Auth account modification');
+const exported=await run('docker',['exec','-i',DB,'pg_restore','--data-only','--table=products','--file=-'],dump);
+const start=exported.indexOf('COPY public.products ('),end=exported.indexOf('\n\\.',start);assert(start>=0&&end>start);
+const copy=exported.slice(start,end+3).replace('COPY public.products (','COPY pg_temp.phase5k_products_before (');
+const preserved=JSON.parse(await adminSql(`begin;create temp table phase5k_products_before(like public.products);${copy}\nselect jsonb_build_object('existingIds',(select count(*)from pg_temp.phase5k_products_before b join public.products p using(id)),'unchangedExceptSectionVersion',(select count(*)from pg_temp.phase5k_products_before b join public.products p using(id)where b.id<>'707e94a4-a96c-5b0b-912b-c432270243ce'and(to_jsonb(b)-array['updated_at','menu_section_id'])=(to_jsonb(p)-array['updated_at','menu_section_id'])));rollback;`).then(s=>s.split(/\r?\n/).findLast(l=>l.startsWith('{'))));
+assert.equal(preserved.existingIds,120);assert.equal(preserved.unchangedExceptSectionVersion,119);
+const count=JSON.parse(await adminSql("select jsonb_build_object('products',(select count(*)from public.products),'images',(select count(*)from public.product_images),'objects',(select count(*)from storage.objects where bucket_id='earvins-product-images'),'archived',(select count(*)from public.products where is_archived),'sections',(select count(*)from public.menu_sections),'orphanObjects',(select count(*)from storage.objects o where bucket_id='earvins-product-images'and not exists(select 1 from public.product_images i where i.storage_path=o.name)));"));
+assert.deepEqual(count,{products:143,images:143,objects:143,archived:27,sections:16,orphanObjects:0});
+const origin='http://127.0.0.1:3002',response=await fetch(origin+'/api/catalog',{signal:AbortSignal.timeout(15000)});assert.equal(response.status,200);const products=(await response.json()).products;assert.equal(products.length,112);assert.equal(new Set(products.map(p=>p.id)).size,112);
+const sections=[];for(const s of plan.sections){const rows=products.filter(p=>p.menuSectionId===s.id);assert(rows.every(p=>p.menuSection===s.name));sections.push({name:s.name,products:rows.length,available:rows.filter(p=>!p.soldOut).length});}
+for(const m of plan.mapping){const p=products.find(p=>p.id===m.id);assert(p&&p.menuSectionId===m.sectionId);}
+let conditional=0,totalBytes=0;for(const i of plan.images){assert.equal(createHash('sha256').update(await readFile(i.source)).digest('hex'),i.sourceSha256);const p=products.find(p=>p.id===i.id);assert(p.soldOut);const r=await fetch(origin+p.image,{signal:AbortSignal.timeout(10000)});assert.equal(r.status,200);const b=Buffer.from(await r.arrayBuffer());assert.equal(createHash('sha256').update(b).digest('hex'),i.sha256);totalBytes+=b.length;assert.match(r.headers.get('cache-control'),/private/);assert.match(r.headers.get('cdn-cache-control'),/no-store/);if(conditional<3){const c=await fetch(origin+p.image,{headers:{'If-None-Match':r.headers.get('etag')}});assert.equal(c.status,304);conditional++;}}
+const approved=await adminSql(`select count(*)from public.products where id in(${plan.sqlPlan.entries.map(e=>q(e.target.id)+'::uuid').join(',')})and price_is_approved;`);assert.equal(approved,'0');
+const report={success:true,counts:count,published:112,available:products.filter(p=>!p.soldOut).length,sections,protectedTables:protectedTables.length,protectedFingerprintsMatch:true,authComparison,...preserved,newAndRestoredImagesVerified:24,generatedBytes:totalBytes,conditional304:conditional,originalSourceHashesMatch:true,newAndRestoredProductionApproved:0};
+await writeFile(new URL('docs/phase-5k-verification.json',root),JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report));

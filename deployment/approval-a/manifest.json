@@ -1,0 +1,100 @@
+{
+  "status": "PROPOSED_NOT_EXECUTED",
+  "projectName": "earvins-brew-ordering-system",
+  "projectRef": "yzcyhxokibfyprpbkrkv",
+  "region": "ap-southeast-1",
+  "excluded": "20261021001400",
+  "atomic": true,
+  "ledgerBootstrapRequiresApproval": true,
+  "sqlSha256": "a03403534507246169b6a1b60a961df59b057146ddd54eeff1917f13de7cb1f5",
+  "expectedTables": [
+    "private.guest_sessions",
+    "private.menu_section_removal_audit",
+    "private.product_creation_events",
+    "private.product_creation_requests",
+    "private.product_identity_holds",
+    "private.request_events",
+    "private.security_settings",
+    "public.cafe_tables",
+    "public.categories",
+    "public.daily_queue_counters",
+    "public.menu_sections",
+    "public.order_item_customizations",
+    "public.order_items",
+    "public.order_refunds",
+    "public.order_status_history",
+    "public.orders",
+    "public.product_images",
+    "public.product_sizes",
+    "public.product_sweetness_options",
+    "public.products",
+    "public.user_roles"
+  ],
+  "entries": [
+    {
+      "version": "20261015000100",
+      "source": "supabase/migrations/20261015000100_schema.sql",
+      "sha256": "7e5519830283640bdb8cbf40cfe6a40ea967ffe241032fff67f79e1423cbb14e"
+    },
+    {
+      "version": "20261015000200",
+      "source": "supabase/migrations/20261015000200_security_and_workflow.sql",
+      "sha256": "41772a58c86e942bba37f6359eacd1fa4b3ca6b51aacc27955e4442c5e9f6513"
+    },
+    {
+      "version": "20261015000300",
+      "source": "supabase/migrations/20261015000300_product_image_storage.sql",
+      "sha256": "d0c3d4d549f8d5b315121e971e91420e7ed019ba091cb2b67235a0ba5383a9c6"
+    },
+    {
+      "version": "20261015000400",
+      "source": "supabase/migrations/20261015000400_existing_image_replacement.sql",
+      "sha256": "0f23d508b1297cf7b01337e543a8fe3044b4d3f0ead7c7a88b64f7a1a02c4217"
+    },
+    {
+      "version": "20261015000500",
+      "source": "supabase/migrations/20261015000500_block_product_image_upload_delegation.sql",
+      "sha256": "175f16f1c8ecdff2d7496b38bc9ce83dab783aa93460a98f8fa93dda5a853122"
+    },
+    {
+      "version": "20261016000600",
+      "source": "supabase/migrations/20261016000600_product_price_approval.sql",
+      "sha256": "228710ae52fb139c2a38911cd29cec1b17e37b7900155e01642277a99b39a2c1"
+    },
+    {
+      "version": "20261016000700",
+      "source": "supabase/migrations/20261016000700_staff_account_state.sql",
+      "sha256": "0bd21c549873c49bb35ebe46ba3036d5e6c76cec64d6628547f2a0ad6b6af6bb"
+    },
+    {
+      "version": "20261017000800",
+      "source": "supabase/migrations/20261017000800_atomic_product_save.sql",
+      "sha256": "f9715871b1c8f339ef7bb8033c60bc42ad6fd7b6bcc67af55d12b4896f875fc1"
+    },
+    {
+      "version": "20261018000900",
+      "source": "supabase/migrations/20261018000900_developer_catalog_import.sql",
+      "sha256": "789d4aba7cf916b786579c47c944efed84ebfcccec9b39be86fe9f643dc5f568"
+    },
+    {
+      "version": "20261018001000",
+      "source": "supabase/migrations/20261018001000_menu_sections.sql",
+      "sha256": "4bd19653919d2a0c2aae6906db5b7718aa452932dcdcdbce0fa165f364cb6d59"
+    },
+    {
+      "version": "20261020001100",
+      "source": "deployment/workers/migration-011-production.proposed.sql",
+      "sha256": "dcebd7a2551423dd25648e41ece6541d6b763a5a4ae1c3be47395dccf40a32bf"
+    },
+    {
+      "version": "20261020001200",
+      "source": "supabase/migrations/20261020001200_developer_product_drafts.sql",
+      "sha256": "2dee35942b6b099b325619f858b6d1fc680bd60a5bafa1bfc171eff613ecafe1"
+    },
+    {
+      "version": "20261020001300",
+      "source": "supabase/migrations/20261020001300_customer_catalog_visibility.sql",
+      "sha256": "533c972122ca119f7f4ac646c9cad3f6908cf6f1c262d07b39dcfe4448d5fbdc"
+    }
+  ]
+}

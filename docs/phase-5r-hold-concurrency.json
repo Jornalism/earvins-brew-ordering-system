@@ -1,0 +1,9 @@
+{
+  "passed": 3,
+  "checks": [
+    "hold writer blocked behind independent checkout-style product lock",
+    "lock released on transaction rollback",
+    "hold records unchanged"
+  ],
+  "independentConnections": true
+}

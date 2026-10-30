@@ -1,0 +1,73 @@
+{
+  "passed": 17,
+  "checks": [
+    {
+      "name": "customer catalog has 112 installed entries and no draft metadata",
+      "status": 200
+    },
+    {
+      "name": "catalog ETag behavior preserved",
+      "status": 304
+    },
+    {
+      "name": "anonymous REST hides draft products",
+      "status": 200
+    },
+    {
+      "name": "anonymous REST hides draft product_sizes",
+      "status": 200
+    },
+    {
+      "name": "anonymous REST hides draft product_sweetness_options",
+      "status": 200
+    },
+    {
+      "name": "anonymous REST hides draft product_images",
+      "status": 200
+    },
+    {
+      "name": "customer draft image endpoint denies bytes",
+      "status": 404
+    },
+    {
+      "name": "anonymous direct private Storage read denied",
+      "status": 400
+    },
+    {
+      "name": "public Storage URL cannot read private draft",
+      "status": 400
+    },
+    {
+      "name": "anonymous direct RPC creation denied",
+      "status": 401
+    },
+    {
+      "name": "admin creation requires authenticated session",
+      "status": 401
+    },
+    {
+      "name": "cross-origin creation rejected",
+      "status": 403
+    },
+    {
+      "name": "missing CSRF custom header rejected",
+      "status": 403
+    },
+    {
+      "name": "initial image endpoint requires authenticated session",
+      "status": 401
+    },
+    {
+      "name": "anonymous replacement rejected",
+      "status": 400
+    },
+    {
+      "name": "denied upload leaves draft object metadata unchanged"
+    },
+    {
+      "name": "three historical orders retained"
+    }
+  ],
+  "hostedAccess": false,
+  "newAuthAccounts": false
+}

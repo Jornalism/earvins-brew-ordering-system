@@ -1,0 +1,46 @@
+{
+  "localOnly": true,
+  "passed": 8,
+  "results": [
+    {
+      "name": "concurrent role revocation cannot cross authorization lock",
+      "passed": true
+    },
+    {
+      "name": "concurrent account ban cannot cross authorization lock",
+      "passed": true
+    },
+    {
+      "name": "authorization succeeds after lock release without account mutation",
+      "passed": true
+    },
+    {
+      "name": "anonymous HTTP RPC denied: create_catalog_product",
+      "passed": true,
+      "status": 401
+    },
+    {
+      "name": "anonymous HTTP RPC denied: apply_local_catalog_import",
+      "passed": true,
+      "status": 401
+    },
+    {
+      "name": "existing customer catalog still returns 108 products",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "existing page responds: /menu",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "existing page responds: /admin/products",
+      "passed": true,
+      "status": 200
+    }
+  ],
+  "accountsCreated": 0,
+  "imports": 0,
+  "notes": "Developer/cafe-admin/MFA fixtures are SQL authorization tests, not newly issued real login JWTs. No real user tokens were extracted."
+}

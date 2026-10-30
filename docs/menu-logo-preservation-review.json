@@ -1,0 +1,3272 @@
+{
+  "phase": "4B.4",
+  "definition": "Yes means visibly recognizable original-style emblem, not a guarantee of exact artwork/authenticity. No refers to the official emblem, not absence of text branding. Mixed/blurred/tinted cases are Uncertain. All owner decisions remain Pending Review.",
+  "officialLogo": {
+    "path": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\references\\Earvins's Logo.png",
+    "sha256": "19708e702e3e0e4d8c310af0fbf03b8bb3e9dc394cfd68b134dd8ea0929527b9",
+    "action": "Read-only; never edited or recreated"
+  },
+  "allowedCategories": [
+    "Coffee",
+    "Non-coffee",
+    "Pastries",
+    "Sandwiches",
+    "Pasta",
+    "Meals",
+    "Add-ons"
+  ],
+  "products": [
+    {
+      "id": "6616d2ae-a2f1-535f-866b-dda62ec05bbf",
+      "slug": "blended-coffee-jelly",
+      "productName": "Blended Coffee Jelly",
+      "category": "Coffee",
+      "imageIds": [
+        "P055"
+      ],
+      "originalLogoVisible": "Uncertain",
+      "logoReview": [
+        {
+          "reviewId": "P055",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\iced blended coffee jelly.png",
+          "sourceSha256": "ccf0f98032afef9504cab17b519c73eb56f5742ce526fc86d4e9121d5bc0c84e",
+          "originalLogoVisible": "Uncertain",
+          "reviewStatus": "Pending Review",
+          "reason": "Brand emblem is visible in a single-ink/tinted presentation. Exact artwork/color correspondence requires owner review. Preserve as photographed.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "99fe8426-0b70-579f-a482-cd2b190de4b8",
+      "slug": "cold-brew",
+      "productName": "Cold Brew",
+      "category": "Coffee",
+      "imageIds": [
+        "P022"
+      ],
+      "originalLogoVisible": "Uncertain",
+      "logoReview": [
+        {
+          "reviewId": "P022",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\cold brew .jpg",
+          "sourceSha256": "12389dbbe5d3723406f73131695a7d39f9dd47bc4ff702bc7a1553160b686a05",
+          "originalLogoVisible": "Uncertain",
+          "reviewStatus": "Pending Review",
+          "reason": "Earvin's branding is visible, but small/soft source detail prevents reliable verification of exact emblem strokes. Preserve blur/placement; never reconstruct details.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "2f47df16-bfb4-50b9-8668-d57fcc7ba5cc",
+      "slug": "dark-mocha-frost",
+      "productName": "Dark Mocha Frost",
+      "category": "Coffee",
+      "imageIds": [
+        "P027"
+      ],
+      "originalLogoVisible": "Yes",
+      "logoReview": [
+        {
+          "reviewId": "P027",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\dark mocha frost.png",
+          "sourceSha256": "92e9e1c940d2b61a7c6aa7cb5cec8c50ab1b00234c10a9a38adbb3e5d8d75cba",
+          "originalLogoVisible": "Yes",
+          "reviewStatus": "Pending Review",
+          "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "1ac6dbaf-54f9-54b3-b8bb-258c3e36f152",
+      "slug": "hazelnut-latte",
+      "productName": "Hazelnut Latte",
+      "category": "Coffee",
+      "imageIds": [
+        "P039"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P039",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\hazelnut latte.png",
+          "sourceSha256": "77fe099887ff01ebbbd5495e1df7f7fc815eab5531405ae2c554271827006834",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Existing cup has a visibly different cup/steam symbol and layout from the official emblem. Preserve existing pixels; owner must review this branding. Do not replace or reconstruct it.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "295c8234-5ad4-5661-b428-3a20c6152969",
+      "slug": "hot-americano",
+      "productName": "Hot Americano",
+      "category": "Coffee",
+      "imageIds": [
+        "P040",
+        "P041"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P040",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\hot americano 1.png",
+          "sourceSha256": "1a3ef9fb2631d3a906318ea3193ccfc730880c596fe8e348a4374a685a6dd28c",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Existing cup has a visibly different cup/steam symbol and layout from the official emblem. Preserve existing pixels; owner must review this branding. Do not replace or reconstruct it.",
+          "ownerAuthenticityApproval": false
+        },
+        {
+          "reviewId": "P041",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\hot americano.png",
+          "sourceSha256": "a428c4fe5c3a0f71d2dec351b70ccaa724f74a62de847dc5eabb00a00d73bbc2",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Existing cup has a visibly different cup/steam symbol and layout from the official emblem. Preserve existing pixels; owner must review this branding. Do not replace or reconstruct it.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "43236afc-76f9-5b98-b054-8b078e24d97d",
+      "slug": "hot-cappuccino",
+      "productName": "Hot Cappuccino",
+      "category": "Coffee",
+      "imageIds": [
+        "P034"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P034",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\Frothy cappuccino in Earvin_s Brew cup.png",
+          "sourceSha256": "47de9eb1347b0989550c09023e66f86a4e68a3e6ab1a94c7690b3169afa27a0c",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Existing cup has a visibly different cup/steam symbol and layout from the official emblem. Preserve existing pixels; owner must review this branding. Do not replace or reconstruct it.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "d4187386-725e-5dbb-876c-776c3b80bbf0",
+      "slug": "hot-caramel-macchiato",
+      "productName": "Hot Caramel Macchiato",
+      "category": "Coffee",
+      "imageIds": [
+        "P042"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P042",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\hot caramel macchiato.png",
+          "sourceSha256": "fa68c113a64e2cd5ba1131142d89fa96c7aeec4f535f0332a4ab2d813d316b9d",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Existing cup has a visibly different cup/steam symbol and layout from the official emblem. Preserve existing pixels; owner must review this branding. Do not replace or reconstruct it.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "68c6d5a2-1256-516a-936d-00c7027b5843",
+      "slug": "hot-dark-mocha",
+      "productName": "Hot Dark Mocha",
+      "category": "Coffee",
+      "imageIds": [
+        "P043"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P043",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\hot dark mocha.png",
+          "sourceSha256": "ee5c364a3545a13644a7135165f53217e10c3d8fb67fe806e9c9f80131745c6e",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Existing cup has a visibly different cup/steam symbol and layout from the official emblem. Preserve existing pixels; owner must review this branding. Do not replace or reconstruct it.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "b066327f-0090-56d2-b9c8-354e9c9ded5f",
+      "slug": "hot-latte",
+      "productName": "Hot Latte",
+      "category": "Coffee",
+      "imageIds": [
+        "P044"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P044",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\hot latte.png",
+          "sourceSha256": "7261e07d79df6542dfd3b00a220844571bbcf025c8ba81069c960f55b1b31374",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Existing cup has a visibly different cup/steam symbol and layout from the official emblem. Preserve existing pixels; owner must review this branding. Do not replace or reconstruct it.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "0e1d57c4-7392-59d4-940e-6d55267222f2",
+      "slug": "hot-sea-salt-latte",
+      "productName": "Hot Sea Salt Latte",
+      "category": "Coffee",
+      "imageIds": [
+        "P045"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P045",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\hot seasalt latte.png",
+          "sourceSha256": "20a5719475492e7cf85d2b2206a58c72976466b5de404fcd4da8d24144132852",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Existing cup has a visibly different cup/steam symbol and layout from the official emblem. Preserve existing pixels; owner must review this branding. Do not replace or reconstruct it.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "56ef565d-b05a-5630-b9a5-e6c929b99f61",
+      "slug": "hot-spanish-latte",
+      "productName": "Hot Spanish Latte",
+      "category": "Coffee",
+      "imageIds": [
+        "P046"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P046",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\hot spanish latte.png",
+          "sourceSha256": "8ac02c6361207e4e82b02539d9a817de40a14897de2148be14d70099bef6efb7",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Existing cup has a visibly different cup/steam symbol and layout from the official emblem. Preserve existing pixels; owner must review this branding. Do not replace or reconstruct it.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "e88e0ae3-1cd6-516b-bcfa-014c54c4edca",
+      "slug": "hot-vietnamese-latte",
+      "productName": "Hot Vietnamese Latte",
+      "category": "Coffee",
+      "imageIds": [
+        "P047"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P047",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\hot vietnamese latte.png",
+          "sourceSha256": "a5caacbb535c9015f1c640fd16fa3d651301a9d1eb04333c8cabe39e97417263",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Existing cup has a visibly different cup/steam symbol and layout from the official emblem. Preserve existing pixels; owner must review this branding. Do not replace or reconstruct it.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "3c13ec5d-2835-55b6-aac9-ae68b2e9e3cd",
+      "slug": "hot-white-mocha",
+      "productName": "Hot White Mocha",
+      "category": "Coffee",
+      "imageIds": [
+        "P048"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P048",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\hot white mocha.png",
+          "sourceSha256": "0176d28f7933e8a1b6070ecc62fabe0395b208ffb7bf3bd885da98e29a256b7f",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Existing cup has a visibly different cup/steam symbol and layout from the official emblem. Preserve existing pixels; owner must review this branding. Do not replace or reconstruct it.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "d3b4f94f-44a4-5dc4-a63a-f099cd4b2c21",
+      "slug": "iced-americano",
+      "productName": "Iced Americano",
+      "category": "Coffee",
+      "imageIds": [
+        "P049",
+        "P050",
+        "P051"
+      ],
+      "originalLogoVisible": "Uncertain",
+      "logoReview": [
+        {
+          "reviewId": "P049",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\Iced Americano from Earvin_s Brew.png",
+          "sourceSha256": "2883a6abb1fbd7687a1b8c2ac3647ba7f6b5baf4311d24bb4df9cb39e93bed34",
+          "originalLogoVisible": "Yes",
+          "reviewStatus": "Pending Review",
+          "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+          "ownerAuthenticityApproval": false
+        },
+        {
+          "reviewId": "P050",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\iced americano-grab.jpg",
+          "sourceSha256": "856c25df3a379c3a915857f486b2c06756a687a43696883e7d341951fbb7f866",
+          "originalLogoVisible": "Uncertain",
+          "reviewStatus": "Pending Review",
+          "reason": "Earvin's branding is visible, but small/soft source detail prevents reliable verification of exact emblem strokes. Preserve blur/placement; never reconstruct details.",
+          "ownerAuthenticityApproval": false
+        },
+        {
+          "reviewId": "P051",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\iced americano.jpg",
+          "sourceSha256": "87dd7c0349571f0c9a7f6fa01b31c6620f3beadb44214cbdbd47bb5445708d75",
+          "originalLogoVisible": "Uncertain",
+          "reviewStatus": "Pending Review",
+          "reason": "Earvin's branding is visible, but small/soft source detail prevents reliable verification of exact emblem strokes. Preserve blur/placement; never reconstruct details.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "f49106e3-72b7-50bd-b7a0-92d6499a8c45",
+      "slug": "iced-biscoff-latte",
+      "productName": "Iced Biscoff Latte",
+      "category": "Coffee",
+      "imageIds": [
+        "P052",
+        "P053",
+        "P054"
+      ],
+      "originalLogoVisible": "Uncertain",
+      "logoReview": [
+        {
+          "reviewId": "P052",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\iced biscoff latte 1.jpg",
+          "sourceSha256": "84e43848f6393bdc7f1d0004f0947d07562da804c29392eb0e7b3d3e99ccf1ba",
+          "originalLogoVisible": "Uncertain",
+          "reviewStatus": "Pending Review",
+          "reason": "Earvin's branding is visible, but small/soft source detail prevents reliable verification of exact emblem strokes. Preserve blur/placement; never reconstruct details.",
+          "ownerAuthenticityApproval": false
+        },
+        {
+          "reviewId": "P053",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\Iced Biscoff latte with caramel drizzle.png",
+          "sourceSha256": "4324789085697ecf104110d56666af10830752019aea9531e08d0b2a00ad1ede",
+          "originalLogoVisible": "Yes",
+          "reviewStatus": "Pending Review",
+          "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+          "ownerAuthenticityApproval": false
+        },
+        {
+          "reviewId": "P054",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\iced biscoff latte.jpg",
+          "sourceSha256": "0c151639464bdddfb477067d8c88547a17167c6936f1709f3b45b2abac3cca48",
+          "originalLogoVisible": "Uncertain",
+          "reviewStatus": "Pending Review",
+          "reason": "Earvin's branding is visible, but small/soft source detail prevents reliable verification of exact emblem strokes. Preserve blur/placement; never reconstruct details.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "fe0dc64a-dc70-5c87-bfb7-85c5a774e80d",
+      "slug": "iced-cappuccino",
+      "productName": "Iced Cappuccino",
+      "category": "Coffee",
+      "imageIds": [
+        "P056",
+        "P057"
+      ],
+      "originalLogoVisible": "Uncertain",
+      "logoReview": [
+        {
+          "reviewId": "P056",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\iced cappuccino-grab.png",
+          "sourceSha256": "0b174087ee780e1246c120602019b8cff1325501fb1bce69010152cd676d87cf",
+          "originalLogoVisible": "Yes",
+          "reviewStatus": "Pending Review",
+          "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+          "ownerAuthenticityApproval": false
+        },
+        {
+          "reviewId": "P057",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\iced cappuccino.jpg",
+          "sourceSha256": "d0ab298ce45fad493ac3b655e9571d1bcc57b5678b98bafcbbc56466554b938d",
+          "originalLogoVisible": "Uncertain",
+          "reviewStatus": "Pending Review",
+          "reason": "Earvin's branding is visible, but small/soft source detail prevents reliable verification of exact emblem strokes. Preserve blur/placement; never reconstruct details.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "d75160ac-ae11-5e95-b644-cb304a55ebb4",
+      "slug": "iced-caramel-macchiato",
+      "productName": "Iced Caramel Macchiato",
+      "category": "Coffee",
+      "imageIds": [
+        "P058",
+        "P059"
+      ],
+      "originalLogoVisible": "Uncertain",
+      "logoReview": [
+        {
+          "reviewId": "P058",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\Iced caramel macchiato delight (1).png",
+          "sourceSha256": "d72930edf22af57006493d42c6272a7bcf144c6ddea82e171c97dc359d6df73f",
+          "originalLogoVisible": "Yes",
+          "reviewStatus": "Pending Review",
+          "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+          "ownerAuthenticityApproval": false
+        },
+        {
+          "reviewId": "P059",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\iced caramel macchiato.jpg",
+          "sourceSha256": "cb5c1ace22ca0e6d7a10bf2241af4f7eee0b7c47020f8203052e7365161b3166",
+          "originalLogoVisible": "Uncertain",
+          "reviewStatus": "Pending Review",
+          "reason": "Earvin's branding is visible, but small/soft source detail prevents reliable verification of exact emblem strokes. Preserve blur/placement; never reconstruct details.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "64a2c83c-c3d1-5f19-9303-765b3a24893b",
+      "slug": "iced-coffee-jelly",
+      "productName": "Iced Coffee Jelly",
+      "category": "Coffee",
+      "imageIds": [
+        "P060"
+      ],
+      "originalLogoVisible": "Uncertain",
+      "logoReview": [
+        {
+          "reviewId": "P060",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\iced coffee jelly.png",
+          "sourceSha256": "26c6fea00746d79370c9a3372db33c4e861191da44d42b2121a4656e55f7d43f",
+          "originalLogoVisible": "Uncertain",
+          "reviewStatus": "Pending Review",
+          "reason": "Brand emblem is visible in a single-ink/tinted presentation. Exact artwork/color correspondence requires owner review. Preserve as photographed.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "574bfb9c-911f-5e7d-b4ea-5c5354275414",
+      "slug": "iced-dark-mocha",
+      "productName": "Iced Dark Mocha",
+      "category": "Coffee",
+      "imageIds": [
+        "P061",
+        "P062"
+      ],
+      "originalLogoVisible": "Uncertain",
+      "logoReview": [
+        {
+          "reviewId": "P061",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\iced dark mocha latte.jpg",
+          "sourceSha256": "438d28d1015252e0853fe0ee59673ef1ab491818e22105d07c0b965caf18b38b",
+          "originalLogoVisible": "Uncertain",
+          "reviewStatus": "Pending Review",
+          "reason": "Earvin's branding is visible, but small/soft source detail prevents reliable verification of exact emblem strokes. Preserve blur/placement; never reconstruct details.",
+          "ownerAuthenticityApproval": false
+        },
+        {
+          "reviewId": "P062",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\Iced dark mocha with whipped cream.png",
+          "sourceSha256": "902b7a257470e461973ed21f352cc5ea32e4f08f4b8ba1e48c8ff94bf1316187",
+          "originalLogoVisible": "Yes",
+          "reviewStatus": "Pending Review",
+          "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "75deef4e-8e7b-5a40-a626-0c0ee4978372",
+      "slug": "iced-hazelnut-latte",
+      "productName": "Iced Hazelnut Latte",
+      "category": "Coffee",
+      "imageIds": [
+        "P063"
+      ],
+      "originalLogoVisible": "Uncertain",
+      "logoReview": [
+        {
+          "reviewId": "P063",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\Iced hazelnut latte in focus.png",
+          "sourceSha256": "f7aba7b29459254aef8526c0a0f6fe38816a45b34551e461a2aed494dc792475",
+          "originalLogoVisible": "Uncertain",
+          "reviewStatus": "Pending Review",
+          "reason": "Earvin's branding is visible, but small/soft source detail prevents reliable verification of exact emblem strokes. Preserve blur/placement; never reconstruct details.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "476d25c5-8601-50ef-ab69-bae70e8358d2",
+      "slug": "iced-latte",
+      "productName": "Iced Latte",
+      "category": "Coffee",
+      "imageIds": [
+        "P064",
+        "P065"
+      ],
+      "originalLogoVisible": "Uncertain",
+      "logoReview": [
+        {
+          "reviewId": "P064",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\Iced latte from Earvin_s Brew.png",
+          "sourceSha256": "e37208075f4ea49c65c98ee7b39062939cf0de3f34835793cbe2796e37f2abba",
+          "originalLogoVisible": "Yes",
+          "reviewStatus": "Pending Review",
+          "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+          "ownerAuthenticityApproval": false
+        },
+        {
+          "reviewId": "P065",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\iced latte.jpg",
+          "sourceSha256": "cc3ce3356ac570a664835966f52211b3170a3937c6ecabd80dd8a470a21276e1",
+          "originalLogoVisible": "Uncertain",
+          "reviewStatus": "Pending Review",
+          "reason": "Earvin's branding is visible, but small/soft source detail prevents reliable verification of exact emblem strokes. Preserve blur/placement; never reconstruct details.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "a6eabe0b-ab0c-5f2f-ab7c-6c50406d5001",
+      "slug": "iced-nutella-latte",
+      "productName": "Iced Nutella Latte",
+      "category": "Coffee",
+      "imageIds": [
+        "P067",
+        "P068",
+        "P069"
+      ],
+      "originalLogoVisible": "Uncertain",
+      "logoReview": [
+        {
+          "reviewId": "P067",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\iced nutella latte 1.jpg",
+          "sourceSha256": "1f6a2a9be0f1116037349479dc5018cd5fc94d816749323ed3c780130718ba50",
+          "originalLogoVisible": "Uncertain",
+          "reviewStatus": "Pending Review",
+          "reason": "Earvin's branding is visible, but small/soft source detail prevents reliable verification of exact emblem strokes. Preserve blur/placement; never reconstruct details.",
+          "ownerAuthenticityApproval": false
+        },
+        {
+          "reviewId": "P068",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\Iced Nutella Latte delight.png",
+          "sourceSha256": "07c3a9a702ce9b40f9b13052d16bbf84eadae79882ab981c849ae34d612b1020",
+          "originalLogoVisible": "Yes",
+          "reviewStatus": "Pending Review",
+          "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+          "ownerAuthenticityApproval": false
+        },
+        {
+          "reviewId": "P069",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\iced nutella latte.jpg",
+          "sourceSha256": "9f2e7a4653a743d5886d9227b7ae496e33ce0cd7bff3e07b8f2c0959a1185cf9",
+          "originalLogoVisible": "Uncertain",
+          "reviewStatus": "Pending Review",
+          "reason": "Earvin's branding is visible, but small/soft source detail prevents reliable verification of exact emblem strokes. Preserve blur/placement; never reconstruct details.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "7068c125-6187-5350-891f-8443e27107ad",
+      "slug": "iced-sea-salt-latte",
+      "productName": "Iced Sea Salt Latte",
+      "category": "Coffee",
+      "imageIds": [
+        "P070"
+      ],
+      "originalLogoVisible": "Yes",
+      "logoReview": [
+        {
+          "reviewId": "P070",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\Iced sea salt latte close-up (1).png",
+          "sourceSha256": "682c8a47530ed74db260c909cccf326a140ffe8aef298af456f7d39852ff4664",
+          "originalLogoVisible": "Yes",
+          "reviewStatus": "Pending Review",
+          "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "4f3f934b-2a43-543c-8649-dbad40dbd649",
+      "slug": "iced-spanish-latte",
+      "productName": "Iced Spanish Latte",
+      "category": "Coffee",
+      "imageIds": [
+        "P071"
+      ],
+      "originalLogoVisible": "Yes",
+      "logoReview": [
+        {
+          "reviewId": "P071",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\Iced Spanish latte with Earvin_s Brew logo.png",
+          "sourceSha256": "074a4bb2ef117854ff74eac2dfb0147ec62b14f93020ff9d4436c2d2c510be00",
+          "originalLogoVisible": "Yes",
+          "reviewStatus": "Pending Review",
+          "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "2ae30bc6-9ab6-52e3-bdc4-8c96b7f947d8",
+      "slug": "vietnamese-coffee",
+      "productName": "Iced Vietnamese Latte",
+      "category": "Coffee",
+      "imageIds": [
+        "P073"
+      ],
+      "originalLogoVisible": "Yes",
+      "logoReview": [
+        {
+          "reviewId": "P073",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\iced vietnamese latte - grab.png",
+          "sourceSha256": "3bde8314aca042f34f81eafe3adbdffd25dbe705bc755f0622d43a637a28afce",
+          "originalLogoVisible": "Yes",
+          "reviewStatus": "Pending Review",
+          "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "e887c173-01c8-5d37-8ee8-83770c8fec24",
+      "slug": "iced-white-mocha",
+      "productName": "Iced White Mocha",
+      "category": "Coffee",
+      "imageIds": [
+        "P074",
+        "P075"
+      ],
+      "originalLogoVisible": "Uncertain",
+      "logoReview": [
+        {
+          "reviewId": "P074",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\iced white mocha latte.jpg",
+          "sourceSha256": "1ecf79d80887380a52431aa328881d8150c534561325ec9abca200a170f8a9a3",
+          "originalLogoVisible": "Uncertain",
+          "reviewStatus": "Pending Review",
+          "reason": "Earvin's branding is visible, but small/soft source detail prevents reliable verification of exact emblem strokes. Preserve blur/placement; never reconstruct details.",
+          "ownerAuthenticityApproval": false
+        },
+        {
+          "reviewId": "P075",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\Iced white mocha with whipped cream.png",
+          "sourceSha256": "ddb6d9f4bb57270a0ab8b034cf9c5dd56242c0eb66b177e134202b20ec89bc35",
+          "originalLogoVisible": "Yes",
+          "reviewStatus": "Pending Review",
+          "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "d0b83871-2c87-5c3c-88be-700b92a18259",
+      "slug": "java-chip-frost",
+      "productName": "Java Chip Frost",
+      "category": "Coffee",
+      "imageIds": [
+        "P076"
+      ],
+      "originalLogoVisible": "Yes",
+      "logoReview": [
+        {
+          "reviewId": "P076",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\java chip frost.png",
+          "sourceSha256": "6af7d04c4b9386debcede5ac332da354a811cc0de1538630e9d9ef6bc4952ce7",
+          "originalLogoVisible": "Yes",
+          "reviewStatus": "Pending Review",
+          "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "1ef7a313-d2b1-57f4-8d35-00a699b29dbb",
+      "slug": "vanilla-cold-brew",
+      "productName": "Vanilla Cold Brew",
+      "category": "Coffee",
+      "imageIds": [
+        "P072"
+      ],
+      "originalLogoVisible": "Yes",
+      "logoReview": [
+        {
+          "reviewId": "P072",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\Iced vanilla cold brew with garnish.png",
+          "sourceSha256": "26cc809dc85b323cbbda4cf12c74023ee503335b4c82f3b3e05bff8d97862a0b",
+          "originalLogoVisible": "Yes",
+          "reviewStatus": "Pending Review",
+          "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "6d978e25-dd49-5c93-8d54-0170508efc95",
+      "slug": "vietnamese-coconut-latte",
+      "productName": "Vietnamese Coconut Latte",
+      "category": "Coffee",
+      "imageIds": [
+        "P112"
+      ],
+      "originalLogoVisible": "Yes",
+      "logoReview": [
+        {
+          "reviewId": "P112",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\vietnamese coconut latte.png",
+          "sourceSha256": "4dd813e8931f44ab4c8113a33a0785aef212b2fc554b91c24019d7e14294c7a6",
+          "originalLogoVisible": "Yes",
+          "reviewStatus": "Pending Review",
+          "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "a822905e-4947-5fb8-bde0-f2a98d3eda64",
+      "slug": "vietnamese-egg-coffee",
+      "productName": "Vietnamese Egg Coffee",
+      "category": "Coffee",
+      "imageIds": [
+        "P113"
+      ],
+      "originalLogoVisible": "Yes",
+      "logoReview": [
+        {
+          "reviewId": "P113",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\Vietnamese Egg Coffee Cup.png",
+          "sourceSha256": "52aad6835baaa9c6b484139d25566ae6473e56a2089af0aacc004753b1cd438a",
+          "originalLogoVisible": "Yes",
+          "reviewStatus": "Pending Review",
+          "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "ef637cc2-d7d0-5467-ab81-53d7efe72384",
+      "slug": "biscoff-milk",
+      "productName": "Biscoff Milk",
+      "category": "Non-coffee",
+      "imageIds": [
+        "P009"
+      ],
+      "originalLogoVisible": "Yes",
+      "logoReview": [
+        {
+          "reviewId": "P009",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\biscoff mik grab.png",
+          "sourceSha256": "d0d341cec729bd598533f1f28708b3f65334c8639fd074ca111a718f9b1863f4",
+          "originalLogoVisible": "Yes",
+          "reviewStatus": "Pending Review",
+          "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "66053a74-f246-562e-b42c-7d71c854b58f",
+      "slug": "blueberry-soda",
+      "productName": "Blueberry Soda",
+      "category": "Non-coffee",
+      "imageIds": [
+        "P096"
+      ],
+      "originalLogoVisible": "Yes",
+      "logoReview": [
+        {
+          "reviewId": "P096",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\Purple blueberry soda in vibrant cup.png",
+          "sourceSha256": "d560c8fb07c1e902c147621adffb35f21a241851404a78bcc0c22b31342e35e8",
+          "originalLogoVisible": "Yes",
+          "reviewStatus": "Pending Review",
+          "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "f4bf46e7-062b-5c0a-8b9d-595c8820bbe9",
+      "slug": "blueberry-yogurt-frost",
+      "productName": "Blueberry Yogurt Frost",
+      "category": "Non-coffee",
+      "imageIds": [
+        "P012"
+      ],
+      "originalLogoVisible": "Yes",
+      "logoReview": [
+        {
+          "reviewId": "P012",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\blueberry yogurt frost.png",
+          "sourceSha256": "d4769d98c39b36dbbcaf3070ba9bc1f5207c8d3fd0bad4104dcc134ff937f8cc",
+          "originalLogoVisible": "Yes",
+          "reviewStatus": "Pending Review",
+          "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "1d7481c0-8506-5794-8277-feb064a42310",
+      "slug": "cookies-cream-frost",
+      "productName": "Cookies and Cream Frost",
+      "category": "Non-coffee",
+      "imageIds": [
+        "P025"
+      ],
+      "originalLogoVisible": "Yes",
+      "logoReview": [
+        {
+          "reviewId": "P025",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\cookies and cream frost.png",
+          "sourceSha256": "a8f0cf1505261705355b78b6114071cb177e63d60b681bb19a31c14a5a93ee94",
+          "originalLogoVisible": "Yes",
+          "reviewStatus": "Pending Review",
+          "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "22b57b4c-87d6-5fa7-8290-36b3bfc9a595",
+      "slug": "cucumber-soda",
+      "productName": "Cucumber Soda",
+      "category": "Non-coffee",
+      "imageIds": [
+        "P026"
+      ],
+      "originalLogoVisible": "Uncertain",
+      "logoReview": [
+        {
+          "reviewId": "P026",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\cucumber soda.png",
+          "sourceSha256": "9f7dd5f17f0e7a23a8a404edace72bb5f714b5e68a42aaeb164953029ac41d5b",
+          "originalLogoVisible": "Uncertain",
+          "reviewStatus": "Pending Review",
+          "reason": "Brand emblem is visible in a single-ink/tinted presentation. Exact artwork/color correspondence requires owner review. Preserve as photographed.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "d2ae8eac-ab73-5326-ab7f-914859a6f106",
+      "slug": "green-apple-soda",
+      "productName": "Green Apple Soda",
+      "category": "Non-coffee",
+      "imageIds": [
+        "P035"
+      ],
+      "originalLogoVisible": "Yes",
+      "logoReview": [
+        {
+          "reviewId": "P035",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\Green apple soda at Earvin_s Brew.png",
+          "sourceSha256": "a66ed8c160e7e06393ba3444f8a3028ed30b17cc9bf0a43112350cd67a47eb16",
+          "originalLogoVisible": "Yes",
+          "reviewStatus": "Pending Review",
+          "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "e6970f60-383f-5247-9129-6f1bba4289ce",
+      "slug": "iced-matcha",
+      "productName": "Iced Matcha Latte",
+      "category": "Non-coffee",
+      "imageIds": [
+        "P066"
+      ],
+      "originalLogoVisible": "Yes",
+      "logoReview": [
+        {
+          "reviewId": "P066",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\Iced matcha latte from Earvin_s Brew.png",
+          "sourceSha256": "0d94987a961c3adcc4bd88cfda6dd29dc88fc9024d6d2c4669eb63f4ab1c698b",
+          "originalLogoVisible": "Yes",
+          "reviewStatus": "Pending Review",
+          "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "625a47a0-5a04-5415-9c81-567063aa9ea1",
+      "slug": "lemon-soda",
+      "productName": "Lemon Fruit Soda",
+      "category": "Non-coffee",
+      "imageIds": [
+        "P077"
+      ],
+      "originalLogoVisible": "Yes",
+      "logoReview": [
+        {
+          "reviewId": "P077",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\lemon fruit soda.png",
+          "sourceSha256": "f7f7b3d11b9cf92ed42b7fae05f24867a3e3f1339c790c6853bdd717f30841e7",
+          "originalLogoVisible": "Yes",
+          "reviewStatus": "Pending Review",
+          "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "a196159c-5af5-528c-a811-775ab2b3f6a4",
+      "slug": "lychee-soda",
+      "productName": "Lychee Soda",
+      "category": "Non-coffee",
+      "imageIds": [
+        "P078"
+      ],
+      "originalLogoVisible": "Yes",
+      "logoReview": [
+        {
+          "reviewId": "P078",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\Lychee soda with a refreshing glow.png",
+          "sourceSha256": "5d8804f9a408476aea60b84927a8c2aeb6fee53f1aa2a4da2a85c6deba72ea9f",
+          "originalLogoVisible": "Yes",
+          "reviewStatus": "Pending Review",
+          "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "bc89c586-7a31-511e-a564-e0747960dd92",
+      "slug": "mango-soda",
+      "productName": "Mango Soda",
+      "category": "Non-coffee",
+      "imageIds": [
+        "P079"
+      ],
+      "originalLogoVisible": "Yes",
+      "logoReview": [
+        {
+          "reviewId": "P079",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\Mango soda at Earvin_s Brew.png",
+          "sourceSha256": "df5fce346cc6469ec94937df175272db5ce33475adfbb8402612f8d1c5245891",
+          "originalLogoVisible": "Yes",
+          "reviewStatus": "Pending Review",
+          "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "fa152e68-a90d-5257-84a8-958b4a43da5f",
+      "slug": "matcha-egg-creme",
+      "productName": "Matcha Egg Creme",
+      "category": "Non-coffee",
+      "imageIds": [
+        "P082"
+      ],
+      "originalLogoVisible": "Yes",
+      "logoReview": [
+        {
+          "reviewId": "P082",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\matcha egg creme.png",
+          "sourceSha256": "2d62c623549899e85feabd11ae484133272d46ad8e740f1dcec76acd91b1230b",
+          "originalLogoVisible": "Yes",
+          "reviewStatus": "Pending Review",
+          "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "1a8c301c-3adc-587b-8b4a-c5c020e3b621",
+      "slug": "matcha-frost",
+      "productName": "Matcha Frost",
+      "category": "Non-coffee",
+      "imageIds": [
+        "P083"
+      ],
+      "originalLogoVisible": "Yes",
+      "logoReview": [
+        {
+          "reviewId": "P083",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\matcha frost.png",
+          "sourceSha256": "575f34db0053796f58ed5bd4aa13577031a4ee8c7677dadffa1181a889bbf7aa",
+          "originalLogoVisible": "Yes",
+          "reviewStatus": "Pending Review",
+          "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "3889ff5f-d9cb-5cc1-858b-fc120f04b77e",
+      "slug": "hot-matcha-latte",
+      "productName": "Matcha Latte",
+      "category": "Non-coffee",
+      "imageIds": [
+        "P084"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P084",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\matcha latte.png",
+          "sourceSha256": "55ed443d0a5943360dcff6ea65fd5abe1d5e639e4a100b035d5c4c17fa16a280",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Existing cup has a visibly different cup/steam symbol and layout from the official emblem. Preserve existing pixels; owner must review this branding. Do not replace or reconstruct it.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "3ea559cf-54e8-5b89-a9cb-21fecf282dc9",
+      "slug": "milo-dinosaur",
+      "productName": "Milo Dinosaur",
+      "category": "Non-coffee",
+      "imageIds": [
+        "P085"
+      ],
+      "originalLogoVisible": "Yes",
+      "logoReview": [
+        {
+          "reviewId": "P085",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\milo dinosaur - grab.png",
+          "sourceSha256": "fe227bb06f3629a604f30079ed631bc2aa1b40452664d2cff54ebe61f3b0fe28",
+          "originalLogoVisible": "Yes",
+          "reviewStatus": "Pending Review",
+          "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "5736d6fa-8f1f-550e-baaa-1ef77fe8232d",
+      "slug": "mixed-berries-yogurt-frost",
+      "productName": "Mixed Berries Yogurt Frost",
+      "category": "Non-coffee",
+      "imageIds": [
+        "P086"
+      ],
+      "originalLogoVisible": "Yes",
+      "logoReview": [
+        {
+          "reviewId": "P086",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\mixed berries yogurt frost.png",
+          "sourceSha256": "6ae091be5dc50ad73ee2bf966185acc306f1d39fbd35a4cac47bc30d03211acf",
+          "originalLogoVisible": "Yes",
+          "reviewStatus": "Pending Review",
+          "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "1f653470-df05-5fa4-90c3-b270c9487049",
+      "slug": "nutty-choco-frost",
+      "productName": "Nutty Choco Frost",
+      "category": "Non-coffee",
+      "imageIds": [
+        "P090"
+      ],
+      "originalLogoVisible": "Yes",
+      "logoReview": [
+        {
+          "reviewId": "P090",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\nutty choco frost.png",
+          "sourceSha256": "cdcf5373963df7e10417f7f83015ffb56f2207e456a648f4a53c187cf7603324",
+          "originalLogoVisible": "Yes",
+          "reviewStatus": "Pending Review",
+          "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "aeca5523-4714-5b2e-91e2-2d2655e055d3",
+      "slug": "peach-mango-soda",
+      "productName": "Peach Mango Soda",
+      "category": "Non-coffee",
+      "imageIds": [
+        "P092"
+      ],
+      "originalLogoVisible": "Yes",
+      "logoReview": [
+        {
+          "reviewId": "P092",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\Peach Mango soda in Earvin_s cup.png",
+          "sourceSha256": "31bccdd7941b13b689125eef3bb360c3961dc130489b15cee7ca6962cbf11521",
+          "originalLogoVisible": "Yes",
+          "reviewStatus": "Pending Review",
+          "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "0f980f99-8c9b-532e-a5c6-aa319498297c",
+      "slug": "strawberries-cream-frost",
+      "productName": "Strawberries and Cream Frost",
+      "category": "Non-coffee",
+      "imageIds": [
+        "P101"
+      ],
+      "originalLogoVisible": "Yes",
+      "logoReview": [
+        {
+          "reviewId": "P101",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\strawberries & cream frost.png",
+          "sourceSha256": "14f65a805e36beab604b454aa239c847007d6efb5253a443c9a969846a120319",
+          "originalLogoVisible": "Yes",
+          "reviewStatus": "Pending Review",
+          "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "887c699f-1e7a-574e-8d72-b4840ec137f7",
+      "slug": "strawberry-matcha",
+      "productName": "Strawberry and Matcha",
+      "category": "Non-coffee",
+      "imageIds": [
+        "P102"
+      ],
+      "originalLogoVisible": "Yes",
+      "logoReview": [
+        {
+          "reviewId": "P102",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\strawberry and matcha.png",
+          "sourceSha256": "d2f637cb966ba42e25700377f985e7464e185d1f184d895e16d1de763317a460",
+          "originalLogoVisible": "Yes",
+          "reviewStatus": "Pending Review",
+          "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "b87b8acd-ed1f-5b9c-8397-c1e27643bd28",
+      "slug": "strawberry-soda",
+      "productName": "Strawberry Soda",
+      "category": "Non-coffee",
+      "imageIds": [
+        "P103"
+      ],
+      "originalLogoVisible": "Yes",
+      "logoReview": [
+        {
+          "reviewId": "P103",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\Strawberry soda refreshment with logo.png",
+          "sourceSha256": "80759ccde868792503aebffda0bbf7951da19574a1d1f3cecd7c4dc854ff5964",
+          "originalLogoVisible": "Yes",
+          "reviewStatus": "Pending Review",
+          "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "5834cb3b-95ff-5060-9bb0-6fc906802f10",
+      "slug": "ube-latte",
+      "productName": "Ube Latte",
+      "category": "Non-coffee",
+      "imageIds": [
+        "P108"
+      ],
+      "originalLogoVisible": "Yes",
+      "logoReview": [
+        {
+          "reviewId": "P108",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\ube latte.png",
+          "sourceSha256": "4e5a04a0ffc9994dc900a430ff4d8809a124aafeea6f7776bcdc01d8fce13e99",
+          "originalLogoVisible": "Yes",
+          "reviewStatus": "Pending Review",
+          "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "4957b26b-d384-53eb-b806-915283508beb",
+      "slug": "ube-milk",
+      "productName": "Ube Milk",
+      "category": "Non-coffee",
+      "imageIds": [
+        "P109"
+      ],
+      "originalLogoVisible": "Yes",
+      "logoReview": [
+        {
+          "reviewId": "P109",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\ube milk.png",
+          "sourceSha256": "414ef327ff8a5314a7b14828563388933f8659f9f04d9613d2a546ba0b6779cb",
+          "originalLogoVisible": "Yes",
+          "reviewStatus": "Pending Review",
+          "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "33bb11eb-2728-5df2-8149-1534fd0988ae",
+      "slug": "banana-bread",
+      "productName": "Banana Bread",
+      "category": "Pastries",
+      "imageIds": [
+        "P003"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P003",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\banana bread.png",
+          "sourceSha256": "8abeefd5454efbf728cd52f8997820839ac12a22a6c378ea67a914464b729437",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "3b82e1c4-f439-5303-bd99-8a3eabf43f2e",
+      "slug": "banana-bread-chocolate-chips",
+      "productName": "Banana Bread with Chocolate Chips",
+      "category": "Pastries",
+      "imageIds": [
+        "P002"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P002",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\banana bread with chocolate chips.png",
+          "sourceSha256": "31f35178cd218c14b2829623c73448a76b6f7c7cc6425140970f7d7edbdd7523",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "61421626-5c2e-584e-8cf4-46b2a540e168",
+      "slug": "banana-muffin",
+      "productName": "Banana Muffin",
+      "category": "Pastries",
+      "imageIds": [
+        "P004"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P004",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\banana muffin.png",
+          "sourceSha256": "daed96cbbbf648b771a80a2471ef803c22922da187551dd863a798bb7968c26d",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "5ee77d20-7307-597a-885b-2db339bcecd4",
+      "slug": "banana-walnut-muffin",
+      "productName": "Banana Walnut Muffin",
+      "category": "Pastries",
+      "imageIds": [
+        "P005"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P005",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\banana walnut muffin.png",
+          "sourceSha256": "717b404369237463749c69660335d5183259acbd8f1e03910eae21c4e6000914",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "5703110e-c0e3-5237-88cf-57e86a5e242f",
+      "slug": "banana-walnut-waffle",
+      "productName": "Banana Walnut Waffle",
+      "category": "Pastries",
+      "imageIds": [
+        "P006"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P006",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\banna walnut waffle.png",
+          "sourceSha256": "e951ab27c83184bb17dfcfee8dd654d1f4dd80af5d9ec5eb5abf1387efac0314",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "9ac62468-c769-53f1-ad14-cad467e33da0",
+      "slug": "bibingka",
+      "productName": "Bibingka",
+      "category": "Pastries",
+      "imageIds": [
+        "P007"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P007",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\bibingka 2.png",
+          "sourceSha256": "a7905a6f3ef276f07d5936a17555a2b359536a578064077a08ff82652b904ade",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "8c94637c-6da9-587f-b428-aa9200b5ab95",
+      "slug": "biscoff-cookie",
+      "productName": "Biscoff Cookie",
+      "category": "Pastries",
+      "imageIds": [
+        "P008"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P008",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\BISCOFF COOKIE.png",
+          "sourceSha256": "cd6463491f77d7bc6aba466490b125d5e025a32af173bd7ff11f35f7ba93732f",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "44cc9120-d288-5064-ad3c-88f46aae49fc",
+      "slug": "biscoff-waffle",
+      "productName": "Biscoff Waffle",
+      "category": "Pastries",
+      "imageIds": [
+        "P010"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P010",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\biscoff waffle.png",
+          "sourceSha256": "2c5a33c9db0a30ebc92373cc304040d11db57e9e0dac5b4ed2f3b29e11e2029e",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "37723044-a5b6-5f22-b024-66ebe13ad567",
+      "slug": "blueberry-muffin",
+      "productName": "Blueberry Muffin",
+      "category": "Pastries",
+      "imageIds": [
+        "P011"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P011",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\blueberry muffin.png",
+          "sourceSha256": "ec3d60368560920a01d7fd9e40d4a84a2683fd005b810d947b94829f472b0037",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "02900c7a-bfa7-54a0-952b-5a0eb78c3473",
+      "slug": "butter-croissant",
+      "productName": "Butter Croissant",
+      "category": "Pastries",
+      "imageIds": [
+        "P013"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P013",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\butter croissant.png",
+          "sourceSha256": "19fc485c95cf236ea095b7858458fedaf08b5e47844c68322c43d87111fd6453",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "18210a0e-a90e-55cd-8c1e-34c7023fa652",
+      "slug": "caramel-waffle",
+      "productName": "Caramel Waffle",
+      "category": "Pastries",
+      "imageIds": [
+        "P014"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P014",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\caramel waffle.png",
+          "sourceSha256": "8c4d03040aa055ac6987d0e63965bfd1c6965bad469526af91dbdf33e9fa2fe5",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "eb624e04-d97e-58f0-b8d3-484eded882cc",
+      "slug": "cheese-roll",
+      "productName": "Cheese Roll",
+      "category": "Pastries",
+      "imageIds": [
+        "P015"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P015",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\cheese roll.png",
+          "sourceSha256": "3078baa4574d22d1fee7fc2a73615bd7d88410e19b4371b5b9bbc48876a1bee7",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "3c800bba-6e18-52ef-a796-5a7719842954",
+      "slug": "chocolate-chip-cookie",
+      "productName": "Chocolate Chip Cookie",
+      "category": "Pastries",
+      "imageIds": [
+        "P018"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P018",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\chocolate chip cookie.png",
+          "sourceSha256": "34cd561c59ef3a5824009f2d8a57d3cb08bc1fac4c0a0fd8ef945bc7167ac834",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "0929be57-0394-5eff-9758-945c5ceb89a3",
+      "slug": "chocolate-chip-muffin",
+      "productName": "Chocolate Chip Muffin",
+      "category": "Pastries",
+      "imageIds": [
+        "P016"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P016",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\choco chip muffin.png",
+          "sourceSha256": "78b948e1795caf7d745d8cb6d7ca29c22938e42f969ce45e9b366ea186307409",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "3053d9cb-d800-5b7a-b6cc-456cc5ca5363",
+      "slug": "chocolate-chip-waffle",
+      "productName": "Chocolate Chip Waffle",
+      "category": "Pastries",
+      "imageIds": [
+        "P019"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P019",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\chocolate chip waffle.png",
+          "sourceSha256": "df79fcc6158f185dc649abf2a2e46fa09fe39e2cfd5cd3242b209c166223db2c",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "bcd376c9-684b-5aa7-9988-d3d31fa11375",
+      "slug": "chocolate-muffin",
+      "productName": "Chocolate Muffin",
+      "category": "Pastries",
+      "imageIds": [
+        "P017"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P017",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\choco muffin.png",
+          "sourceSha256": "62049ac52b7097ff207fa8741631355e17b57ccea053d97ab4381dc7eb426b0d",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "63a67de9-a7d8-53f1-ad08-4c6b6089df54",
+      "slug": "cinnamon-roll",
+      "productName": "Cinnamon Roll",
+      "category": "Pastries",
+      "imageIds": [
+        "P020"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P020",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\cinnamon roll.png",
+          "sourceSha256": "027dff967f52cc1e443000886c716a7b39d275cac55507bbb4ca21e3f0abbef0",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "adafb36f-6c3d-56d7-a123-e808ded4281d",
+      "slug": "cookie-a-la-mode",
+      "productName": "Cookie a la Mode",
+      "category": "Pastries",
+      "imageIds": [
+        "P023"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P023",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\cookie ala mode.png",
+          "sourceSha256": "fc5d4ae66bc2a8a84a3a211915bcbfab41be4cdfb1dbe00f0f8220d3c53ff28e",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "90d3af9f-720c-5ee7-9cec-aad3026d5562",
+      "slug": "double-chocolate-cookie",
+      "productName": "Double Chocolate Cookie",
+      "category": "Pastries",
+      "imageIds": [
+        "P028",
+        "P029"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P028",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\double choco cookie.png",
+          "sourceSha256": "b4f80691f4cec72171e948e61f18570ce36bbab6c51d2235764ec60b0ee266c3",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        },
+        {
+          "reviewId": "P029",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\double choco cookies - update image.png",
+          "sourceSha256": "751d2878fbae4dcdb2ae1d1dea9f39585b34644b596c705802d2b8112312ba4a",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "0a995bc3-5333-52b0-9847-ee68d19a9900",
+      "slug": "double-chocolate-muffin",
+      "productName": "Double Chocolate Muffin",
+      "category": "Pastries",
+      "imageIds": [
+        "P030"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P030",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\double choco muffin.png",
+          "sourceSha256": "5447e329cb936fa9976a38d8b548b2e9b2ada8bc2a79320d08313e41ac74281b",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "f97f3a78-b39e-531c-9f5e-2c5b2ff768b6",
+      "slug": "dubai-brownie",
+      "productName": "Dubai Brownie",
+      "category": "Pastries",
+      "imageIds": [
+        "P031",
+        "P032"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P031",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\dubai brownies.png",
+          "sourceSha256": "f10a7a3e36de720dccbcc6211781545bc5ed2103296584d78a8a0f396ac5df0d",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        },
+        {
+          "reviewId": "P032",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\dubai chococate brownies.png",
+          "sourceSha256": "3dce319382b8fb913618ad830b222758b376ba72e1481451ed2e9bd88ae7c40b",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "114eb57a-9616-53bf-b995-6081377e5b91",
+      "slug": "ensaymada",
+      "productName": "Ensaymada",
+      "category": "Pastries",
+      "imageIds": [
+        "P033"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P033",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\ensaymada.png",
+          "sourceSha256": "3c578abaa516ec928c3a63ed986b805db5864a52d789c4b959363d26baf293ea",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "a07f59be-3816-5e02-9a84-78281b65f684",
+      "slug": "matcha-cake",
+      "productName": "Matcha Cake",
+      "category": "Pastries",
+      "imageIds": [
+        "P080"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P080",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\matcha cake.png",
+          "sourceSha256": "e181300696191addf03c76fbb49cbbf5d13fff1707ee6b39a76c52c8b76e42c1",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "47260f63-3fac-56fe-bcab-4d73fcec78b0",
+      "slug": "matcha-cookie",
+      "productName": "Matcha Cookie",
+      "category": "Pastries",
+      "imageIds": [
+        "P081"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P081",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\matcha cookie2.png",
+          "sourceSha256": "33c4e5563146266752133d45801dada0ad5aad97b2fef7ec62f95260e0e2ea79",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "4cd9e27e-d1d7-5602-9e35-364d2559a104",
+      "slug": "nutella-cookie",
+      "productName": "Nutella Cookie",
+      "category": "Pastries",
+      "imageIds": [
+        "P087",
+        "P088"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P087",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\nutella cookie less than 2mb.jpg",
+          "sourceSha256": "bb81ae82f01f9966cab32a2de7a826accf4fcb7ef68889d7a0be9b3495e418e3",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        },
+        {
+          "reviewId": "P088",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\nutella cookie.png",
+          "sourceSha256": "3f4855fbc465749a066ef3605978d07f9cb0dc545c74127fd1a1f6c780dd1f48",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "39124a1b-dee3-5ed8-a715-8d6da11a44f4",
+      "slug": "nutella-waffle",
+      "productName": "Nutella Waffle",
+      "category": "Pastries",
+      "imageIds": [
+        "P089"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P089",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\nutella waffle.png",
+          "sourceSha256": "0f3d829f6eaa96ac9b0d059aedb13b0d7676e6c4c3f001aa403aaed84ad74bbc",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "853b43ea-33ab-5b59-8c10-283a105821c7",
+      "slug": "pain-au-chocolat",
+      "productName": "Pain au Chocolat",
+      "category": "Pastries",
+      "imageIds": [
+        "P091"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P091",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\pain au chocolat.png",
+          "sourceSha256": "33462ca0a2e182111f5079d66d73a74efc235f48c6bcab4f0595368078dceb4a",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "0b4aa158-903e-5150-a37f-93a7329439eb",
+      "slug": "pistachio-cake",
+      "productName": "Pistachio Cake",
+      "category": "Pastries",
+      "imageIds": [
+        "P094"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P094",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\pistachio cake.png",
+          "sourceSha256": "ce256927af2b1420a45656878dc7073305e7270ff73602a12eb748540d95605d",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "ee2f5d5e-354e-5016-8439-cc5d284751b8",
+      "slug": "pistachio-cookie",
+      "productName": "Pistachio Cookie",
+      "category": "Pastries",
+      "imageIds": [
+        "P093"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P093",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\pisctachio cookie.png",
+          "sourceSha256": "6e672b9f82e055127b8bb073d44cae6dff09c168a7e083c71a8fa2c24542f52c",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "707e94a4-a96c-5b0b-912b-c432270243ce",
+      "slug": "pistachio-croffle",
+      "productName": "Pistachio Croffle",
+      "category": "Pastries",
+      "imageIds": [
+        "P095"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P095",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\pistachio croffle.png",
+          "sourceSha256": "a81b1f4bab500b90a86bd06ce5fd80ea3ff8f1e50a7fa7923387c1cb6552db22",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "b326f8cf-ed43-51a8-81f0-61c6fa34e0d7",
+      "slug": "red-velvet-muffin",
+      "productName": "Red Muffin",
+      "category": "Pastries",
+      "imageIds": [
+        "P097"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P097",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\red muffin.png",
+          "sourceSha256": "ae7ecf4df92ab113ad3e57f3eb027045ed6b8147e355db3a5801ea918dbf8343",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "ea46b70d-d07f-558c-a856-ac3463dfa559",
+      "slug": "red-velvet-cookie",
+      "productName": "Red Velvet Cookie",
+      "category": "Pastries",
+      "imageIds": [
+        "P098"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P098",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\red velvet cookie.png",
+          "sourceSha256": "12311209d515d5284c0e88b71369bb0a4fcb120990973b85377126455e2a7b18",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "21a8bd7a-fee7-591b-9cb7-8d0b6e2954f3",
+      "slug": "smores-cookie",
+      "productName": "S'mores Cookie",
+      "category": "Pastries",
+      "imageIds": [
+        "P100"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P100",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\smore_s cookie.png",
+          "sourceSha256": "d7e1f2b62507d8fe94d878513fded696ef2b5673220c7ab5b2c563af66a252a7",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "3a33799e-bb40-5da8-9340-91daeaa3d91d",
+      "slug": "strawberry-muffin",
+      "productName": "Strawberry Muffin",
+      "category": "Pastries",
+      "imageIds": [
+        "P104"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P104",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\strawberry.png",
+          "sourceSha256": "8c4fe436efa39828239cf5ce3163263d3ca37456c0fa390f66d1f9e13d1230f7",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "83bebe4f-3d66-5a6a-97a8-9803f4476874",
+      "slug": "sugar-waffle",
+      "productName": "Sugar Waffle",
+      "category": "Pastries",
+      "imageIds": [
+        "P105"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P105",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\sugar waffle.png",
+          "sourceSha256": "7edefa4d8753178dd92e3cfce04b6a5b8814ca83459cbac9e93f48538257fdea",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "0679f6ac-1c99-55eb-8f4e-3bf356fb527b",
+      "slug": "ube-white-chocolate-cookie",
+      "productName": "Ube White Chocolate Cookie",
+      "category": "Pastries",
+      "imageIds": [
+        "P110"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P110",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\ube white choco.png",
+          "sourceSha256": "57055250200c8a51b4a428ae1d4239505d842138d78596393f113514c6f762ef",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "178b61b6-3d12-5ef1-b092-460fba6caf5e",
+      "slug": "white-chocolate-cookie",
+      "productName": "White Chocolate Cookie",
+      "category": "Pastries",
+      "imageIds": [
+        "P114"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P114",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\white choco cookies.png",
+          "sourceSha256": "6dadb8d0c416ab3e0cf7995a91b44e20ddc71313a6256f4f4543f8037935b7f2",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "dc69e67e-1485-5032-8078-06a0de88e0dc",
+      "slug": "bacon-cheese-croissant",
+      "productName": "Bacon and Cheese Croissant",
+      "category": "Sandwiches",
+      "imageIds": [
+        "P001"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P001",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\bacon and cheese croissant.png",
+          "sourceSha256": "d4800f090c9b524ccda3d42b3945f16fe64d1fbe3809284eadea21bbe1a1ee99",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "f418818d-9235-5c78-8a23-05f91dcf328a",
+      "slug": "clubhouse-sandwich",
+      "productName": "Clubhouse Sandwich",
+      "category": "Sandwiches",
+      "imageIds": [
+        "P021"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P021",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\clubhouse.png",
+          "sourceSha256": "794a612e1cc1ca9d4da20dd4e08363c0917ae13a8abe05df6ecc5308f1b67ab2",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "aa1f211c-bff5-5db5-9ee5-de429ab71c67",
+      "slug": "grilled-cheese",
+      "productName": "Grilled Cheese",
+      "category": "Sandwiches",
+      "imageIds": [
+        "P036"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P036",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\grilled cheese.png",
+          "sourceSha256": "66bc57d650d0fdc5af24d0eaff2d304186014434ecdc5ffa780438c0e8260221",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "0d41054d-578b-5991-9b59-c1b3e513d9ac",
+      "slug": "grilled-ham-cheese",
+      "productName": "Grilled Ham and Cheese",
+      "category": "Sandwiches",
+      "imageIds": [
+        "P037"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P037",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\grilled ham and cheese.png",
+          "sourceSha256": "0639cb5252427e4f998b0b9cd96ced661e24b47d915f56499e8dc68190e366db",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "b15e69e3-6c70-51d6-ab07-c24be65f676d",
+      "slug": "ham-cheese-croissant",
+      "productName": "Ham and Cheese Croissant",
+      "category": "Sandwiches",
+      "imageIds": [
+        "P038"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P038",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\ham and cheese croissant.png",
+          "sourceSha256": "ff5377c4db3e29efa8209c801a4f804ed18db092359855e1bd4761f4dcc7d53c",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "c58af6e8-4c45-506a-8750-3a9e2ca29227",
+      "slug": "tuna-croissant",
+      "productName": "Tuna Croissant",
+      "category": "Sandwiches",
+      "imageIds": [
+        "P106"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P106",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\tuna croissant.png",
+          "sourceSha256": "370db05aaa04ab3551a4339fc4847c109843ba5652fa690650bf9c05f73cff5c",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    },
+    {
+      "id": "f6ee38fc-e97a-54f8-902a-91fa77aecd22",
+      "slug": "tuna-sandwich",
+      "productName": "Tuna Sandwich",
+      "category": "Sandwiches",
+      "imageIds": [
+        "P107"
+      ],
+      "originalLogoVisible": "No",
+      "logoReview": [
+        {
+          "reviewId": "P107",
+          "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\tuna sandwich.png",
+          "sourceSha256": "0334f0afc7c26d7b9d2694212539cdf439bee2907eb812edf498c5df89bfe2f0",
+          "originalLogoVisible": "No",
+          "reviewStatus": "Pending Review",
+          "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+          "ownerAuthenticityApproval": false
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "reviewId": "P001",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\bacon and cheese croissant.png",
+      "sourceSha256": "d4800f090c9b524ccda3d42b3945f16fe64d1fbe3809284eadea21bbe1a1ee99",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P002",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\banana bread with chocolate chips.png",
+      "sourceSha256": "31f35178cd218c14b2829623c73448a76b6f7c7cc6425140970f7d7edbdd7523",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P003",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\banana bread.png",
+      "sourceSha256": "8abeefd5454efbf728cd52f8997820839ac12a22a6c378ea67a914464b729437",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P004",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\banana muffin.png",
+      "sourceSha256": "daed96cbbbf648b771a80a2471ef803c22922da187551dd863a798bb7968c26d",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P005",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\banana walnut muffin.png",
+      "sourceSha256": "717b404369237463749c69660335d5183259acbd8f1e03910eae21c4e6000914",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P006",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\banna walnut waffle.png",
+      "sourceSha256": "e951ab27c83184bb17dfcfee8dd654d1f4dd80af5d9ec5eb5abf1387efac0314",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P007",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\bibingka 2.png",
+      "sourceSha256": "a7905a6f3ef276f07d5936a17555a2b359536a578064077a08ff82652b904ade",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P008",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\BISCOFF COOKIE.png",
+      "sourceSha256": "cd6463491f77d7bc6aba466490b125d5e025a32af173bd7ff11f35f7ba93732f",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P009",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\biscoff mik grab.png",
+      "sourceSha256": "d0d341cec729bd598533f1f28708b3f65334c8639fd074ca111a718f9b1863f4",
+      "originalLogoVisible": "Yes",
+      "reviewStatus": "Pending Review",
+      "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P010",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\biscoff waffle.png",
+      "sourceSha256": "2c5a33c9db0a30ebc92373cc304040d11db57e9e0dac5b4ed2f3b29e11e2029e",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P011",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\blueberry muffin.png",
+      "sourceSha256": "ec3d60368560920a01d7fd9e40d4a84a2683fd005b810d947b94829f472b0037",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P012",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\blueberry yogurt frost.png",
+      "sourceSha256": "d4769d98c39b36dbbcaf3070ba9bc1f5207c8d3fd0bad4104dcc134ff937f8cc",
+      "originalLogoVisible": "Yes",
+      "reviewStatus": "Pending Review",
+      "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P013",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\butter croissant.png",
+      "sourceSha256": "19fc485c95cf236ea095b7858458fedaf08b5e47844c68322c43d87111fd6453",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P014",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\caramel waffle.png",
+      "sourceSha256": "8c4d03040aa055ac6987d0e63965bfd1c6965bad469526af91dbdf33e9fa2fe5",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P015",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\cheese roll.png",
+      "sourceSha256": "3078baa4574d22d1fee7fc2a73615bd7d88410e19b4371b5b9bbc48876a1bee7",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P016",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\choco chip muffin.png",
+      "sourceSha256": "78b948e1795caf7d745d8cb6d7ca29c22938e42f969ce45e9b366ea186307409",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P017",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\choco muffin.png",
+      "sourceSha256": "62049ac52b7097ff207fa8741631355e17b57ccea053d97ab4381dc7eb426b0d",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P018",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\chocolate chip cookie.png",
+      "sourceSha256": "34cd561c59ef3a5824009f2d8a57d3cb08bc1fac4c0a0fd8ef945bc7167ac834",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P019",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\chocolate chip waffle.png",
+      "sourceSha256": "df79fcc6158f185dc649abf2a2e46fa09fe39e2cfd5cd3242b209c166223db2c",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P020",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\cinnamon roll.png",
+      "sourceSha256": "027dff967f52cc1e443000886c716a7b39d275cac55507bbb4ca21e3f0abbef0",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P021",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\clubhouse.png",
+      "sourceSha256": "794a612e1cc1ca9d4da20dd4e08363c0917ae13a8abe05df6ecc5308f1b67ab2",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P022",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\cold brew .jpg",
+      "sourceSha256": "12389dbbe5d3723406f73131695a7d39f9dd47bc4ff702bc7a1553160b686a05",
+      "originalLogoVisible": "Uncertain",
+      "reviewStatus": "Pending Review",
+      "reason": "Earvin's branding is visible, but small/soft source detail prevents reliable verification of exact emblem strokes. Preserve blur/placement; never reconstruct details.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P023",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\cookie ala mode.png",
+      "sourceSha256": "fc5d4ae66bc2a8a84a3a211915bcbfab41be4cdfb1dbe00f0f8220d3c53ff28e",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P024",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\cookies and cream croffle.jpg",
+      "sourceSha256": "f96c47dbf5dc87011ed54c9cecf7a0277f3fc8f4107cb2be7885cbc53fd2a3a0",
+      "originalLogoVisible": "Uncertain",
+      "reviewStatus": "Pending Review",
+      "reason": "Earvin's branding is visible, but small/soft source detail prevents reliable verification of exact emblem strokes. Preserve blur/placement; never reconstruct details.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P025",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\cookies and cream frost.png",
+      "sourceSha256": "a8f0cf1505261705355b78b6114071cb177e63d60b681bb19a31c14a5a93ee94",
+      "originalLogoVisible": "Yes",
+      "reviewStatus": "Pending Review",
+      "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P026",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\cucumber soda.png",
+      "sourceSha256": "9f7dd5f17f0e7a23a8a404edace72bb5f714b5e68a42aaeb164953029ac41d5b",
+      "originalLogoVisible": "Uncertain",
+      "reviewStatus": "Pending Review",
+      "reason": "Brand emblem is visible in a single-ink/tinted presentation. Exact artwork/color correspondence requires owner review. Preserve as photographed.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P027",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\dark mocha frost.png",
+      "sourceSha256": "92e9e1c940d2b61a7c6aa7cb5cec8c50ab1b00234c10a9a38adbb3e5d8d75cba",
+      "originalLogoVisible": "Yes",
+      "reviewStatus": "Pending Review",
+      "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P028",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\double choco cookie.png",
+      "sourceSha256": "b4f80691f4cec72171e948e61f18570ce36bbab6c51d2235764ec60b0ee266c3",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P029",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\double choco cookies - update image.png",
+      "sourceSha256": "751d2878fbae4dcdb2ae1d1dea9f39585b34644b596c705802d2b8112312ba4a",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P030",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\double choco muffin.png",
+      "sourceSha256": "5447e329cb936fa9976a38d8b548b2e9b2ada8bc2a79320d08313e41ac74281b",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P031",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\dubai brownies.png",
+      "sourceSha256": "f10a7a3e36de720dccbcc6211781545bc5ed2103296584d78a8a0f396ac5df0d",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P032",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\dubai chococate brownies.png",
+      "sourceSha256": "3dce319382b8fb913618ad830b222758b376ba72e1481451ed2e9bd88ae7c40b",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P033",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\ensaymada.png",
+      "sourceSha256": "3c578abaa516ec928c3a63ed986b805db5864a52d789c4b959363d26baf293ea",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P034",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\Frothy cappuccino in Earvin_s Brew cup.png",
+      "sourceSha256": "47de9eb1347b0989550c09023e66f86a4e68a3e6ab1a94c7690b3169afa27a0c",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Existing cup has a visibly different cup/steam symbol and layout from the official emblem. Preserve existing pixels; owner must review this branding. Do not replace or reconstruct it.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P035",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\Green apple soda at Earvin_s Brew.png",
+      "sourceSha256": "a66ed8c160e7e06393ba3444f8a3028ed30b17cc9bf0a43112350cd67a47eb16",
+      "originalLogoVisible": "Yes",
+      "reviewStatus": "Pending Review",
+      "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P036",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\grilled cheese.png",
+      "sourceSha256": "66bc57d650d0fdc5af24d0eaff2d304186014434ecdc5ffa780438c0e8260221",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P037",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\grilled ham and cheese.png",
+      "sourceSha256": "0639cb5252427e4f998b0b9cd96ced661e24b47d915f56499e8dc68190e366db",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P038",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\ham and cheese croissant.png",
+      "sourceSha256": "ff5377c4db3e29efa8209c801a4f804ed18db092359855e1bd4761f4dcc7d53c",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P039",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\hazelnut latte.png",
+      "sourceSha256": "77fe099887ff01ebbbd5495e1df7f7fc815eab5531405ae2c554271827006834",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Existing cup has a visibly different cup/steam symbol and layout from the official emblem. Preserve existing pixels; owner must review this branding. Do not replace or reconstruct it.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P040",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\hot americano 1.png",
+      "sourceSha256": "1a3ef9fb2631d3a906318ea3193ccfc730880c596fe8e348a4374a685a6dd28c",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Existing cup has a visibly different cup/steam symbol and layout from the official emblem. Preserve existing pixels; owner must review this branding. Do not replace or reconstruct it.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P041",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\hot americano.png",
+      "sourceSha256": "a428c4fe5c3a0f71d2dec351b70ccaa724f74a62de847dc5eabb00a00d73bbc2",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Existing cup has a visibly different cup/steam symbol and layout from the official emblem. Preserve existing pixels; owner must review this branding. Do not replace or reconstruct it.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P042",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\hot caramel macchiato.png",
+      "sourceSha256": "fa68c113a64e2cd5ba1131142d89fa96c7aeec4f535f0332a4ab2d813d316b9d",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Existing cup has a visibly different cup/steam symbol and layout from the official emblem. Preserve existing pixels; owner must review this branding. Do not replace or reconstruct it.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P043",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\hot dark mocha.png",
+      "sourceSha256": "ee5c364a3545a13644a7135165f53217e10c3d8fb67fe806e9c9f80131745c6e",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Existing cup has a visibly different cup/steam symbol and layout from the official emblem. Preserve existing pixels; owner must review this branding. Do not replace or reconstruct it.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P044",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\hot latte.png",
+      "sourceSha256": "7261e07d79df6542dfd3b00a220844571bbcf025c8ba81069c960f55b1b31374",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Existing cup has a visibly different cup/steam symbol and layout from the official emblem. Preserve existing pixels; owner must review this branding. Do not replace or reconstruct it.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P045",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\hot seasalt latte.png",
+      "sourceSha256": "20a5719475492e7cf85d2b2206a58c72976466b5de404fcd4da8d24144132852",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Existing cup has a visibly different cup/steam symbol and layout from the official emblem. Preserve existing pixels; owner must review this branding. Do not replace or reconstruct it.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P046",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\hot spanish latte.png",
+      "sourceSha256": "8ac02c6361207e4e82b02539d9a817de40a14897de2148be14d70099bef6efb7",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Existing cup has a visibly different cup/steam symbol and layout from the official emblem. Preserve existing pixels; owner must review this branding. Do not replace or reconstruct it.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P047",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\hot vietnamese latte.png",
+      "sourceSha256": "a5caacbb535c9015f1c640fd16fa3d651301a9d1eb04333c8cabe39e97417263",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Existing cup has a visibly different cup/steam symbol and layout from the official emblem. Preserve existing pixels; owner must review this branding. Do not replace or reconstruct it.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P048",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\hot white mocha.png",
+      "sourceSha256": "0176d28f7933e8a1b6070ecc62fabe0395b208ffb7bf3bd885da98e29a256b7f",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Existing cup has a visibly different cup/steam symbol and layout from the official emblem. Preserve existing pixels; owner must review this branding. Do not replace or reconstruct it.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P049",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\Iced Americano from Earvin_s Brew.png",
+      "sourceSha256": "2883a6abb1fbd7687a1b8c2ac3647ba7f6b5baf4311d24bb4df9cb39e93bed34",
+      "originalLogoVisible": "Yes",
+      "reviewStatus": "Pending Review",
+      "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P050",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\iced americano-grab.jpg",
+      "sourceSha256": "856c25df3a379c3a915857f486b2c06756a687a43696883e7d341951fbb7f866",
+      "originalLogoVisible": "Uncertain",
+      "reviewStatus": "Pending Review",
+      "reason": "Earvin's branding is visible, but small/soft source detail prevents reliable verification of exact emblem strokes. Preserve blur/placement; never reconstruct details.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P051",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\iced americano.jpg",
+      "sourceSha256": "87dd7c0349571f0c9a7f6fa01b31c6620f3beadb44214cbdbd47bb5445708d75",
+      "originalLogoVisible": "Uncertain",
+      "reviewStatus": "Pending Review",
+      "reason": "Earvin's branding is visible, but small/soft source detail prevents reliable verification of exact emblem strokes. Preserve blur/placement; never reconstruct details.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P052",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\iced biscoff latte 1.jpg",
+      "sourceSha256": "84e43848f6393bdc7f1d0004f0947d07562da804c29392eb0e7b3d3e99ccf1ba",
+      "originalLogoVisible": "Uncertain",
+      "reviewStatus": "Pending Review",
+      "reason": "Earvin's branding is visible, but small/soft source detail prevents reliable verification of exact emblem strokes. Preserve blur/placement; never reconstruct details.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P053",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\Iced Biscoff latte with caramel drizzle.png",
+      "sourceSha256": "4324789085697ecf104110d56666af10830752019aea9531e08d0b2a00ad1ede",
+      "originalLogoVisible": "Yes",
+      "reviewStatus": "Pending Review",
+      "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P054",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\iced biscoff latte.jpg",
+      "sourceSha256": "0c151639464bdddfb477067d8c88547a17167c6936f1709f3b45b2abac3cca48",
+      "originalLogoVisible": "Uncertain",
+      "reviewStatus": "Pending Review",
+      "reason": "Earvin's branding is visible, but small/soft source detail prevents reliable verification of exact emblem strokes. Preserve blur/placement; never reconstruct details.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P055",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\iced blended coffee jelly.png",
+      "sourceSha256": "ccf0f98032afef9504cab17b519c73eb56f5742ce526fc86d4e9121d5bc0c84e",
+      "originalLogoVisible": "Uncertain",
+      "reviewStatus": "Pending Review",
+      "reason": "Brand emblem is visible in a single-ink/tinted presentation. Exact artwork/color correspondence requires owner review. Preserve as photographed.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P056",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\iced cappuccino-grab.png",
+      "sourceSha256": "0b174087ee780e1246c120602019b8cff1325501fb1bce69010152cd676d87cf",
+      "originalLogoVisible": "Yes",
+      "reviewStatus": "Pending Review",
+      "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P057",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\iced cappuccino.jpg",
+      "sourceSha256": "d0ab298ce45fad493ac3b655e9571d1bcc57b5678b98bafcbbc56466554b938d",
+      "originalLogoVisible": "Uncertain",
+      "reviewStatus": "Pending Review",
+      "reason": "Earvin's branding is visible, but small/soft source detail prevents reliable verification of exact emblem strokes. Preserve blur/placement; never reconstruct details.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P058",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\Iced caramel macchiato delight (1).png",
+      "sourceSha256": "d72930edf22af57006493d42c6272a7bcf144c6ddea82e171c97dc359d6df73f",
+      "originalLogoVisible": "Yes",
+      "reviewStatus": "Pending Review",
+      "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P059",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\iced caramel macchiato.jpg",
+      "sourceSha256": "cb5c1ace22ca0e6d7a10bf2241af4f7eee0b7c47020f8203052e7365161b3166",
+      "originalLogoVisible": "Uncertain",
+      "reviewStatus": "Pending Review",
+      "reason": "Earvin's branding is visible, but small/soft source detail prevents reliable verification of exact emblem strokes. Preserve blur/placement; never reconstruct details.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P060",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\iced coffee jelly.png",
+      "sourceSha256": "26c6fea00746d79370c9a3372db33c4e861191da44d42b2121a4656e55f7d43f",
+      "originalLogoVisible": "Uncertain",
+      "reviewStatus": "Pending Review",
+      "reason": "Brand emblem is visible in a single-ink/tinted presentation. Exact artwork/color correspondence requires owner review. Preserve as photographed.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P061",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\iced dark mocha latte.jpg",
+      "sourceSha256": "438d28d1015252e0853fe0ee59673ef1ab491818e22105d07c0b965caf18b38b",
+      "originalLogoVisible": "Uncertain",
+      "reviewStatus": "Pending Review",
+      "reason": "Earvin's branding is visible, but small/soft source detail prevents reliable verification of exact emblem strokes. Preserve blur/placement; never reconstruct details.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P062",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\Iced dark mocha with whipped cream.png",
+      "sourceSha256": "902b7a257470e461973ed21f352cc5ea32e4f08f4b8ba1e48c8ff94bf1316187",
+      "originalLogoVisible": "Yes",
+      "reviewStatus": "Pending Review",
+      "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P063",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\Iced hazelnut latte in focus.png",
+      "sourceSha256": "f7aba7b29459254aef8526c0a0f6fe38816a45b34551e461a2aed494dc792475",
+      "originalLogoVisible": "Uncertain",
+      "reviewStatus": "Pending Review",
+      "reason": "Earvin's branding is visible, but small/soft source detail prevents reliable verification of exact emblem strokes. Preserve blur/placement; never reconstruct details.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P064",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\Iced latte from Earvin_s Brew.png",
+      "sourceSha256": "e37208075f4ea49c65c98ee7b39062939cf0de3f34835793cbe2796e37f2abba",
+      "originalLogoVisible": "Yes",
+      "reviewStatus": "Pending Review",
+      "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P065",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\iced latte.jpg",
+      "sourceSha256": "cc3ce3356ac570a664835966f52211b3170a3937c6ecabd80dd8a470a21276e1",
+      "originalLogoVisible": "Uncertain",
+      "reviewStatus": "Pending Review",
+      "reason": "Earvin's branding is visible, but small/soft source detail prevents reliable verification of exact emblem strokes. Preserve blur/placement; never reconstruct details.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P066",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\Iced matcha latte from Earvin_s Brew.png",
+      "sourceSha256": "0d94987a961c3adcc4bd88cfda6dd29dc88fc9024d6d2c4669eb63f4ab1c698b",
+      "originalLogoVisible": "Yes",
+      "reviewStatus": "Pending Review",
+      "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P067",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\iced nutella latte 1.jpg",
+      "sourceSha256": "1f6a2a9be0f1116037349479dc5018cd5fc94d816749323ed3c780130718ba50",
+      "originalLogoVisible": "Uncertain",
+      "reviewStatus": "Pending Review",
+      "reason": "Earvin's branding is visible, but small/soft source detail prevents reliable verification of exact emblem strokes. Preserve blur/placement; never reconstruct details.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P068",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\Iced Nutella Latte delight.png",
+      "sourceSha256": "07c3a9a702ce9b40f9b13052d16bbf84eadae79882ab981c849ae34d612b1020",
+      "originalLogoVisible": "Yes",
+      "reviewStatus": "Pending Review",
+      "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P069",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\iced nutella latte.jpg",
+      "sourceSha256": "9f2e7a4653a743d5886d9227b7ae496e33ce0cd7bff3e07b8f2c0959a1185cf9",
+      "originalLogoVisible": "Uncertain",
+      "reviewStatus": "Pending Review",
+      "reason": "Earvin's branding is visible, but small/soft source detail prevents reliable verification of exact emblem strokes. Preserve blur/placement; never reconstruct details.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P070",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\Iced sea salt latte close-up (1).png",
+      "sourceSha256": "682c8a47530ed74db260c909cccf326a140ffe8aef298af456f7d39852ff4664",
+      "originalLogoVisible": "Yes",
+      "reviewStatus": "Pending Review",
+      "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P071",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\Iced Spanish latte with Earvin_s Brew logo.png",
+      "sourceSha256": "074a4bb2ef117854ff74eac2dfb0147ec62b14f93020ff9d4436c2d2c510be00",
+      "originalLogoVisible": "Yes",
+      "reviewStatus": "Pending Review",
+      "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P072",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\Iced vanilla cold brew with garnish.png",
+      "sourceSha256": "26cc809dc85b323cbbda4cf12c74023ee503335b4c82f3b3e05bff8d97862a0b",
+      "originalLogoVisible": "Yes",
+      "reviewStatus": "Pending Review",
+      "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P073",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\iced vietnamese latte - grab.png",
+      "sourceSha256": "3bde8314aca042f34f81eafe3adbdffd25dbe705bc755f0622d43a637a28afce",
+      "originalLogoVisible": "Yes",
+      "reviewStatus": "Pending Review",
+      "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P074",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\iced white mocha latte.jpg",
+      "sourceSha256": "1ecf79d80887380a52431aa328881d8150c534561325ec9abca200a170f8a9a3",
+      "originalLogoVisible": "Uncertain",
+      "reviewStatus": "Pending Review",
+      "reason": "Earvin's branding is visible, but small/soft source detail prevents reliable verification of exact emblem strokes. Preserve blur/placement; never reconstruct details.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P075",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\Iced white mocha with whipped cream.png",
+      "sourceSha256": "ddb6d9f4bb57270a0ab8b034cf9c5dd56242c0eb66b177e134202b20ec89bc35",
+      "originalLogoVisible": "Yes",
+      "reviewStatus": "Pending Review",
+      "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P076",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\java chip frost.png",
+      "sourceSha256": "6af7d04c4b9386debcede5ac332da354a811cc0de1538630e9d9ef6bc4952ce7",
+      "originalLogoVisible": "Yes",
+      "reviewStatus": "Pending Review",
+      "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P077",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\lemon fruit soda.png",
+      "sourceSha256": "f7f7b3d11b9cf92ed42b7fae05f24867a3e3f1339c790c6853bdd717f30841e7",
+      "originalLogoVisible": "Yes",
+      "reviewStatus": "Pending Review",
+      "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P078",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\Lychee soda with a refreshing glow.png",
+      "sourceSha256": "5d8804f9a408476aea60b84927a8c2aeb6fee53f1aa2a4da2a85c6deba72ea9f",
+      "originalLogoVisible": "Yes",
+      "reviewStatus": "Pending Review",
+      "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P079",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\Mango soda at Earvin_s Brew.png",
+      "sourceSha256": "df5fce346cc6469ec94937df175272db5ce33475adfbb8402612f8d1c5245891",
+      "originalLogoVisible": "Yes",
+      "reviewStatus": "Pending Review",
+      "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P080",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\matcha cake.png",
+      "sourceSha256": "e181300696191addf03c76fbb49cbbf5d13fff1707ee6b39a76c52c8b76e42c1",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P081",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\matcha cookie2.png",
+      "sourceSha256": "33c4e5563146266752133d45801dada0ad5aad97b2fef7ec62f95260e0e2ea79",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P082",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\matcha egg creme.png",
+      "sourceSha256": "2d62c623549899e85feabd11ae484133272d46ad8e740f1dcec76acd91b1230b",
+      "originalLogoVisible": "Yes",
+      "reviewStatus": "Pending Review",
+      "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P083",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\matcha frost.png",
+      "sourceSha256": "575f34db0053796f58ed5bd4aa13577031a4ee8c7677dadffa1181a889bbf7aa",
+      "originalLogoVisible": "Yes",
+      "reviewStatus": "Pending Review",
+      "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P084",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\matcha latte.png",
+      "sourceSha256": "55ed443d0a5943360dcff6ea65fd5abe1d5e639e4a100b035d5c4c17fa16a280",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Existing cup has a visibly different cup/steam symbol and layout from the official emblem. Preserve existing pixels; owner must review this branding. Do not replace or reconstruct it.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P085",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\milo dinosaur - grab.png",
+      "sourceSha256": "fe227bb06f3629a604f30079ed631bc2aa1b40452664d2cff54ebe61f3b0fe28",
+      "originalLogoVisible": "Yes",
+      "reviewStatus": "Pending Review",
+      "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P086",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\mixed berries yogurt frost.png",
+      "sourceSha256": "6ae091be5dc50ad73ee2bf966185acc306f1d39fbd35a4cac47bc30d03211acf",
+      "originalLogoVisible": "Yes",
+      "reviewStatus": "Pending Review",
+      "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P087",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\nutella cookie less than 2mb.jpg",
+      "sourceSha256": "bb81ae82f01f9966cab32a2de7a826accf4fcb7ef68889d7a0be9b3495e418e3",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P088",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\nutella cookie.png",
+      "sourceSha256": "3f4855fbc465749a066ef3605978d07f9cb0dc545c74127fd1a1f6c780dd1f48",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P089",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\nutella waffle.png",
+      "sourceSha256": "0f3d829f6eaa96ac9b0d059aedb13b0d7676e6c4c3f001aa403aaed84ad74bbc",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P090",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\nutty choco frost.png",
+      "sourceSha256": "cdcf5373963df7e10417f7f83015ffb56f2207e456a648f4a53c187cf7603324",
+      "originalLogoVisible": "Yes",
+      "reviewStatus": "Pending Review",
+      "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P091",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\pain au chocolat.png",
+      "sourceSha256": "33462ca0a2e182111f5079d66d73a74efc235f48c6bcab4f0595368078dceb4a",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P092",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\Peach Mango soda in Earvin_s cup.png",
+      "sourceSha256": "31bccdd7941b13b689125eef3bb360c3961dc130489b15cee7ca6962cbf11521",
+      "originalLogoVisible": "Yes",
+      "reviewStatus": "Pending Review",
+      "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P093",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\pisctachio cookie.png",
+      "sourceSha256": "6e672b9f82e055127b8bb073d44cae6dff09c168a7e083c71a8fa2c24542f52c",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P094",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\pistachio cake.png",
+      "sourceSha256": "ce256927af2b1420a45656878dc7073305e7270ff73602a12eb748540d95605d",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P095",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\pistachio croffle.png",
+      "sourceSha256": "a81b1f4bab500b90a86bd06ce5fd80ea3ff8f1e50a7fa7923387c1cb6552db22",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P096",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\Purple blueberry soda in vibrant cup.png",
+      "sourceSha256": "d560c8fb07c1e902c147621adffb35f21a241851404a78bcc0c22b31342e35e8",
+      "originalLogoVisible": "Yes",
+      "reviewStatus": "Pending Review",
+      "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P097",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\red muffin.png",
+      "sourceSha256": "ae7ecf4df92ab113ad3e57f3eb027045ed6b8147e355db3a5801ea918dbf8343",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P098",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\red velvet cookie.png",
+      "sourceSha256": "12311209d515d5284c0e88b71369bb0a4fcb120990973b85377126455e2a7b18",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P099",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\red velvet muffin.png",
+      "sourceSha256": "d163cc7b033928e02d32db4b7e2461785d2c0b902609ff9b690c97217e59c53e",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P100",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\smore_s cookie.png",
+      "sourceSha256": "d7e1f2b62507d8fe94d878513fded696ef2b5673220c7ab5b2c563af66a252a7",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P101",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\strawberries & cream frost.png",
+      "sourceSha256": "14f65a805e36beab604b454aa239c847007d6efb5253a443c9a969846a120319",
+      "originalLogoVisible": "Yes",
+      "reviewStatus": "Pending Review",
+      "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P102",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\strawberry and matcha.png",
+      "sourceSha256": "d2f637cb966ba42e25700377f985e7464e185d1f184d895e16d1de763317a460",
+      "originalLogoVisible": "Yes",
+      "reviewStatus": "Pending Review",
+      "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P103",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\Strawberry soda refreshment with logo.png",
+      "sourceSha256": "80759ccde868792503aebffda0bbf7951da19574a1d1f3cecd7c4dc854ff5964",
+      "originalLogoVisible": "Yes",
+      "reviewStatus": "Pending Review",
+      "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P104",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\strawberry.png",
+      "sourceSha256": "8c4fe436efa39828239cf5ce3163263d3ca37456c0fa390f66d1f9e13d1230f7",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P105",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\sugar waffle.png",
+      "sourceSha256": "7edefa4d8753178dd92e3cfce04b6a5b8814ca83459cbac9e93f48538257fdea",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P106",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\tuna croissant.png",
+      "sourceSha256": "370db05aaa04ab3551a4339fc4847c109843ba5652fa690650bf9c05f73cff5c",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P107",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\tuna sandwich.png",
+      "sourceSha256": "0334f0afc7c26d7b9d2694212539cdf439bee2907eb812edf498c5df89bfe2f0",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P108",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\ube latte.png",
+      "sourceSha256": "4e5a04a0ffc9994dc900a430ff4d8809a124aafeea6f7776bcdc01d8fce13e99",
+      "originalLogoVisible": "Yes",
+      "reviewStatus": "Pending Review",
+      "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P109",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\ube milk.png",
+      "sourceSha256": "414ef327ff8a5314a7b14828563388933f8659f9f04d9613d2a546ba0b6779cb",
+      "originalLogoVisible": "Yes",
+      "reviewStatus": "Pending Review",
+      "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P110",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\ube white choco.png",
+      "sourceSha256": "57055250200c8a51b4a428ae1d4239505d842138d78596393f113514c6f762ef",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P111",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\Untitled design.png",
+      "sourceSha256": "27d45acc90a516910a077a659731955fb58b0d71bf08139f9f889eedcda57cfc",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Existing cup has a visibly different cup/steam symbol and layout from the official emblem. Preserve existing pixels; owner must review this branding. Do not replace or reconstruct it.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P112",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\vietnamese coconut latte.png",
+      "sourceSha256": "4dd813e8931f44ab4c8113a33a0785aef212b2fc554b91c24019d7e14294c7a6",
+      "originalLogoVisible": "Yes",
+      "reviewStatus": "Pending Review",
+      "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P113",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\Vietnamese Egg Coffee Cup.png",
+      "sourceSha256": "52aad6835baaa9c6b484139d25566ae6473e56a2089af0aacc004753b1cd438a",
+      "originalLogoVisible": "Yes",
+      "reviewStatus": "Pending Review",
+      "reason": "Recognizable original-style cup/saucer, rising steam and striped emblem is visible. This is visual identification, not authenticity or pixel-identity certification. Preserve source pixels, orientation and composition.",
+      "ownerAuthenticityApproval": false
+    },
+    {
+      "reviewId": "P114",
+      "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\white choco cookies.png",
+      "sourceSha256": "6dadb8d0c416ab3e0cf7995a91b44e20ddc71313a6256f4f4543f8037935b7f2",
+      "originalLogoVisible": "No",
+      "reviewStatus": "Pending Review",
+      "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+      "ownerAuthenticityApproval": false
+    }
+  ],
+  "quarantined": [
+    {
+      "reviewId": "P024",
+      "path": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\cookies and cream croffle.jpg",
+      "filename": "cookies and cream croffle.jpg",
+      "sha256": "f96c47dbf5dc87011ed54c9cecf7a0277f3fc8f4107cb2be7885cbc53fd2a3a0",
+      "reason": "Filename says Cookies and Cream Croffle but the image shows an iced drink. Product identity Unverified; no croffle assignment.",
+      "assignedProductId": null,
+      "webpPath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\webp\\P024-f96c47dbf5dc.webp",
+      "logoReview": {
+        "reviewId": "P024",
+        "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\cookies and cream croffle.jpg",
+        "sourceSha256": "f96c47dbf5dc87011ed54c9cecf7a0277f3fc8f4107cb2be7885cbc53fd2a3a0",
+        "originalLogoVisible": "Uncertain",
+        "reviewStatus": "Pending Review",
+        "reason": "Earvin's branding is visible, but small/soft source detail prevents reliable verification of exact emblem strokes. Preserve blur/placement; never reconstruct details.",
+        "ownerAuthenticityApproval": false
+      }
+    },
+    {
+      "reviewId": "P099",
+      "path": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\red velvet muffin.png",
+      "filename": "red velvet muffin.png",
+      "sha256": "d163cc7b033928e02d32db4b7e2461785d2c0b902609ff9b690c97217e59c53e",
+      "reason": "Filename says Red Velvet Muffin but image looks like a dark berry muffin. Identity Unverified; do not assign to Red Muffin or Blueberry Muffin.",
+      "assignedProductId": null,
+      "webpPath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\webp\\P099-d163cc7b0339.webp",
+      "logoReview": {
+        "reviewId": "P099",
+        "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\red velvet muffin.png",
+        "sourceSha256": "d163cc7b033928e02d32db4b7e2461785d2c0b902609ff9b690c97217e59c53e",
+        "originalLogoVisible": "No",
+        "reviewStatus": "Pending Review",
+        "reason": "Original cup/saucer emblem is not visible. Any existing name lettering is separate branding. Preserve the photo as-is; do not add a logo.",
+        "ownerAuthenticityApproval": false
+      }
+    },
+    {
+      "reviewId": "P111",
+      "path": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\Untitled design.png",
+      "filename": "Untitled design.png",
+      "sha256": "27d45acc90a516910a077a659731955fb58b0d71bf08139f9f889eedcda57cfc",
+      "reason": "Untitled design.png depicts a hot foamy drink. Name Unverified; do not assume it is the same SKU as Hot Cappuccino.",
+      "assignedProductId": null,
+      "webpPath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\webp\\P111-27d45acc90a5.webp",
+      "logoReview": {
+        "reviewId": "P111",
+        "sourcePath": "C:\\Users\\nico\\Downloads\\grab menu all images\\grab menu images\\Untitled design.png",
+        "sourceSha256": "27d45acc90a516910a077a659731955fb58b0d71bf08139f9f889eedcda57cfc",
+        "originalLogoVisible": "No",
+        "reviewStatus": "Pending Review",
+        "reason": "Existing cup has a visibly different cup/steam symbol and layout from the official emblem. Preserve existing pixels; owner must review this branding. Do not replace or reconstruct it.",
+        "ownerAuthenticityApproval": false
+      }
+    }
+  ],
+  "tablePlanSha256": "706ad45434ea345f98ab5f716ef8adf7ffb9a79921dd4e2f20e130f569dac138",
+  "sourcePreservation": "All 256 inventoried source hashes and 114 WebP hashes checked unchanged"
+}

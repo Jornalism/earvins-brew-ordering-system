@@ -1,0 +1,17 @@
+{
+  "success": true,
+  "existingProductsPreserved": 144,
+  "existingStorageFilesPreserved": 144,
+  "protectedTables": 20,
+  "credentialFilesUnchanged": true,
+  "facts": {
+    "holds": 4,
+    "images": 145,
+    "orders": 3,
+    "tables": 8,
+    "products": 145,
+    "qaPrivate": true,
+    "migrations": 13,
+    "orphanObjects": 0
+  }
+}

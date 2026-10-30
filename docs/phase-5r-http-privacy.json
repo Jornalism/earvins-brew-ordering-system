@@ -1,0 +1,39 @@
+{
+  "passed": 28,
+  "checks": [
+    "held products hidden from direct REST",
+    "held product_sizes hidden from direct REST",
+    "held product_sweetness_options hidden from direct REST",
+    "held product_images hidden from direct REST",
+    "embedded child metadata hidden",
+    "held photo authenticated URL denied",
+    "held photo public URL denied",
+    "held customer image API denied",
+    "held photo authenticated URL denied",
+    "held photo public URL denied",
+    "held customer image API denied",
+    "held photo authenticated URL denied",
+    "held photo public URL denied",
+    "held customer image API denied",
+    "held photo authenticated URL denied",
+    "held photo public URL denied",
+    "held customer image API denied",
+    "private visibility function not public RPC",
+    "112 published menu entries and 16 sections retained",
+    "catalog ETag revalidation preserved",
+    "legitimate photo and image ETag work",
+    "archived Phase 5R QA products hidden",
+    "archived Phase 5R QA product_sizes hidden",
+    "archived Phase 5R QA product_sweetness_options hidden",
+    "archived Phase 5R QA product_images hidden",
+    "archived Phase 5R QA Storage photo denied",
+    "archived Phase 5R QA customer photo denied",
+    "archived Phase 5R QA absent from customer catalog"
+  ],
+  "graphql": {
+    "available": false,
+    "reason": "pg_graphql extension is not enabled; no extension or privilege change made"
+  },
+  "localOnly": true,
+  "signedUrlsIssued": false
+}

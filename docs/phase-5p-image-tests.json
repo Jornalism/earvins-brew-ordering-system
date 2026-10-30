@@ -1,0 +1,15 @@
+{
+  "passed": 10,
+  "checks": [
+    "real WebP decoded and optimized",
+    "output within 1 MiB",
+    "input buffer preserved",
+    "invalid bytes rejected",
+    "PNG mislabeled as WebP rejected",
+    "corrupt RIFF header is insufficient",
+    "oversized upload rejected",
+    "decoded pixel limit enforced",
+    "two-operation image admission enforced",
+    "admission releases after success and failure"
+  ]
+}

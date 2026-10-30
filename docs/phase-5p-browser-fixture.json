@@ -1,0 +1,18 @@
+{
+  "id": "8ea0d2fd-a7ac-4248-bf84-a815f4fffbb5",
+  "sizes": [
+    {
+      "label": "16oz",
+      "price": 1
+    },
+    {
+      "label": "22oz",
+      "price": 2
+    }
+  ],
+  "state": "draft",
+  "requestId": "bbdd87ee-3765-4972-87a2-d14f265368a7",
+  "imageBytes": 5624,
+  "unapproved": true,
+  "unavailable": true
+}

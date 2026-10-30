@@ -1,0 +1,177 @@
+{
+  "version": 1,
+  "status": "BLOCKED",
+  "localWorkComplete": true,
+  "verifiedHostedProductionReadiness": false,
+  "priorities": {
+    "backup": "PARTIAL_SYNTHETIC_RESTORE_ONLY",
+    "menuTables": "PARTIAL_OWNER_AND_HOSTED_APPROVALS_REQUIRED",
+    "cloudflare": "PASS_LOCAL_WORKER_BUILD_AND_SECURITY_ONLY",
+    "customerTests": "PASS_SYNTHETIC_BROWSER_AND_POSTGRES_ONLY"
+  },
+  "tests": {
+    "databaseGroups": 10,
+    "browser": 15,
+    "catalog": 15,
+    "assetDispatch": 8,
+    "responseHeaders": 6,
+    "existingDraftTransferAndProductionSql": 12,
+    "publicBoundary": 70,
+    "productionConfig": 52,
+    "poolLifecycle": 7,
+    "publicWorkerd": 22,
+    "builtPublicWorkerd": 19,
+    "privateWorkerd": 56,
+    "builtPrivateWorkerd": 29,
+    "lint": "PASS",
+    "typecheck": "PASS",
+    "workerBuild": "PASS",
+    "stagedNextWebpack": "FAIL_SERVER_ONLY_RESOLUTION"
+  },
+  "measured": [
+    {
+      "customers": 5,
+      "totalMs": 383,
+      "p95Ms": 357,
+      "accepted": 5,
+      "failed": 0
+    },
+    {
+      "customers": 20,
+      "totalMs": 1336,
+      "p95Ms": 1196,
+      "accepted": 20,
+      "failed": 0
+    },
+    {
+      "rawRestoreOwnerAclDrift": 2,
+      "fixtureNormalization": "exact missing sequence-owner privileges only",
+      "productionAclReplayApproved": false
+    },
+    {
+      "restore": "PASS_SYNTHETIC_POSTGRESQL17",
+      "archiveSha256": "b0021126aedf7f64d964822e6473d7d2356470650e5f4d621f80b6b5f6d50284",
+      "target": "isolated-tmpfs",
+      "database": "recovery_fixture",
+      "relations": 25,
+      "imageContract": "synthetic byte hash roundtrip only",
+      "managedAuthRecoveryProven": false
+    }
+  ],
+  "limitations": [
+    "Browser API fixtures and independent PostgreSQL tests do not prove deployed end-to-end operation.",
+    "25 restored relations include managed Auth/Storage stand-ins; real Auth/MFA and provider image recovery are unproven.",
+    "Raw restore sequence-owner ACL drift was retained and corrected only in disposable target; production ACL reconciliation requires review.",
+    "Auxiliary staged Next webpack build failed server-only resolution; intended Cloudflare Worker build and hydrated browser tests passed.",
+    "Historical MFA v05 application pins must reject changed Worker source until a separately reviewed new package."
+  ],
+  "requiredApprovals": [
+    "Minimum owner-approved catalog/prices/options/images/availability",
+    "Protected production backup, Auth/Storage dependencies, independent copy/key recovery and real isolated restore; resolve n402/r404",
+    "Versioned MFA pin update, then independent live recovery/enrollment/AAL2 operations",
+    "Fresh hosted read-only preflight and TEMP/large-object exception disposition",
+    "Approved minimal drafts/images/price/publication and eight DB-generated table tokens",
+    "Cloudflare Access/server secrets/bindings and private deployment with checkout disabled",
+    "Reviewed checkout release-gate implementation and controlled hosted customer/admin/device/load acceptance",
+    "Explicit public routing/release and checkout activation after all gates pass"
+  ],
+  "preservation": {
+    "historicalEvidence": "not modified",
+    "persistentLocalDatabase": "not accessed",
+    "fourHistoricalOrders": "untouched",
+    "a05": "AMBIGUOUS",
+    "n402": "UNRESOLVED",
+    "r404": "BLOCKED",
+    "checkoutEnabled": false,
+    "hostedRequests": 0,
+    "liveReceiptsIssued": 0,
+    "gitOperations": 0
+  },
+  "files": [
+    {
+      "path": "deployment/workers/entry.mjs",
+      "change": "modified",
+      "sha256": "df77e5dd5cdce6f9b78155fdb856981395f7eac96f7491f521c2479013237f0e"
+    },
+    {
+      "path": "src/lib/deployment/worker-handler.ts",
+      "change": "modified",
+      "sha256": "6abce6a8bdb40c49bb6fd802892d4d4f113fba73821f08c8f18223b5d3e24483"
+    },
+    {
+      "path": "scripts/hosted-draft-transfer.mjs",
+      "change": "modified",
+      "sha256": "6a97021f6b485a0023a5cf91289d696ac7ebc7610622551c6f32a1edd594c751"
+    },
+    {
+      "path": "scripts/production-fixture.mjs",
+      "change": "added",
+      "sha256": "607e62fbe9def9cc4d7ffc4da32bdb4961c46e15cda4a013cd88191b8e71030a"
+    },
+    {
+      "path": "scripts/recovery-contract.mjs",
+      "change": "added",
+      "sha256": "80c2dcd4d082f65e4d62d93804bda2043d3ee1882277b757c31e511295fb65c7"
+    },
+    {
+      "path": "scripts/launch-catalog.mjs",
+      "change": "added",
+      "sha256": "4e7d8fc0c7d01c27805659e7a2b020680fb00b2af80a05c32763a7e223bdc296"
+    },
+    {
+      "path": "scripts/test-launch-local.mjs",
+      "change": "added",
+      "sha256": "fcc3879ee0ce20b7b7ae9810163993c76abbbe6fe8e7ffbee7d0793bf9b2894e"
+    },
+    {
+      "path": "scripts/test-launch-catalog.mjs",
+      "change": "added",
+      "sha256": "57f5c9d3fd14293373c9f660091987e3a2fb24ac1c96e5c5bd7d3f538fd10197"
+    },
+    {
+      "path": "scripts/start-launch-browser.mjs",
+      "change": "added",
+      "sha256": "97432d1074c9e044e7a29a4ad6aca2ee9d860456e3c4bc9d9103259cc04b4ab1"
+    },
+    {
+      "path": "scripts/test-static-dispatch.mjs",
+      "change": "added",
+      "sha256": "64ef717bbbe384632104d4496ef0ef7b9107ddd33f29f77b0e3d01fab2c4a7be"
+    },
+    {
+      "path": "scripts/test-release-headers.mjs",
+      "change": "added",
+      "sha256": "1a1ec7af0d7e586a5b4f1d6fca8f914c16e567fa8ac1e8bf1500ab9e28bbfa27"
+    },
+    {
+      "path": "scripts/prepare-production-report.mjs",
+      "change": "added",
+      "sha256": "c8a4c19c181b6a0dfbef633d7ed41f4f0beb9966852174fb2676ea81c05d7227"
+    },
+    {
+      "path": "scripts/offline-network-guard.mjs",
+      "change": "added",
+      "sha256": "23bced70b8d03fb6451d48704d69b5025b0ee8d522f6456cd052cc98ef892ad9"
+    },
+    {
+      "path": "playwright.launch-local.config.ts",
+      "change": "added",
+      "sha256": "59e4329c35e1aeb1d5de8ac1c0c8387b4cb6120e5917ee6a56195900f3610fbf"
+    },
+    {
+      "path": "tests-launch-local/ordering.spec.ts",
+      "change": "added",
+      "sha256": "ce58934331150cad1c3cdfe7c9842ee02a24a0fc3ee721f422ffbc3b8dd3f701"
+    },
+    {
+      "path": "docs/production-preparation-v01/runbook.md",
+      "change": "added",
+      "sha256": "8c686f558b54fa403497cafb1e606b75b5bcccf122da65203646b2d8043db91d"
+    }
+  ],
+  "generatedFiles": [
+    "docs/production-preparation-v01/results.json",
+    "docs/production-preparation-v01/owner-approval.template.json",
+    "docs/production-preparation-v01/manifest.json"
+  ]
+}

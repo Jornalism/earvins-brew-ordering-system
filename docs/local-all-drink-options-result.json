@@ -1,0 +1,21 @@
+{
+  "localOnly": true,
+  "developerDecision": "2026-10-17 ALL Coffee and Non-coffee, including archived",
+  "productionApproved": false,
+  "coffee": 39,
+  "nonCoffee": 22,
+  "archived": 0,
+  "total": 61,
+  "productsNeedingChanges": 60,
+  "sizesToInsert": 120,
+  "sweetnessToInsert": 180,
+  "applied": true,
+  "initializerRemoved": true,
+  "verifiedProducts": 61,
+  "verifiedSizeRows": 122,
+  "verifiedSweetnessRows": 183,
+  "unchangedHistory": true,
+  "unchangedUnrelatedCategories": true,
+  "unchangedImages": true,
+  "existingOptionIdsPreserved": true
+}

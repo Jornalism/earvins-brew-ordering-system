@@ -1,0 +1,30 @@
+{
+  "passed": 13,
+  "checks": [
+    "offline full decode before attestation",
+    "valid signed derivative verified in real LOCAL workerd",
+    "forged signature denied",
+    "changed bytes denied",
+    "oversized body denied before full buffering",
+    "expired derivative denied",
+    "wrong product binding denied",
+    "wrong request binding denied",
+    "wrong MIME denied",
+    "over 1 MiB manifest denied",
+    "oversized dimensions denied",
+    "unknown manifest fields denied",
+    "documented boundary: trusted signature is not pixel decoding"
+  ],
+  "workerdVersion": "1.20261012.1",
+  "requests": 12,
+  "wallLatencyMs": {
+    "min": 3.359899999999925,
+    "max": 32.98099999999988,
+    "mean": 8.369758333333314
+  },
+  "cpuMeasured": false,
+  "isolateMemoryMeasured": false,
+  "noDatabaseOrStorageAccess": true,
+  "applicationIntegration": false,
+  "productionReady": false
+}

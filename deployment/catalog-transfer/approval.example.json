@@ -1,0 +1,10 @@
+{
+  "approved": false,
+  "operation": "draft-catalog-transfer",
+  "projectRef": "yzcyhxokibfyprpbkrkv",
+  "verifiedBaselineVersion": "20261021001400",
+  "approvalBWrapperSha256": "51e3d98068fe6dd57317889084e55c756a6c71c71edfd1b94e2019bcc9e5b255",
+  "manifestSha256": "COPY_REVIEWED_MANIFEST_HASH_AFTER_SEPARATE_APPROVAL",
+  "publishableKey": "sb_publishable_PLACEHOLDER_NOT_A_SECRET",
+  "developerId": "REVIEWED_HOSTED_DEVELOPER_UUID"
+}

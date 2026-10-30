@@ -18,7 +18,8 @@ try {
     create role authenticated nologin;
     create role service_role nologin bypassrls;
     create schema auth;
-    create table auth.users (id uuid primary key, is_anonymous boolean not null default false);
+    create table auth.users (id uuid primary key, is_anonymous boolean not null default false,
+      banned_until timestamptz, deleted_at timestamptz);
     create function auth.uid() returns uuid language sql stable as $$
       select nullif(current_setting('request.jwt.claim.sub', true), '')::uuid;
     $$;
@@ -32,6 +33,12 @@ try {
     grant usage on schema public, auth to anon, authenticated;
     grant usage on schema storage to anon, authenticated;
     grant select,insert,update,delete on storage.objects to anon,authenticated;
+    -- Stand-in for the managed helper used by migration 005, not a real server.
+    create function storage.allow_any_operation(expected_operations text[]) returns boolean language sql stable as $$
+      select exists(select 1 from unnest(expected_operations) op
+        where regexp_replace(coalesce(current_setting('storage.operation',true),''),'^storage\\.','')
+          =regexp_replace(op,'^storage\\.','') and op<>'');
+    $$;
     grant execute on function auth.uid() to anon, authenticated;
     grant execute on function auth.jwt() to anon, authenticated;
   `);
@@ -41,6 +48,10 @@ try {
     await db.exec(await readFile(resolve(root, 'supabase/migrations', file), 'utf8'));
     console.log(`PASS migration: ${file}`);
   }
+  await db.exec(await readFile(resolve(root, 'supabase/tests/price_approval.sql'), 'utf8'));
+  console.log('PASS rollback-only persistent price-approval security tests');
+  await db.exec(await readFile(resolve(root,'supabase/tests/atomic_product_save.sql'),'utf8'));
+  console.log('PASS atomic product save authorization, confirmation, rollback and stale-version tests');
   await db.exec(await readFile(resolve(root, 'supabase/tests/schema_security.sql'), 'utf8'));
   console.log('PASS local guest, limits, MFA, pricing, idempotency, QR, cancellation, refund, expiry, Storage and retention tests');
   await db.exec('commit; set role earvins_guest_server;');

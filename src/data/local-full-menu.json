@@ -1,0 +1,1661 @@
+{
+  "scope": "OWNER_APPROVED_LOCAL_PRESENTATION_ONLY",
+  "sourceInventorySha256": "b6ea5fc035044dbeb20c5bb9562a8a82e93bfeda7932499a408f88765b31b319",
+  "checkoutEnabled": false,
+  "sections": [
+    {
+      "id": "pdf-section-01",
+      "name": "Pasta",
+      "sort_order": 0,
+      "is_active": true
+    },
+    {
+      "id": "pdf-section-02",
+      "name": "Cakes",
+      "sort_order": 1,
+      "is_active": true
+    },
+    {
+      "id": "pdf-section-03",
+      "name": "Croissant / Sandwiches",
+      "sort_order": 2,
+      "is_active": true
+    },
+    {
+      "id": "pdf-section-04",
+      "name": "Belgian Waffle",
+      "sort_order": 3,
+      "is_active": true
+    },
+    {
+      "id": "pdf-section-05",
+      "name": "Pastries / Cookies",
+      "sort_order": 4,
+      "is_active": true
+    },
+    {
+      "id": "pdf-section-06",
+      "name": "Egg Creme Series",
+      "sort_order": 5,
+      "is_active": true
+    },
+    {
+      "id": "pdf-section-07",
+      "name": "Sweet New Additions",
+      "sort_order": 6,
+      "is_active": true
+    },
+    {
+      "id": "pdf-section-08",
+      "name": "Seasonal Drinks",
+      "sort_order": 7,
+      "is_active": true
+    },
+    {
+      "id": "pdf-section-09",
+      "name": "Fruit Soda",
+      "sort_order": 8,
+      "is_active": true
+    },
+    {
+      "id": "pdf-section-10",
+      "name": "Ice Blended",
+      "sort_order": 9,
+      "is_active": true
+    },
+    {
+      "id": "pdf-section-11",
+      "name": "Non-Coffee",
+      "sort_order": 10,
+      "is_active": true
+    },
+    {
+      "id": "pdf-section-12",
+      "name": "Iced Coffee",
+      "sort_order": 11,
+      "is_active": true
+    },
+    {
+      "id": "pdf-section-13",
+      "name": "Hot Coffee",
+      "sort_order": 12,
+      "is_active": true
+    },
+    {
+      "id": "pdf-section-14",
+      "name": "Signature Coffee",
+      "sort_order": 13,
+      "is_active": true
+    }
+  ],
+  "products": [
+    {
+      "id": "ec130dbd-82f6-5f88-b742-8b530d442787",
+      "name": "Spaghetti",
+      "category": "Pasta",
+      "menuSectionId": "pdf-section-01",
+      "menuSection": "Pasta",
+      "description": "Classic pasta in rich tomato sauce.",
+      "price": 100,
+      "image": "/images/local-full-menu/ec130dbd-82f6-5f88-b742-8b530d442787.webp"
+    },
+    {
+      "id": "f0431f89-9690-5f9f-a940-747703255f26",
+      "name": "Carbonara",
+      "category": "Pasta",
+      "menuSectionId": "pdf-section-01",
+      "menuSection": "Pasta",
+      "description": "Creamy pasta with savory sauce and cheese.",
+      "price": 130,
+      "image": "/images/local-full-menu/f0431f89-9690-5f9f-a940-747703255f26.webp"
+    },
+    {
+      "id": "7482b214-742b-5dfc-92e7-3ed8697c7959",
+      "name": "Pesto Pasta",
+      "category": "Pasta",
+      "menuSectionId": "pdf-section-01",
+      "menuSection": "Pasta",
+      "description": "Pasta tossed in fresh basil pesto sauce.",
+      "price": 150,
+      "image": "/images/local-full-menu/7482b214-742b-5dfc-92e7-3ed8697c7959.webp"
+    },
+    {
+      "id": "cb5b1ab6-059e-52b3-8d07-e818a9010e5b",
+      "name": "Creamy Truffle",
+      "category": "Pasta",
+      "menuSectionId": "pdf-section-01",
+      "menuSection": "Pasta",
+      "description": "Creamy pasta infused with aromatic truffle flavor.",
+      "price": 190,
+      "image": "/images/local-full-menu/cb5b1ab6-059e-52b3-8d07-e818a9010e5b.webp"
+    },
+    {
+      "id": "4c6f7e96-8933-53d7-8c62-bd6d5d03ccca",
+      "name": "Tiramisu",
+      "category": "Pastries",
+      "menuSectionId": "pdf-section-02",
+      "menuSection": "Cakes",
+      "description": "Coffee-soaked cake layered with cream and cocoa.",
+      "price": 120,
+      "image": "/images/local-full-menu/4c6f7e96-8933-53d7-8c62-bd6d5d03ccca.webp"
+    },
+    {
+      "id": "3b552860-5e1a-5618-a412-139442e6876d",
+      "name": "Biscoff",
+      "category": "Pastries",
+      "menuSectionId": "pdf-section-02",
+      "menuSection": "Cakes",
+      "description": "Creamy cake with caramelized biscuit flavor.",
+      "price": 150,
+      "image": "/images/local-full-menu/3b552860-5e1a-5618-a412-139442e6876d.webp"
+    },
+    {
+      "id": "f8102dd3-2a3c-5e79-815d-a97a29598020",
+      "name": "Tiramisu Matcha",
+      "category": "Pastries",
+      "menuSectionId": "pdf-section-02",
+      "menuSection": "Cakes",
+      "description": "Coffee-soaked cake layered with cream and matcha.",
+      "price": 120,
+      "image": "/images/local-full-menu/f8102dd3-2a3c-5e79-815d-a97a29598020.webp"
+    },
+    {
+      "id": "02900c7a-bfa7-54a0-952b-5a0eb78c3473",
+      "name": "Butter Croissant",
+      "category": "Sandwiches",
+      "menuSectionId": "pdf-section-03",
+      "menuSection": "Croissant / Sandwiches",
+      "description": "Classic flaky croissant with rich buttery layers.",
+      "price": 70,
+      "image": "/images/local-full-menu/02900c7a-bfa7-54a0-952b-5a0eb78c3473.webp"
+    },
+    {
+      "id": "b15e69e3-6c70-51d6-ab07-c24be65f676d",
+      "name": "Ham & Cheese Croissant",
+      "category": "Sandwiches",
+      "menuSectionId": "pdf-section-03",
+      "menuSection": "Croissant / Sandwiches",
+      "description": "Buttery croissant filled with savory ham and melted cheese.",
+      "price": 90,
+      "image": "/images/local-full-menu/b15e69e3-6c70-51d6-ab07-c24be65f676d.webp"
+    },
+    {
+      "id": "dc69e67e-1485-5032-8078-06a0de88e0dc",
+      "name": "Bacon & Cheese Croissant",
+      "category": "Sandwiches",
+      "menuSectionId": "pdf-section-03",
+      "menuSection": "Croissant / Sandwiches",
+      "description": "Crispy bacon and cheese inside a warm flaky croissant.",
+      "price": 90,
+      "image": "/images/local-full-menu/dc69e67e-1485-5032-8078-06a0de88e0dc.webp"
+    },
+    {
+      "id": "c58af6e8-4c45-506a-8750-3a9e2ca29227",
+      "name": "Tuna Croissant",
+      "category": "Sandwiches",
+      "menuSectionId": "pdf-section-03",
+      "menuSection": "Croissant / Sandwiches",
+      "description": "Croissant filled with creamy seasoned tuna.",
+      "price": 90,
+      "image": "/images/local-full-menu/c58af6e8-4c45-506a-8750-3a9e2ca29227.webp"
+    },
+    {
+      "id": "f418818d-9235-5c78-8a23-05f91dcf328a",
+      "name": "Clubhouse",
+      "category": "Sandwiches",
+      "menuSectionId": "pdf-section-03",
+      "menuSection": "Croissant / Sandwiches",
+      "description": "Loaded sandwich with meat, veggies, and sauce on toasted bread.",
+      "price": 195,
+      "image": "/images/local-full-menu/f418818d-9235-5c78-8a23-05f91dcf328a.webp"
+    },
+    {
+      "id": "f6ee38fc-e97a-54f8-902a-91fa77aecd22",
+      "name": "Tuna Sandwich",
+      "category": "Sandwiches",
+      "menuSectionId": "pdf-section-03",
+      "menuSection": "Croissant / Sandwiches",
+      "description": "Creamy tuna filling served on soft bread for a light bite.",
+      "price": 80,
+      "image": "/images/local-full-menu/f6ee38fc-e97a-54f8-902a-91fa77aecd22.webp"
+    },
+    {
+      "id": "83bebe4f-3d66-5a6a-97a8-9803f4476874",
+      "name": "Classic Waffle",
+      "category": "Pastries",
+      "menuSectionId": "pdf-section-04",
+      "menuSection": "Belgian Waffle",
+      "description": "Golden waffle served warm and fluffy.",
+      "price": 100,
+      "image": "/images/local-full-menu/83bebe4f-3d66-5a6a-97a8-9803f4476874.webp"
+    },
+    {
+      "id": "39124a1b-dee3-5ed8-a715-8d6da11a44f4",
+      "name": "Nutella Waffle",
+      "category": "Pastries",
+      "menuSectionId": "pdf-section-04",
+      "menuSection": "Belgian Waffle",
+      "description": "Warm waffle topped with rich hazelnut chocolate spread.",
+      "price": 120,
+      "image": "/images/local-full-menu/39124a1b-dee3-5ed8-a715-8d6da11a44f4.webp"
+    },
+    {
+      "id": "5703110e-c0e3-5237-88cf-57e86a5e242f",
+      "name": "Banana Walnut Waffle",
+      "category": "Pastries",
+      "menuSectionId": "pdf-section-04",
+      "menuSection": "Belgian Waffle",
+      "description": "Waffle topped with banana slices and crunchy walnuts.",
+      "price": 110,
+      "image": "/images/local-full-menu/5703110e-c0e3-5237-88cf-57e86a5e242f.webp"
+    },
+    {
+      "id": "3053d9cb-d800-5b7a-b6cc-456cc5ca5363",
+      "name": "Chocolate Chip Waffle",
+      "category": "Pastries",
+      "menuSectionId": "pdf-section-04",
+      "menuSection": "Belgian Waffle",
+      "description": "Fluffy waffle loaded with sweet chocolate chips.",
+      "price": 110,
+      "image": "/images/local-full-menu/3053d9cb-d800-5b7a-b6cc-456cc5ca5363.webp"
+    },
+    {
+      "id": "44cc9120-d288-5064-ad3c-88f46aae49fc",
+      "name": "Biscoff Waffle",
+      "category": "Pastries",
+      "menuSectionId": "pdf-section-04",
+      "menuSection": "Belgian Waffle",
+      "description": "Waffle topped with caramelized biscuit spread.",
+      "price": 120,
+      "image": "/images/local-full-menu/44cc9120-d288-5064-ad3c-88f46aae49fc.webp"
+    },
+    {
+      "id": "18210a0e-a90e-55cd-8c1e-34c7023fa652",
+      "name": "Caramel Waffle",
+      "category": "Pastries",
+      "menuSectionId": "pdf-section-04",
+      "menuSection": "Belgian Waffle",
+      "description": "Warm waffle drizzled with sweet caramel sauce.",
+      "price": 110,
+      "image": "/images/local-full-menu/18210a0e-a90e-55cd-8c1e-34c7023fa652.webp"
+    },
+    {
+      "id": "63a67de9-a7d8-53f1-ad08-4c6b6089df54",
+      "name": "Cinnamon Roll",
+      "category": "Pastries",
+      "menuSectionId": "pdf-section-05",
+      "menuSection": "Pastries / Cookies",
+      "description": "Soft pastry swirled with cinnamon and sweet glaze.",
+      "price": 70,
+      "image": "/images/local-full-menu/63a67de9-a7d8-53f1-ad08-4c6b6089df54.webp"
+    },
+    {
+      "id": "853b43ea-33ab-5b59-8c10-283a105821c7",
+      "name": "Pain Au Chocolat",
+      "category": "Pastries",
+      "menuSectionId": "pdf-section-05",
+      "menuSection": "Pastries / Cookies",
+      "description": "Buttery pastry filled with rich chocolate.",
+      "price": 60,
+      "image": "/images/local-full-menu/853b43ea-33ab-5b59-8c10-283a105821c7.webp"
+    },
+    {
+      "id": "9ac62468-c769-53f1-ad14-cad467e33da0",
+      "name": "Bibingka",
+      "category": "Pastries",
+      "menuSectionId": "pdf-section-05",
+      "menuSection": "Pastries / Cookies",
+      "description": "Soft Filipino rice cake, slightly sweet and comforting.",
+      "price": 70,
+      "image": "/images/local-full-menu/9ac62468-c769-53f1-ad14-cad467e33da0.webp"
+    },
+    {
+      "id": "114eb57a-9616-53bf-b995-6081377e5b91",
+      "name": "Ensaymada",
+      "category": "Pastries",
+      "menuSectionId": "pdf-section-05",
+      "menuSection": "Pastries / Cookies",
+      "description": "Soft brioche topped with butter and sugar.",
+      "price": 70,
+      "image": "/images/local-full-menu/114eb57a-9616-53bf-b995-6081377e5b91.webp"
+    },
+    {
+      "id": "3b82e1c4-f439-5303-bd99-8a3eabf43f2e",
+      "name": "Banana Bread",
+      "category": "Pastries",
+      "menuSectionId": "pdf-section-05",
+      "menuSection": "Pastries / Cookies",
+      "description": "Moist and fluffy banana loaf made with ripe bananas, lightly sweet and perfectly comforting",
+      "price": 70,
+      "image": "/images/local-full-menu/3b82e1c4-f439-5303-bd99-8a3eabf43f2e.webp"
+    },
+    {
+      "id": "bcd376c9-684b-5aa7-9988-d3d31fa11375",
+      "name": "Choco Muffin",
+      "category": "Pastries",
+      "menuSectionId": "pdf-section-05",
+      "menuSection": "Pastries / Cookies",
+      "description": "Soft chocolate muffin, rich and satisfying.",
+      "price": 60,
+      "image": "/images/local-full-menu/bcd376c9-684b-5aa7-9988-d3d31fa11375.webp"
+    },
+    {
+      "id": "61421626-5c2e-584e-8cf4-46b2a540e168",
+      "name": "Banana Walnut Muffin",
+      "category": "Pastries",
+      "menuSectionId": "pdf-section-05",
+      "menuSection": "Pastries / Cookies",
+      "description": "Banana muffin with crunchy walnut bits.",
+      "price": 70,
+      "image": "/images/local-full-menu/61421626-5c2e-584e-8cf4-46b2a540e168.webp"
+    },
+    {
+      "id": "eb624e04-d97e-58f0-b8d3-484eded882cc",
+      "name": "Cheese Roll",
+      "category": "Pastries",
+      "menuSectionId": "pdf-section-05",
+      "menuSection": "Pastries / Cookies",
+      "description": "Soft bread roll filled with creamy cheese.",
+      "price": 60,
+      "image": "/images/local-full-menu/eb624e04-d97e-58f0-b8d3-484eded882cc.webp"
+    },
+    {
+      "id": "178b61b6-3d12-5ef1-b092-460fba6caf5e",
+      "name": "White Choco Cookies",
+      "category": "Pastries",
+      "menuSectionId": "pdf-section-05",
+      "menuSection": "Pastries / Cookies",
+      "description": "Soft-baked cookie loaded with white chocolate chunks.",
+      "price": 60,
+      "image": "/images/local-full-menu/178b61b6-3d12-5ef1-b092-460fba6caf5e.webp"
+    },
+    {
+      "id": "ea46b70d-d07f-558c-a856-ac3463dfa559",
+      "name": "Red Velvet Cookies",
+      "category": "Pastries",
+      "menuSectionId": "pdf-section-05",
+      "menuSection": "Pastries / Cookies",
+      "description": "Rich red velvet cookie with soft chewy center.",
+      "price": 60,
+      "image": "/images/local-full-menu/ea46b70d-d07f-558c-a856-ac3463dfa559.webp"
+    },
+    {
+      "id": "adafb36f-6c3d-56d7-a123-e808ded4281d",
+      "name": "Cookie A La Mode",
+      "category": "Pastries",
+      "menuSectionId": "pdf-section-05",
+      "menuSection": "Pastries / Cookies",
+      "description": "Warm cookie served with creamy ice cream.",
+      "price": 90,
+      "image": "/images/local-full-menu/adafb36f-6c3d-56d7-a123-e808ded4281d.webp"
+    },
+    {
+      "id": "58e85ceb-618c-53a8-b11c-e1ec88ff811c",
+      "name": "Pistachio Cookie A La Mode",
+      "category": "Pastries",
+      "menuSectionId": "pdf-section-05",
+      "menuSection": "Pastries / Cookies",
+      "description": "Warm pistachio cookie with creamy vanilla ice cream.",
+      "price": 120,
+      "image": "/images/local-full-menu/58e85ceb-618c-53a8-b11c-e1ec88ff811c.webp"
+    },
+    {
+      "id": "a822905e-4947-5fb8-bde0-f2a98d3eda64",
+      "name": "Vietnamese Egg Coffee",
+      "category": "Coffee",
+      "menuSectionId": "pdf-section-06",
+      "menuSection": "Egg Creme Series",
+      "description": "rich vietnamese coffee topped with a smooth, creamy egg foam for a bold and velvety indulgence.",
+      "price": 80,
+      "image": "/images/local-full-menu/a822905e-4947-5fb8-bde0-f2a98d3eda64.webp",
+      "sizes": [
+        {
+          "id": "10a41358-95c8-4a41-857a-fd04b657fe14",
+          "label": "16oz",
+          "price": 80
+        },
+        {
+          "id": "600b787e-f9f5-4d99-904c-daaf780ab918",
+          "label": "22oz",
+          "price": 100
+        }
+      ]
+    },
+    {
+      "id": "fa152e68-a90d-5257-84a8-958b4a43da5f",
+      "name": "Matcha Egg Creme",
+      "category": "Non-coffee",
+      "menuSectionId": "pdf-section-06",
+      "menuSection": "Egg Creme Series",
+      "description": "earthy matcha blended with milk and topped with rich, creamy egg foam for a smooth and delightful green tea treat.",
+      "price": 100,
+      "image": "/images/local-full-menu/fa152e68-a90d-5257-84a8-958b4a43da5f.webp",
+      "sizes": [
+        {
+          "id": "e58c965d-efb5-4bf3-9cb0-b76c4054c612",
+          "label": "16oz",
+          "price": 100
+        },
+        {
+          "id": "5fa63cd9-d406-43fc-b262-6ea2c96d0678",
+          "label": "22oz",
+          "price": 120
+        }
+      ]
+    },
+    {
+      "id": "0679f6ac-1c99-55eb-8f4e-3bf356fb527b",
+      "name": "Ube White Choco",
+      "category": "Pastries",
+      "menuSectionId": "pdf-section-07",
+      "menuSection": "Sweet New Additions",
+      "description": "soft and chewy ube cookie filled with creamy white chocolate.",
+      "price": 90,
+      "image": "/images/local-full-menu/0679f6ac-1c99-55eb-8f4e-3bf356fb527b.webp"
+    },
+    {
+      "id": "21a8bd7a-fee7-591b-9cb7-8d0b6e2954f3",
+      "name": "Smore’s Cookie",
+      "category": "Pastries",
+      "menuSectionId": "pdf-section-07",
+      "menuSection": "Sweet New Additions",
+      "description": "soft and chewy cookie loaded with chocolate chips and gooey toasted marshmallows.",
+      "price": 90,
+      "image": "/images/local-full-menu/21a8bd7a-fee7-591b-9cb7-8d0b6e2954f3.webp"
+    },
+    {
+      "id": "8c94637c-6da9-587f-b428-aa9200b5ab95",
+      "name": "Biscoff Cookie",
+      "category": "Pastries",
+      "menuSectionId": "pdf-section-07",
+      "menuSection": "Sweet New Additions",
+      "description": "freshly baked cookie infused with biscoff flavor and a rich, spiced cookie butter taste.",
+      "price": 90,
+      "image": "/images/local-full-menu/8c94637c-6da9-587f-b428-aa9200b5ab95.webp"
+    },
+    {
+      "id": "47260f63-3fac-56fe-bcab-4d73fcec78b0",
+      "name": "Matcha Cookie",
+      "category": "Pastries",
+      "menuSectionId": "pdf-section-07",
+      "menuSection": "Sweet New Additions",
+      "description": "soft and chewy matcha cookie with a rich earthy flavor and creamy white chocolate.",
+      "price": 80,
+      "image": "/images/local-full-menu/47260f63-3fac-56fe-bcab-4d73fcec78b0.webp"
+    },
+    {
+      "id": "4cd9e27e-d1d7-5602-9e35-364d2559a104",
+      "name": "Nutella Cookie",
+      "category": "Pastries",
+      "menuSectionId": "pdf-section-07",
+      "menuSection": "Sweet New Additions",
+      "description": "soft and chewy chocolate chip cookie drizzled with rich and creamy nutella.",
+      "price": 90,
+      "image": "/images/local-full-menu/4cd9e27e-d1d7-5602-9e35-364d2559a104.webp"
+    },
+    {
+      "id": "ee2f5d5e-354e-5016-8439-cc5d284751b8",
+      "name": "Pistachio Cookie",
+      "category": "Pastries",
+      "menuSectionId": "pdf-section-07",
+      "menuSection": "Sweet New Additions",
+      "description": "soft and chewy cookie loaded with crunchy pistachios and rich chocolate chunks for the perfect nutty and chocolatey treat.",
+      "price": 105,
+      "image": "/images/local-full-menu/ee2f5d5e-354e-5016-8439-cc5d284751b8.webp"
+    },
+    {
+      "id": "908acfa1-7f3e-52ea-a1ff-75bb7cdf3c97",
+      "name": "Dubai Chewy Chocolate",
+      "category": "Pastries",
+      "menuSectionId": "pdf-section-07",
+      "menuSection": "Sweet New Additions",
+      "description": "rich chocolate treat with a chewy texture and a delicious pistachio kunafa filling.",
+      "price": 120,
+      "image": "/images/local-full-menu/908acfa1-7f3e-52ea-a1ff-75bb7cdf3c97.webp"
+    },
+    {
+      "id": "4957b26b-d384-53eb-b806-915283508beb",
+      "name": "Ube Milk",
+      "category": "Non-coffee",
+      "menuSectionId": "pdf-section-08",
+      "menuSection": "Seasonal Drinks",
+      "description": "Creamy milk blended with rich, sweet ube for a smooth and comforting purple treat.",
+      "price": 80,
+      "image": "/images/local-full-menu/4957b26b-d384-53eb-b806-915283508beb.webp",
+      "sizes": [
+        {
+          "id": "358d92ad-40f5-4aa2-99b2-78939c8331e4",
+          "label": "16oz",
+          "price": 80
+        },
+        {
+          "id": "f1cfe36d-883d-4f41-b38c-ebeaec8b9fc5",
+          "label": "22oz",
+          "price": 100
+        }
+      ]
+    },
+    {
+      "id": "5834cb3b-95ff-5060-9bb0-6fc906802f10",
+      "name": "Ube Latte",
+      "category": "Coffee",
+      "menuSectionId": "pdf-section-08",
+      "menuSection": "Seasonal Drinks",
+      "description": "Espresso meets creamy ube and milk for a perfectly balanced sweet and bold flavor.",
+      "price": 100,
+      "image": "/images/local-full-menu/5834cb3b-95ff-5060-9bb0-6fc906802f10.webp",
+      "sizes": [
+        {
+          "id": "5df16bd5-a898-4c70-aa73-aa5011015437",
+          "label": "16oz",
+          "price": 100
+        },
+        {
+          "id": "05bb65fc-e144-4dbc-9c3e-e5114ed61ae8",
+          "label": "22oz",
+          "price": 120
+        }
+      ]
+    },
+    {
+      "id": "a196159c-5af5-528c-a811-775ab2b3f6a4",
+      "name": "Lychee Soda",
+      "category": "Non-coffee",
+      "menuSectionId": "pdf-section-09",
+      "menuSection": "Fruit Soda",
+      "description": "Sweet and floral lychee flavor mixed with sparkling soda for a refreshing tropical sip.",
+      "price": 50,
+      "image": "/images/local-full-menu/a196159c-5af5-528c-a811-775ab2b3f6a4.webp",
+      "sizes": [
+        {
+          "id": "c8b8e0e3-a76d-44d0-987a-9834ee309f1e",
+          "label": "16oz",
+          "price": 50
+        },
+        {
+          "id": "05dcf9b5-bc8d-4b06-89d8-adfe4d4b1409",
+          "label": "22oz",
+          "price": 70
+        }
+      ]
+    },
+    {
+      "id": "625a47a0-5a04-5415-9c81-567063aa9ea1",
+      "name": "Lemon Fruit Soda",
+      "category": "Non-coffee",
+      "menuSectionId": "pdf-section-09",
+      "menuSection": "Fruit Soda",
+      "description": "Fizzy lemon drink with a bright citrus kick, light and ultra refreshing.",
+      "price": 50,
+      "image": "/images/local-full-menu/625a47a0-5a04-5415-9c81-567063aa9ea1.webp",
+      "sizes": [
+        {
+          "id": "b3116738-54c5-4350-b147-91bc6a16d0ce",
+          "label": "16oz",
+          "price": 50
+        },
+        {
+          "id": "edeed35c-9146-4ddc-889f-4c0d5fb53d75",
+          "label": "22oz",
+          "price": 70
+        }
+      ]
+    },
+    {
+      "id": "d2ae8eac-ab73-5326-ab7f-914859a6f106",
+      "name": "Green Apple Soda",
+      "category": "Non-coffee",
+      "menuSectionId": "pdf-section-09",
+      "menuSection": "Fruit Soda",
+      "description": "Crisp green apple flavor blended with sparkling soda, sweet and tangy.",
+      "price": 50,
+      "image": "/images/local-full-menu/d2ae8eac-ab73-5326-ab7f-914859a6f106.webp",
+      "sizes": [
+        {
+          "id": "94d7b5b5-fd4e-4110-a85e-589cd75bbf3f",
+          "label": "16oz",
+          "price": 50
+        },
+        {
+          "id": "f1114444-0def-4879-8ec8-daa142a50f1c",
+          "label": "22oz",
+          "price": 70
+        }
+      ]
+    },
+    {
+      "id": "b87b8acd-ed1f-5b9c-8397-c1e27643bd28",
+      "name": "Strawberry Soda",
+      "category": "Non-coffee",
+      "menuSectionId": "pdf-section-09",
+      "menuSection": "Fruit Soda",
+      "description": "Fruity strawberry soda bursting with sweet, refreshing flavor.",
+      "price": 50,
+      "image": "/images/local-full-menu/b87b8acd-ed1f-5b9c-8397-c1e27643bd28.webp",
+      "sizes": [
+        {
+          "id": "195ff681-bd07-4a58-a4e0-5a380aab40db",
+          "label": "16oz",
+          "price": 50
+        },
+        {
+          "id": "0c7513e7-2de0-48af-a474-ef9b5dc8328c",
+          "label": "22oz",
+          "price": 70
+        }
+      ]
+    },
+    {
+      "id": "66053a74-f246-562e-b42c-7d71c854b58f",
+      "name": "Blueberry Soda",
+      "category": "Non-coffee",
+      "menuSectionId": "pdf-section-09",
+      "menuSection": "Fruit Soda",
+      "description": "Sparkling blueberry yogurt-inspired cooler.",
+      "price": 50,
+      "image": "/images/local-full-menu/66053a74-f246-562e-b42c-7d71c854b58f.webp",
+      "sizes": [
+        {
+          "id": "dc39760e-c1e6-4fc6-8b26-c49499aa724f",
+          "label": "16oz",
+          "price": 50
+        },
+        {
+          "id": "11835578-2acd-4dbc-8c5c-55b581064261",
+          "label": "22oz",
+          "price": 70
+        }
+      ]
+    },
+    {
+      "id": "bc89c586-7a31-511e-a564-e0747960dd92",
+      "name": "Mango Soda",
+      "category": "Non-coffee",
+      "menuSectionId": "pdf-section-09",
+      "menuSection": "Fruit Soda",
+      "description": "Tropical mango goodness mixed with soda for a sweet and bubbly refreshment.",
+      "price": 50,
+      "image": "/images/local-full-menu/bc89c586-7a31-511e-a564-e0747960dd92.webp",
+      "sizes": [
+        {
+          "id": "9cbdd09a-042c-4cb9-bd9e-b4aff24206d1",
+          "label": "16oz",
+          "price": 50
+        },
+        {
+          "id": "b01c9afe-a5ef-495a-b525-c44bf9c4319b",
+          "label": "22oz",
+          "price": 70
+        }
+      ]
+    },
+    {
+      "id": "aeca5523-4714-5b2e-91e2-2d2655e055d3",
+      "name": "Peach Mango Soda",
+      "category": "Non-coffee",
+      "menuSectionId": "pdf-section-09",
+      "menuSection": "Fruit Soda",
+      "description": "A tropical mix of peach and mango flavors with a fizzy refreshing finish.",
+      "price": 50,
+      "image": "/images/local-full-menu/aeca5523-4714-5b2e-91e2-2d2655e055d3.webp",
+      "sizes": [
+        {
+          "id": "9d7a9c1b-6dd4-5fbe-a4c5-80c170e88ef8",
+          "label": "8oz",
+          "price": 50
+        },
+        {
+          "id": "b2d1b1ef-ad94-503a-83dd-8d0cdb3b54da",
+          "label": "12oz",
+          "price": 70
+        }
+      ]
+    },
+    {
+      "id": "2f47df16-bfb4-50b9-8668-d57fcc7ba5cc",
+      "name": "Dark Mocha Frost",
+      "category": "Coffee",
+      "menuSectionId": "pdf-section-10",
+      "menuSection": "Ice Blended",
+      "description": "Blended iced dark chocolate coffee, rich and refreshing.",
+      "price": 120,
+      "image": "/images/local-full-menu/2f47df16-bfb4-50b9-8668-d57fcc7ba5cc.webp",
+      "sizes": [
+        {
+          "id": "f74e1b6c-caee-4b55-b4c8-96ed12e74cc1",
+          "label": "16oz",
+          "price": 120
+        },
+        {
+          "id": "61706c9b-2861-42f0-9d62-3de12c92b11e",
+          "label": "22oz",
+          "price": 140
+        }
+      ]
+    },
+    {
+      "id": "1d7481c0-8506-5794-8277-feb064a42310",
+      "name": "Cookies & Cream Frost",
+      "category": "Non-coffee",
+      "menuSectionId": "pdf-section-10",
+      "menuSection": "Ice Blended",
+      "description": "SCreamy blended drink loaded with cookie goodness.",
+      "price": 120,
+      "image": "/images/local-full-menu/1d7481c0-8506-5794-8277-feb064a42310.webp",
+      "sizes": [
+        {
+          "id": "a024f355-456e-4d88-9a4a-fc6527cbcc06",
+          "label": "16oz",
+          "price": 120
+        },
+        {
+          "id": "23ed71be-f453-443d-bc78-906a09e0273f",
+          "label": "22oz",
+          "price": 140
+        }
+      ]
+    },
+    {
+      "id": "d0b83871-2c87-5c3c-88be-700b92a18259",
+      "name": "Java Chip Frost",
+      "category": "Coffee",
+      "menuSectionId": "pdf-section-10",
+      "menuSection": "Ice Blended",
+      "description": "Coffee frappe blended with chocolate chips for extra texture.",
+      "price": 120,
+      "image": "/images/local-full-menu/d0b83871-2c87-5c3c-88be-700b92a18259.webp",
+      "sizes": [
+        {
+          "id": "bcf2d419-0f10-4e09-ad07-4fc6e6dd8d4f",
+          "label": "16oz",
+          "price": 120
+        },
+        {
+          "id": "f795cab4-d26b-4cb0-a365-a7f410d1993c",
+          "label": "22oz",
+          "price": 140
+        }
+      ]
+    },
+    {
+      "id": "1f653470-df05-5fa4-90c3-b270c9487049",
+      "name": "Nutty Choco Frost",
+      "category": "Non-coffee",
+      "menuSectionId": "pdf-section-10",
+      "menuSection": "Ice Blended",
+      "description": "Chocolate blended drink with nutty flavor notes.",
+      "price": 120,
+      "image": "/images/local-full-menu/1f653470-df05-5fa4-90c3-b270c9487049.webp",
+      "sizes": [
+        {
+          "id": "8a826463-fcd2-4c56-b99d-9b3688f75f21",
+          "label": "16oz",
+          "price": 120
+        },
+        {
+          "id": "d49fea5d-f610-49ac-ac7b-933ca78a7bd0",
+          "label": "22oz",
+          "price": 140
+        }
+      ]
+    },
+    {
+      "id": "0f980f99-8c9b-532e-a5c6-aa319498297c",
+      "name": "Strawberries & Cream Frost",
+      "category": "Non-coffee",
+      "menuSectionId": "pdf-section-10",
+      "menuSection": "Ice Blended",
+      "description": "Fruity soda blended with creamy strawberry flavor.",
+      "price": 120,
+      "image": "/images/local-full-menu/0f980f99-8c9b-532e-a5c6-aa319498297c.webp",
+      "sizes": [
+        {
+          "id": "e8004f50-747c-45dc-9d9a-12a6ea64c64c",
+          "label": "16oz",
+          "price": 120
+        },
+        {
+          "id": "0c0c4638-2012-4011-aa1a-7618a4cc3107",
+          "label": "22oz",
+          "price": 140
+        }
+      ]
+    },
+    {
+      "id": "1a8c301c-3adc-587b-8b4a-c5c020e3b621",
+      "name": "Matcha Frost",
+      "category": "Non-coffee",
+      "menuSectionId": "pdf-section-10",
+      "menuSection": "Ice Blended",
+      "description": "Refreshing lightly fizzy matcha-based drink.",
+      "price": 115,
+      "image": "/images/local-full-menu/1a8c301c-3adc-587b-8b4a-c5c020e3b621.webp",
+      "sizes": [
+        {
+          "id": "af9fdc75-bd8c-4b64-a2f0-d82400ad4c81",
+          "label": "16oz",
+          "price": 115
+        },
+        {
+          "id": "acd2f5aa-977b-430e-b5ad-10a320f7f050",
+          "label": "22oz",
+          "price": 130
+        }
+      ]
+    },
+    {
+      "id": "f4bf46e7-062b-5c0a-8b9d-595c8820bbe9",
+      "name": "Blueberry Yogurt Frost",
+      "category": "Non-coffee",
+      "menuSectionId": "pdf-section-10",
+      "menuSection": "Ice Blended",
+      "description": "Sparkling blueberry yogurt-inspired cooler.",
+      "price": 120,
+      "image": "/images/local-full-menu/f4bf46e7-062b-5c0a-8b9d-595c8820bbe9.webp",
+      "sizes": [
+        {
+          "id": "2ef14545-225a-43a0-93e7-ab2ede074063",
+          "label": "16oz",
+          "price": 120
+        },
+        {
+          "id": "f300e851-9f69-41e7-a4ee-69e6360a214b",
+          "label": "22oz",
+          "price": 140
+        }
+      ]
+    },
+    {
+      "id": "5736d6fa-8f1f-550e-baaa-1ef77fe8232d",
+      "name": "Mixed Berries Yogurt Frost",
+      "category": "Non-coffee",
+      "menuSectionId": "pdf-section-10",
+      "menuSection": "Ice Blended",
+      "description": "Refreshing berry soda with yogurt-style creaminess.",
+      "price": 120,
+      "image": "/images/local-full-menu/5736d6fa-8f1f-550e-baaa-1ef77fe8232d.webp",
+      "sizes": [
+        {
+          "id": "68b98f5e-c940-4231-84c9-fe7cab4075d3",
+          "label": "16oz",
+          "price": 120
+        },
+        {
+          "id": "8ed7384d-106c-40dc-9bc7-cf0d457ba8f0",
+          "label": "22oz",
+          "price": 140
+        }
+      ]
+    },
+    {
+      "id": "3ea559cf-54e8-5b89-a9cb-21fecf282dc9",
+      "name": "Milo Dinosaur",
+      "category": "Non-coffee",
+      "menuSectionId": "pdf-section-11",
+      "menuSection": "Non-Coffee",
+      "description": "Creamy milk blended with caramelized biscuit flavor.",
+      "price": 90,
+      "image": "/images/local-full-menu/3ea559cf-54e8-5b89-a9cb-21fecf282dc9.webp",
+      "sizes": [
+        {
+          "id": "665aed8e-f6d1-48c6-83de-ccd13b7ff7c5",
+          "label": "16oz",
+          "price": 90
+        },
+        {
+          "id": "196699a1-d540-4b16-b62d-e043330c6e12",
+          "label": "22oz",
+          "price": 100
+        }
+      ]
+    },
+    {
+      "id": "ef637cc2-d7d0-5467-ab81-53d7efe72384",
+      "name": "Biscoff Milk",
+      "category": "Non-coffee",
+      "menuSectionId": "pdf-section-11",
+      "menuSection": "Non-Coffee",
+      "description": "Creamy milk blended with caramelized biscuit flavor.",
+      "price": 110,
+      "image": "/images/local-full-menu/ef637cc2-d7d0-5467-ab81-53d7efe72384.webp",
+      "sizes": [
+        {
+          "id": "9308a8d3-2a28-496c-8d6d-fe1cd2aa3882",
+          "label": "16oz",
+          "price": 110
+        },
+        {
+          "id": "88422675-4807-4b98-8254-5e415f2180a4",
+          "label": "22oz",
+          "price": 120
+        }
+      ]
+    },
+    {
+      "id": "e6970f60-383f-5247-9129-6f1bba4289ce",
+      "name": "Iced Matcha Latte",
+      "category": "Non-coffee",
+      "menuSectionId": "pdf-section-11",
+      "menuSection": "Non-Coffee",
+      "description": "Smooth earthy matcha with milk, served iced.",
+      "price": 110,
+      "image": "/images/local-full-menu/e6970f60-383f-5247-9129-6f1bba4289ce.webp",
+      "sizes": [
+        {
+          "id": "dc9f9a85-b55e-4a69-83fb-ae0d92dc318a",
+          "label": "16oz",
+          "price": 110
+        },
+        {
+          "id": "dfabd1a6-bc60-4a94-86a0-d4e7dce612c9",
+          "label": "22oz",
+          "price": 120
+        }
+      ],
+      "sweetnessOptions": [
+        {
+          "id": "f6454297-ba1f-5d2b-9e60-11f339fc71dd",
+          "label": "Original"
+        },
+        {
+          "id": "49e3ddae-ed83-52ff-bd42-fa69b17ecf16",
+          "label": "Less Sweet"
+        },
+        {
+          "id": "6207ba15-73a4-58fd-9229-23611612cd7c",
+          "label": "Sweetest"
+        }
+      ]
+    },
+    {
+      "id": "887c699f-1e7a-574e-8d72-b4840ec137f7",
+      "name": "Strawberries & Matcha Latte",
+      "category": "Non-coffee",
+      "menuSectionId": "pdf-section-11",
+      "menuSection": "Non-Coffee",
+      "description": "Sweet strawberry meets earthy matcha in a creamy layered drink.",
+      "price": 115,
+      "image": "/images/local-full-menu/887c699f-1e7a-574e-8d72-b4840ec137f7.webp",
+      "sizes": [
+        {
+          "id": "244b35c7-e5b8-4d9a-bc09-e9497cf829d0",
+          "label": "16oz",
+          "price": 115
+        },
+        {
+          "id": "3eeffb62-7343-4d34-bc22-ee44aec6947e",
+          "label": "22oz",
+          "price": 130
+        }
+      ]
+    },
+    {
+      "id": "940b7a0e-8e95-5429-8df0-96133f372e8d",
+      "name": "Iced Biscoff Matcha Latte",
+      "category": "Non-coffee",
+      "menuSectionId": "pdf-section-11",
+      "menuSection": "Non-Coffee",
+      "description": "smooth earthy matcha blended with milk and rich biscoff flavor, served over ice for a creamy and indulgent treat.",
+      "price": 120,
+      "image": "/images/local-full-menu/940b7a0e-8e95-5429-8df0-96133f372e8d.webp",
+      "sizes": [
+        {
+          "id": "effca277-8665-5434-9470-7d7a2a0dd063",
+          "label": "16oz",
+          "price": 120
+        },
+        {
+          "id": "1b4ba8e9-92b0-59e6-b21d-7f8572b5b102",
+          "label": "22oz",
+          "price": 140
+        }
+      ]
+    },
+    {
+      "id": "92f2c077-b2a0-58c1-aacb-24c9c90a0479",
+      "name": "Biscoff Latte",
+      "category": "Coffee",
+      "menuSectionId": "pdf-section-12",
+      "menuSection": "Iced Coffee",
+      "description": "Espresso and milk with caramelized biscuit flavor, sweet and cozy.",
+      "price": 120,
+      "image": "/images/local-full-menu/92f2c077-b2a0-58c1-aacb-24c9c90a0479.webp",
+      "sizes": [
+        {
+          "id": "8f17bcf8-f3bb-4d70-beac-4726d5d396f4",
+          "label": "16oz",
+          "price": 120
+        },
+        {
+          "id": "03068a28-7965-4621-a7ed-5767e62ed6ca",
+          "label": "22oz",
+          "price": 140
+        }
+      ]
+    },
+    {
+      "id": "a804510d-7534-5b34-86de-a296f18b9521",
+      "name": "Nutella Latte",
+      "category": "Coffee",
+      "menuSectionId": "pdf-section-12",
+      "menuSection": "Iced Coffee",
+      "description": "Chocolate-hazelnut espresso blend served cold and creamy.",
+      "price": 120,
+      "image": "/images/local-full-menu/a804510d-7534-5b34-86de-a296f18b9521.webp",
+      "sizes": [
+        {
+          "id": "3fa30595-71b9-456f-af0e-7f973186784f",
+          "label": "16oz",
+          "price": 120
+        },
+        {
+          "id": "5707828a-0351-4a4a-9a5c-36893103d65e",
+          "label": "22oz",
+          "price": 140
+        }
+      ]
+    },
+    {
+      "id": "2ae30bc6-9ab6-52e3-bdc4-8c96b7f947d8",
+      "name": "Iced Vietnamese Latte",
+      "category": "Coffee",
+      "menuSectionId": "pdf-section-12",
+      "menuSection": "Iced Coffee",
+      "description": "Strong iced coffee with sweet condensed milk.",
+      "price": 115,
+      "image": "/images/local-full-menu/2ae30bc6-9ab6-52e3-bdc4-8c96b7f947d8.webp",
+      "sizes": [
+        {
+          "id": "dbb389ff-8fdf-4442-aefb-0fd71e29db6f",
+          "label": "16oz",
+          "price": 115
+        },
+        {
+          "id": "b670a21d-bea5-490d-bd6f-d168241acef2",
+          "label": "22oz",
+          "price": 130
+        }
+      ],
+      "sweetnessOptions": [
+        {
+          "id": "db7f9efa-de18-5f7c-bb3b-77fef7190666",
+          "label": "Original"
+        },
+        {
+          "id": "d8bd42f8-90df-5283-8f0e-0f9892ed49f1",
+          "label": "Less Sweet"
+        },
+        {
+          "id": "dde2605c-0d5b-52e0-94cb-f4382c833434",
+          "label": "Sweetest"
+        }
+      ]
+    },
+    {
+      "id": "4f3f934b-2a43-543c-8649-dbad40dbd649",
+      "name": "Spanish Latte",
+      "category": "Coffee",
+      "menuSectionId": "pdf-section-12",
+      "menuSection": "Iced Coffee",
+      "description": "Iced espresso with creamy milk and sweet condensed milk.",
+      "price": 115,
+      "image": "/images/local-full-menu/4f3f934b-2a43-543c-8649-dbad40dbd649.webp",
+      "sizes": [
+        {
+          "id": "9dd0da45-f927-4fbb-9ad5-f3a527e2e319",
+          "label": "16oz",
+          "price": 115
+        },
+        {
+          "id": "f1953e5e-4f90-4d57-a8a0-b2bac0d86446",
+          "label": "22oz",
+          "price": 130
+        }
+      ]
+    },
+    {
+      "id": "75deef4e-8e7b-5a40-a626-0c0ee4978372",
+      "name": "Iced Hazelnut Latte",
+      "category": "Coffee",
+      "menuSectionId": "pdf-section-12",
+      "menuSection": "Iced Coffee",
+      "description": "Refreshing iced latte infused with hazelnut goodness.",
+      "price": 115,
+      "image": "/images/local-full-menu/75deef4e-8e7b-5a40-a626-0c0ee4978372.webp",
+      "sizes": [
+        {
+          "id": "6ef4b477-c70a-4a81-bec0-ea8e8b802e9c",
+          "label": "16oz",
+          "price": 115
+        },
+        {
+          "id": "3ba38f8f-4dfd-4380-a9ae-91b824a6f7c2",
+          "label": "22oz",
+          "price": 130
+        }
+      ]
+    },
+    {
+      "id": "7068c125-6187-5350-891f-8443e27107ad",
+      "name": "Iced Seasalt Latte",
+      "category": "Coffee",
+      "menuSectionId": "pdf-section-12",
+      "menuSection": "Iced Coffee",
+      "description": "Creamy iced coffee topped with lightly salted cream.",
+      "price": 115,
+      "image": "/images/local-full-menu/7068c125-6187-5350-891f-8443e27107ad.webp",
+      "sizes": [
+        {
+          "id": "c2a81a4a-7f95-48a4-8c62-6d95a0f3f77a",
+          "label": "16oz",
+          "price": 115
+        },
+        {
+          "id": "22db58d6-a046-402c-bbe5-0bac1c50eb8b",
+          "label": "22oz",
+          "price": 130
+        }
+      ]
+    },
+    {
+      "id": "d75160ac-ae11-5e95-b644-cb304a55ebb4",
+      "name": "Caramel Macchiato",
+      "category": "Coffee",
+      "menuSectionId": "pdf-section-12",
+      "menuSection": "Iced Coffee",
+      "description": "Layered iced espresso, milk, and caramel drizzle.",
+      "price": 115,
+      "image": "/images/local-full-menu/d75160ac-ae11-5e95-b644-cb304a55ebb4.webp",
+      "sizes": [
+        {
+          "id": "07270911-38c4-54b8-b7b5-c4af0217b389",
+          "label": "8oz",
+          "price": 115
+        },
+        {
+          "id": "85ecfbce-c2bc-5af3-a5c0-b8bb28e5a782",
+          "label": "12oz",
+          "price": 130
+        }
+      ]
+    },
+    {
+      "id": "d3b4f94f-44a4-5dc4-a63a-f099cd4b2c21",
+      "name": "Iced Americano",
+      "category": "Coffee",
+      "menuSectionId": "pdf-section-12",
+      "menuSection": "Iced Coffee",
+      "description": "Chilled espresso and water served over ice for a crisp coffee kick.",
+      "price": 90,
+      "image": "/images/local-full-menu/d3b4f94f-44a4-5dc4-a63a-f099cd4b2c21.webp",
+      "sizes": [
+        {
+          "id": "ec97bfb6-5828-4347-b3db-f782415e022c",
+          "label": "16oz",
+          "price": 90
+        },
+        {
+          "id": "4f8f89af-1b50-48e5-8a00-53ef84026b14",
+          "label": "22oz",
+          "price": 100
+        }
+      ],
+      "sweetnessOptions": [
+        {
+          "id": "f430303c-a1e0-5bdf-ac26-afc33ebbf70a",
+          "label": "Original"
+        },
+        {
+          "id": "cfbaf861-da2e-584d-b76a-3590a00c0425",
+          "label": "Less Sweet"
+        },
+        {
+          "id": "a1c722ac-b052-51a6-845f-987c4e30c86a",
+          "label": "Sweetest"
+        }
+      ]
+    },
+    {
+      "id": "1ef7a313-d2b1-57f4-8d35-00a699b29dbb",
+      "name": "Cold Brew",
+      "category": "Coffee",
+      "menuSectionId": "pdf-section-12",
+      "menuSection": "Iced Coffee",
+      "description": "Slow-brewed coffee served cold with smooth flavor options.",
+      "price": 95,
+      "image": "/images/local-full-menu/1ef7a313-d2b1-57f4-8d35-00a699b29dbb.webp",
+      "sizes": [
+        {
+          "id": "68148f92-0cf1-47c4-8bca-e67daf0acad5",
+          "label": "16oz",
+          "price": 95
+        },
+        {
+          "id": "7c0f56bf-aa18-403c-b9cf-aee4a44bce26",
+          "label": "22oz",
+          "price": 105
+        }
+      ],
+      "presentationNote": "Shown flavors: Hazelnut, Vanilla, Almond. Flavor selection and pricing need confirmation before cart use.",
+      "customizationBlocked": true
+    },
+    {
+      "id": "fe0dc64a-dc70-5c87-bfb7-85c5a774e80d",
+      "name": "Iced Cappuccino",
+      "category": "Coffee",
+      "menuSectionId": "pdf-section-12",
+      "menuSection": "Iced Coffee",
+      "description": "Iced espresso with milk and foam, refreshing and creamy.",
+      "price": 105,
+      "image": "/images/local-full-menu/fe0dc64a-dc70-5c87-bfb7-85c5a774e80d.webp",
+      "sizes": [
+        {
+          "id": "0756b46d-b32f-481c-90b5-5905ed7862a3",
+          "label": "16oz",
+          "price": 105
+        },
+        {
+          "id": "d7477a72-bffe-4dc1-97fb-ace84241ea92",
+          "label": "22oz",
+          "price": 115
+        }
+      ]
+    },
+    {
+      "id": "476d25c5-8601-50ef-ab69-bae70e8358d2",
+      "name": "Iced Latte",
+      "category": "Coffee",
+      "menuSectionId": "pdf-section-12",
+      "menuSection": "Iced Coffee",
+      "description": "Espresso and chilled milk over ice for a smooth refreshing drink.",
+      "price": 110,
+      "image": "/images/local-full-menu/476d25c5-8601-50ef-ab69-bae70e8358d2.webp",
+      "sizes": [
+        {
+          "id": "3256c22c-43a5-42b6-967e-4906cd7fd097",
+          "label": "16oz",
+          "price": 110
+        },
+        {
+          "id": "cd640af5-6d47-402a-a40d-feffbd782850",
+          "label": "22oz",
+          "price": 120
+        }
+      ],
+      "sweetnessOptions": [
+        {
+          "id": "d5b63fb7-6d78-58ba-b192-4f6c18b6c117",
+          "label": "Original"
+        },
+        {
+          "id": "5fe4d7c9-c4f1-5982-ac7d-fb9bf6565a78",
+          "label": "Less Sweet"
+        },
+        {
+          "id": "5fa91adc-53f7-5fa9-829d-d57e941ade74",
+          "label": "Sweetest"
+        }
+      ]
+    },
+    {
+      "id": "9141d87f-4def-51ab-9168-2c58e5c2ffb1",
+      "name": "Iced Dark Mocha",
+      "category": "Coffee",
+      "menuSectionId": "pdf-section-12",
+      "menuSection": "Iced Coffee",
+      "description": "Cold espresso with dark chocolate and milk, rich and cooling.",
+      "price": 115,
+      "image": "/images/local-full-menu/9141d87f-4def-51ab-9168-2c58e5c2ffb1.webp",
+      "sizes": [
+        {
+          "id": "28d40d93-5c87-47a6-b46b-4906a28e909b",
+          "label": "16oz",
+          "price": 115
+        },
+        {
+          "id": "5ebcff7b-9892-44a6-b931-1a621662bc1e",
+          "label": "22oz",
+          "price": 130
+        }
+      ]
+    },
+    {
+      "id": "f09a166c-650b-5f5a-9f0a-56257a67f35f",
+      "name": "Iced White Mocha",
+      "category": "Coffee",
+      "menuSectionId": "pdf-section-12",
+      "menuSection": "Iced Coffee",
+      "description": "Iced espresso blended with creamy white chocolate milk.",
+      "price": 115,
+      "image": "/images/local-full-menu/f09a166c-650b-5f5a-9f0a-56257a67f35f.webp",
+      "sizes": [
+        {
+          "id": "162a121d-66fd-42cd-a33b-b988941522a0",
+          "label": "16oz",
+          "price": 115
+        },
+        {
+          "id": "52c2a1a7-32ac-4100-95d6-3f2e76542c0d",
+          "label": "22oz",
+          "price": 130
+        }
+      ]
+    },
+    {
+      "id": "295c8234-5ad4-5661-b428-3a20c6152969",
+      "name": "Americano",
+      "category": "Coffee",
+      "menuSectionId": "pdf-section-13",
+      "menuSection": "Hot Coffee",
+      "description": "Bold espresso diluted with hot water for a smooth, classic black coffee.",
+      "price": 105,
+      "image": "/images/local-full-menu/295c8234-5ad4-5661-b428-3a20c6152969.webp",
+      "sizes": [
+        {
+          "id": "7b5c8362-e6f2-5ec6-a8e7-5a073c036b5e",
+          "label": "8oz",
+          "price": 105
+        },
+        {
+          "id": "d927f11b-5757-5afd-9821-1fd3d6c0d66a",
+          "label": "12oz",
+          "price": 120
+        }
+      ],
+      "sweetnessOptions": [
+        {
+          "id": "84b6387e-3f1b-5111-bfc2-8a983a6900cc",
+          "label": "Original"
+        },
+        {
+          "id": "7680999f-df1b-59c8-b940-d3649502ba32",
+          "label": "Less Sweet"
+        },
+        {
+          "id": "54b7839e-f98f-56e4-93ae-ec66e059224a",
+          "label": "Sweetest"
+        }
+      ]
+    },
+    {
+      "id": "43236afc-76f9-5b98-b054-8b078e24d97d",
+      "name": "Cappuccino",
+      "category": "Coffee",
+      "menuSectionId": "pdf-section-13",
+      "menuSection": "Hot Coffee",
+      "description": "Espresso with steamed milk and thick foam for a rich, balanced cup.",
+      "price": 110,
+      "image": "/images/local-full-menu/43236afc-76f9-5b98-b054-8b078e24d97d.webp",
+      "sizes": [
+        {
+          "id": "3cd48da0-1c6c-5a3a-9fe6-737953dea621",
+          "label": "8oz",
+          "price": 110
+        },
+        {
+          "id": "f13de038-b40f-5986-a8af-49f760aa1c23",
+          "label": "12oz",
+          "price": 125
+        }
+      ]
+    },
+    {
+      "id": "b066327f-0090-56d2-b9c8-354e9c9ded5f",
+      "name": "Latte",
+      "category": "Coffee",
+      "menuSectionId": "pdf-section-13",
+      "menuSection": "Hot Coffee",
+      "description": "Smooth espresso blended with creamy steamed milk for a mellow coffee experience.",
+      "price": 90,
+      "image": "/images/local-full-menu/b066327f-0090-56d2-b9c8-354e9c9ded5f.webp",
+      "sizes": [
+        {
+          "id": "957c41fd-abd4-500b-b6c1-f2de63ac3b9d",
+          "label": "8oz",
+          "price": 90
+        },
+        {
+          "id": "a57a4993-29d5-5cfe-9d19-8e2747a59d03",
+          "label": "12oz",
+          "price": 100
+        }
+      ],
+      "sweetnessOptions": [
+        {
+          "id": "c7b88e5e-6ea5-5449-9648-973beba0b1ed",
+          "label": "Original"
+        },
+        {
+          "id": "836e62e1-270d-5506-9fdb-5b3126a8d09e",
+          "label": "Less Sweet"
+        },
+        {
+          "id": "3417ab7a-7df9-50f1-b1fd-388f97ded52f",
+          "label": "Sweetest"
+        }
+      ]
+    },
+    {
+      "id": "68c6d5a2-1256-516a-936d-00c7027b5843",
+      "name": "Dark Mocha",
+      "category": "Coffee",
+      "menuSectionId": "pdf-section-13",
+      "menuSection": "Hot Coffee",
+      "description": "Espresso with dark chocolate and milk, rich and deeply indulgent.",
+      "price": 100,
+      "image": "/images/local-full-menu/68c6d5a2-1256-516a-936d-00c7027b5843.webp",
+      "sizes": [
+        {
+          "id": "cea48e00-d43b-5fb7-a789-6fba8413c8a3",
+          "label": "8oz",
+          "price": 100
+        },
+        {
+          "id": "2ffbd21a-1c9c-560e-9c2d-6106644edd76",
+          "label": "12oz",
+          "price": 115
+        }
+      ]
+    },
+    {
+      "id": "3c13ec5d-2835-55b6-aac9-ae68b2e9e3cd",
+      "name": "White Mocha",
+      "category": "Coffee",
+      "menuSectionId": "pdf-section-13",
+      "menuSection": "Hot Coffee",
+      "description": "Espresso mixed with white chocolate and steamed milk, sweet and creamy.",
+      "price": 100,
+      "image": "/images/local-full-menu/3c13ec5d-2835-55b6-aac9-ae68b2e9e3cd.webp",
+      "sizes": [
+        {
+          "id": "2122ba02-22ab-51cc-916d-ed57f0893952",
+          "label": "8oz",
+          "price": 100
+        },
+        {
+          "id": "792fd56b-dcc3-55e5-bba4-9752366b68fb",
+          "label": "12oz",
+          "price": 115
+        }
+      ]
+    },
+    {
+      "id": "e88e0ae3-1cd6-516b-bcfa-014c54c4edca",
+      "name": "Vietnamese Latte",
+      "category": "Coffee",
+      "menuSectionId": "pdf-section-13",
+      "menuSection": "Hot Coffee",
+      "description": "Strong coffee with sweet condensed milk, bold and silky.",
+      "price": 100,
+      "image": "/images/local-full-menu/e88e0ae3-1cd6-516b-bcfa-014c54c4edca.webp",
+      "sizes": [
+        {
+          "id": "93c672fb-4a5d-507d-b384-feccfb385e51",
+          "label": "8oz",
+          "price": 100
+        },
+        {
+          "id": "5b9039c2-1267-503f-8c17-81a8fc1bb185",
+          "label": "12oz",
+          "price": 115
+        }
+      ]
+    },
+    {
+      "id": "56ef565d-b05a-5630-b9a5-e6c929b99f61",
+      "name": "Spanish Latte",
+      "category": "Coffee",
+      "menuSectionId": "pdf-section-13",
+      "menuSection": "Hot Coffee",
+      "description": "Espresso with milk and condensed milk for a sweet, smooth finish.",
+      "price": 100,
+      "image": "/images/local-full-menu/56ef565d-b05a-5630-b9a5-e6c929b99f61.webp",
+      "sizes": [
+        {
+          "id": "774315b3-8ad9-560d-8b0a-33874cd708b9",
+          "label": "8oz",
+          "price": 100
+        },
+        {
+          "id": "0e765878-b2eb-580b-955a-d066df399d81",
+          "label": "12oz",
+          "price": 115
+        }
+      ]
+    },
+    {
+      "id": "1ac6dbaf-54f9-54b3-b8bb-258c3e36f152",
+      "name": "Hazelnut Latte",
+      "category": "Coffee",
+      "menuSectionId": "pdf-section-13",
+      "menuSection": "Hot Coffee",
+      "description": "Creamy latte infused with nutty hazelnut flavor.",
+      "price": 100,
+      "image": "/images/local-full-menu/1ac6dbaf-54f9-54b3-b8bb-258c3e36f152.webp",
+      "sizes": [
+        {
+          "id": "53e11366-7c3e-5de1-8f95-3fe8aa8edb86",
+          "label": "8oz",
+          "price": 100
+        },
+        {
+          "id": "4a31763d-8458-5589-b29a-4061296eeebc",
+          "label": "12oz",
+          "price": 115
+        }
+      ]
+    },
+    {
+      "id": "0e1d57c4-7392-59d4-940e-6d55267222f2",
+      "name": "Sea Salt Latte",
+      "category": "Coffee",
+      "menuSectionId": "pdf-section-13",
+      "menuSection": "Hot Coffee",
+      "description": "Creamy coffee topped with a light sea salt cream for sweet-salty balance.",
+      "price": 100,
+      "image": "/images/local-full-menu/0e1d57c4-7392-59d4-940e-6d55267222f2.webp",
+      "sizes": [
+        {
+          "id": "ede2a4ed-38a4-51fd-a5bd-41dd07bc0efa",
+          "label": "8oz",
+          "price": 100
+        },
+        {
+          "id": "4af6d69a-e897-54a7-8ec2-61993a8ea98f",
+          "label": "12oz",
+          "price": 115
+        }
+      ]
+    },
+    {
+      "id": "d4187386-725e-5dbb-876c-776c3b80bbf0",
+      "name": "Caramel Macchiato",
+      "category": "Coffee",
+      "menuSectionId": "pdf-section-13",
+      "menuSection": "Hot Coffee",
+      "description": "Espresso layered with milk and caramel drizzle, sweet and smooth.",
+      "price": 100,
+      "image": "/images/local-full-menu/d4187386-725e-5dbb-876c-776c3b80bbf0.webp",
+      "sizes": [
+        {
+          "id": "c5d396bf-8f9c-510e-a6db-d515075bd871",
+          "label": "8oz",
+          "price": 100
+        },
+        {
+          "id": "bffc2626-67b3-5f0f-ba20-ea99638ddfbc",
+          "label": "12oz",
+          "price": 115
+        }
+      ]
+    },
+    {
+      "id": "3889ff5f-d9cb-5cc1-858b-fc120f04b77e",
+      "name": "Matcha Latte",
+      "category": "Non-coffee",
+      "menuSectionId": "pdf-section-13",
+      "menuSection": "Hot Coffee",
+      "description": "Premium matcha blended with steamed milk for a smooth earthy drink.",
+      "price": 90,
+      "image": "/images/local-full-menu/3889ff5f-d9cb-5cc1-858b-fc120f04b77e.webp",
+      "sizes": [
+        {
+          "id": "26bdbbc8-26db-59e6-baa8-939c71ca7790",
+          "label": "8oz",
+          "price": 90
+        },
+        {
+          "id": "9864553b-07fb-565c-a33c-229fc406ddd6",
+          "label": "12oz",
+          "price": 110
+        }
+      ]
+    },
+    {
+      "id": "c962cfc9-5638-5473-8105-ce7662cf998c",
+      "name": "Earvin’s Brew",
+      "category": "Coffee",
+      "menuSectionId": "pdf-section-14",
+      "menuSection": "Signature Coffee",
+      "description": "Earvins Brew Special / Premium Roast (Hot/Ice)",
+      "price": 120,
+      "image": "/images/local-full-menu/c962cfc9-5638-5473-8105-ce7662cf998c.webp",
+      "sizes": [
+        {
+          "id": "cf88ce4b-ba14-5dd0-82ce-256618fca625",
+          "label": "8oz",
+          "price": 120
+        },
+        {
+          "id": "17eac313-72c1-5ab8-bff7-310c7b7b61da",
+          "label": "12oz",
+          "price": 130
+        }
+      ],
+      "presentationNote": "Shown temperature choices: Hot / Ice. Temperature selection and pricing need confirmation before cart use.",
+      "customizationBlocked": true
+    },
+    {
+      "id": "3e4f1a55-1b71-59e6-bb2a-ce30749079e5",
+      "name": "The Super Charged",
+      "category": "Coffee",
+      "menuSectionId": "pdf-section-14",
+      "menuSection": "Signature Coffee",
+      "description": "\"25% more coffee , more strength to face the day, fully equipped and fearless.\"",
+      "price": 150,
+      "image": "/images/local-full-menu/3e4f1a55-1b71-59e6-bb2a-ce30749079e5.webp",
+      "sizes": [
+        {
+          "id": "5a614014-76b0-55a7-b37a-2c8459e79825",
+          "label": "12oz",
+          "price": 150
+        },
+        {
+          "id": "782d2317-79d3-5875-a07f-c8b194d9f6df",
+          "label": "22oz",
+          "price": 165
+        }
+      ]
+    }
+  ]
+}

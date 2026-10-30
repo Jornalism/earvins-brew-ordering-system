@@ -1,0 +1,13 @@
+{
+  "status": "PROPOSED_DRAFT_TRANSFER_NOT_EXECUTED",
+  "manifestSha256": "3c760fb568de7f6edf23b5594ff411fb73d285d6b6a906026a5cb0b239e95e16",
+  "products": 112,
+  "flagged": 76,
+  "excludedArchived": 33,
+  "imagesHashed": 112,
+  "totalBytes": 5109806,
+  "pricesChanged": 0,
+  "sourceMutations": 0,
+  "hostedRequests": 0,
+  "ownerPriceApproval": false
+}

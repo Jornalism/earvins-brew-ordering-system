@@ -1,0 +1,27 @@
+{
+  "localTarget": "supabase_db_Earvins-Brew-Website",
+  "manifestSha256": "a33a3dd88a676905fd7f96a2da9572bf719ca36c1851d9832f8455b00d11182e",
+  "migrationSha256": "228710ae52fb139c2a38911cd29cec1b17e37b7900155e01642277a99b39a2c1",
+  "mode": "plan",
+  "categoriesToInsert": 0,
+  "productsToInsert": 0,
+  "tablesToInsert": 0,
+  "tableNumbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "imageSlotsToInsert": 0,
+  "primaryImagesToVerify": 108,
+  "existingTablesPreserved": 8,
+  "reviewEntries": 42,
+  "unresolvedImages": 1,
+  "testBasePrice": 1,
+  "approvedPrices": 0,
+  "availableProducts": 0
+}

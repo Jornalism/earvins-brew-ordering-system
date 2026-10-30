@@ -1,0 +1,319 @@
+{
+  "version": 1,
+  "status": "proposal-not-initialized",
+  "pricesApproved": false,
+  "source": "src/lib/menu.ts",
+  "namespace": "ae3de90c-9714-4e7a-8caf-24253fd8ab81",
+  "categories": [
+    {
+      "name": "Coffee",
+      "slug": "coffee",
+      "id": "a2e7e6f2-ed32-5bf5-8e7a-1243e9397910",
+      "sortOrder": 0
+    },
+    {
+      "name": "Non-coffee",
+      "slug": "non-coffee",
+      "id": "22ea3c8b-0f9b-57f0-9c13-a507938e4bcb",
+      "sortOrder": 1
+    },
+    {
+      "name": "Pastries",
+      "slug": "pastries",
+      "id": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+      "sortOrder": 2
+    },
+    {
+      "name": "Sandwiches",
+      "slug": "sandwiches",
+      "id": "f20e9cee-4747-5673-b382-8e158f7bbdcb",
+      "sortOrder": 3
+    },
+    {
+      "name": "Pasta",
+      "slug": "pasta",
+      "id": "eb200d8d-97dd-53c0-ab3c-9798edcf10b2",
+      "sortOrder": 4
+    },
+    {
+      "name": "Meals",
+      "slug": "meals",
+      "id": "96aceed7-7d13-57d0-bdb0-2f3b83c474cb",
+      "sortOrder": 5
+    },
+    {
+      "name": "Add-ons",
+      "slug": "add-ons",
+      "id": "3e8a8db0-1203-50df-95de-2efd3dfe071b",
+      "sortOrder": 6
+    }
+  ],
+  "products": [
+    {
+      "frontendId": "vietnamese-coffee",
+      "databaseId": "2ae30bc6-9ab6-52e3-bdc4-8c96b7f947d8",
+      "categoryId": "a2e7e6f2-ed32-5bf5-8e7a-1243e9397910",
+      "sourceSnapshot": {
+        "id": "vietnamese-coffee",
+        "name": "Vietnamese Coffee",
+        "category": "Coffee",
+        "description": "Rich coffee, smooth and bold.",
+        "price": 120,
+        "image": "iced vietnamese latte - grab.png",
+        "sizes": [
+          {
+            "label": "16oz",
+            "price": 120
+          },
+          {
+            "label": "22oz",
+            "price": 150
+          }
+        ],
+        "sweetness": true
+      },
+      "sizes": [
+        {
+          "label": "16oz",
+          "price": 120,
+          "id": "81fdb0a1-6e99-56a6-a448-263b8362948c",
+          "sortOrder": 0
+        },
+        {
+          "label": "22oz",
+          "price": 150,
+          "id": "4d917fc8-2dbc-50ad-a79b-71325ab72e95",
+          "sortOrder": 1
+        }
+      ],
+      "sweetness": [
+        {
+          "label": "Original",
+          "id": "d814354a-8617-51e9-9881-feeb766a408b",
+          "sortOrder": 0
+        },
+        {
+          "label": "Less Sweet",
+          "id": "4255bc02-214e-5ebd-badb-f4c815b91473",
+          "sortOrder": 1
+        },
+        {
+          "label": "Sweeter",
+          "id": "8df0eee4-56df-5c33-9bfe-2b0ee689b358",
+          "sortOrder": 2
+        }
+      ],
+      "proposedStoragePath": "products/2ae30bc6-9ab6-52e3-bdc4-8c96b7f947d8/main.webp"
+    },
+    {
+      "frontendId": "iced-latte",
+      "databaseId": "476d25c5-8601-50ef-ab69-bae70e8358d2",
+      "categoryId": "a2e7e6f2-ed32-5bf5-8e7a-1243e9397910",
+      "sourceSnapshot": {
+        "id": "iced-latte",
+        "name": "Iced Latte",
+        "category": "Coffee",
+        "description": "Espresso with smooth, creamy milk.",
+        "price": 120,
+        "image": "iced latte.jpg",
+        "sizes": [
+          {
+            "label": "16oz",
+            "price": 120
+          },
+          {
+            "label": "22oz",
+            "price": 150
+          }
+        ],
+        "sweetness": true
+      },
+      "sizes": [
+        {
+          "label": "16oz",
+          "price": 120,
+          "id": "1e50cd8f-9c81-5d62-bfc4-dfaeb2782d74",
+          "sortOrder": 0
+        },
+        {
+          "label": "22oz",
+          "price": 150,
+          "id": "56f91604-adbe-5ab5-9e67-adcebd893795",
+          "sortOrder": 1
+        }
+      ],
+      "sweetness": [
+        {
+          "label": "Original",
+          "id": "0f407d3d-2855-5362-86e3-36985d109459",
+          "sortOrder": 0
+        },
+        {
+          "label": "Less Sweet",
+          "id": "afb20f93-dbbe-5f23-97c2-bf7b96a1c842",
+          "sortOrder": 1
+        },
+        {
+          "label": "Sweeter",
+          "id": "768182a5-87be-5d30-8154-c9ddcb8fef55",
+          "sortOrder": 2
+        }
+      ],
+      "proposedStoragePath": "products/476d25c5-8601-50ef-ab69-bae70e8358d2/main.webp"
+    },
+    {
+      "frontendId": "iced-matcha",
+      "databaseId": "e6970f60-383f-5247-9129-6f1bba4289ce",
+      "categoryId": "22ea3c8b-0f9b-57f0-9c13-a507938e4bcb",
+      "sourceSnapshot": {
+        "id": "iced-matcha",
+        "name": "Iced Matcha",
+        "category": "Non-coffee",
+        "description": "Smooth and earthy.",
+        "price": 140,
+        "image": "Iced matcha latte from Earvin_s Brew.png",
+        "sizes": [
+          {
+            "label": "16oz",
+            "price": 140
+          },
+          {
+            "label": "22oz",
+            "price": 150
+          }
+        ],
+        "sweetness": true
+      },
+      "sizes": [
+        {
+          "label": "16oz",
+          "price": 140,
+          "id": "121480a3-caf2-5c59-980a-36d775eeddfb",
+          "sortOrder": 0
+        },
+        {
+          "label": "22oz",
+          "price": 150,
+          "id": "3b1445cd-2ed1-5e59-a8e4-9977abba9d7f",
+          "sortOrder": 1
+        }
+      ],
+      "sweetness": [
+        {
+          "label": "Original",
+          "id": "1d2a68d6-40d6-53dc-829f-b89e2d9d063a",
+          "sortOrder": 0
+        },
+        {
+          "label": "Less Sweet",
+          "id": "ebe796c5-123b-509d-872c-56942058eace",
+          "sortOrder": 1
+        },
+        {
+          "label": "Sweeter",
+          "id": "8ae232af-56f0-56d8-b4f9-818325213d16",
+          "sortOrder": 2
+        }
+      ],
+      "proposedStoragePath": "products/e6970f60-383f-5247-9129-6f1bba4289ce/main.webp"
+    },
+    {
+      "frontendId": "ube-milk",
+      "databaseId": "4957b26b-d384-53eb-b806-915283508beb",
+      "categoryId": "22ea3c8b-0f9b-57f0-9c13-a507938e4bcb",
+      "sourceSnapshot": {
+        "id": "ube-milk",
+        "name": "Ube Milk",
+        "category": "Non-coffee",
+        "description": "Creamy milk with a mellow ube finish.",
+        "price": 130,
+        "image": "ube milk.png",
+        "sweetness": true,
+        "soldOut": true
+      },
+      "sizes": [],
+      "sweetness": [
+        {
+          "label": "Original",
+          "id": "fe3de7da-91eb-5616-ba87-7c626e26cc18",
+          "sortOrder": 0
+        },
+        {
+          "label": "Less Sweet",
+          "id": "57881f0d-30c9-5bae-902a-80dad84d216e",
+          "sortOrder": 1
+        },
+        {
+          "label": "Sweeter",
+          "id": "773a9e5f-3c48-5937-a84a-500dcb49d73d",
+          "sortOrder": 2
+        }
+      ],
+      "proposedStoragePath": "products/4957b26b-d384-53eb-b806-915283508beb/main.webp"
+    },
+    {
+      "frontendId": "croissant",
+      "databaseId": "02900c7a-bfa7-54a0-952b-5a0eb78c3473",
+      "categoryId": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+      "sourceSnapshot": {
+        "id": "croissant",
+        "name": "Croissant",
+        "category": "Pastries",
+        "description": "Buttery and flaky.",
+        "price": 90,
+        "image": "butter croissant.png"
+      },
+      "sizes": [],
+      "sweetness": [],
+      "proposedStoragePath": "products/02900c7a-bfa7-54a0-952b-5a0eb78c3473/main.webp"
+    },
+    {
+      "frontendId": "blueberry-muffin",
+      "databaseId": "37723044-a5b6-5f22-b024-66ebe13ad567",
+      "categoryId": "8caa4963-a7ea-5c11-ae15-a53f10dd6cd2",
+      "sourceSnapshot": {
+        "id": "blueberry-muffin",
+        "name": "Blueberry Muffin",
+        "category": "Pastries",
+        "description": "Moist and flavorful.",
+        "price": 95,
+        "image": "blueberry muffin.png"
+      },
+      "sizes": [],
+      "sweetness": [],
+      "proposedStoragePath": "products/37723044-a5b6-5f22-b024-66ebe13ad567/main.webp"
+    },
+    {
+      "frontendId": "ham-sandwich",
+      "databaseId": "0d41054d-578b-5991-9b59-c1b3e513d9ac",
+      "categoryId": "f20e9cee-4747-5673-b382-8e158f7bbdcb",
+      "sourceSnapshot": {
+        "id": "ham-sandwich",
+        "name": "Ham & Cheese Sandwich",
+        "category": "Sandwiches",
+        "description": "Toasted, warm and satisfying.",
+        "price": 150,
+        "image": "grilled ham and cheese.png"
+      },
+      "sizes": [],
+      "sweetness": [],
+      "proposedStoragePath": "products/0d41054d-578b-5991-9b59-c1b3e513d9ac/main.webp"
+    },
+    {
+      "frontendId": "tuna-sandwich",
+      "databaseId": "f6ee38fc-e97a-54f8-902a-91fa77aecd22",
+      "categoryId": "f20e9cee-4747-5673-b382-8e158f7bbdcb",
+      "sourceSnapshot": {
+        "id": "tuna-sandwich",
+        "name": "Tuna Sandwich",
+        "category": "Sandwiches",
+        "description": "A hearty café favorite.",
+        "price": 150,
+        "image": "tuna sandwich.png"
+      },
+      "sizes": [],
+      "sweetness": [],
+      "proposedStoragePath": "products/f6ee38fc-e97a-54f8-902a-91fa77aecd22/main.webp"
+    }
+  ]
+}

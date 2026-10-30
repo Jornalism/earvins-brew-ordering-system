@@ -1,5 +1,12 @@
 -- DISPOSABLE LOCAL DATABASE ONLY. Synthetic Auth rows are not real accounts.
 begin;
+-- Existing local counters are intentionally preserved; do not assume queue 001
+-- is unused after integration runs. Snapshot a relative baseline for fixtures.
+select set_config('earvins_test.queue_base',coalesce((select last_number::text
+  from public.daily_queue_counters where business_date=(clock_timestamp() at time zone 'Asia/Manila')::date),'0'),true);
+create function pg_temp.queue_base() returns integer language sql stable as $$
+  select current_setting('earvins_test.queue_base')::integer;
+$$;
 create function pg_temp.assert_ok(ok boolean,label text) returns void language plpgsql as $$
 begin if ok is distinct from true then raise exception 'FAILED: %',label;end if;end $$;
 create function pg_temp.expect_error(statement text,expected_state text) returns void language plpgsql as $$
@@ -19,6 +26,12 @@ insert into public.products(id,slug,category_id,name,base_price) values
 insert into public.product_sizes(id,product_id,label,price) values('30000000-0000-0000-0000-000000000001','20000000-0000-0000-0000-000000000001','16oz',120);
 insert into public.product_sweetness_options(id,product_id,label) values('40000000-0000-0000-0000-000000000001','20000000-0000-0000-0000-000000000001','Original');
 insert into public.cafe_tables(id,table_number) values('50000000-0000-0000-0000-000000000001',5);
+-- Explicitly approve the synthetic selling-price fixtures, never actual catalog.
+select set_config('request.jwt.claim.sub','00000000-0000-0000-0000-000000000004',true);
+select set_config('request.jwt.claims','{"aal":"aal2"}',true);
+set local role authenticated;
+select public.approve_product_prices(id,price_revision,base_price,true,'Synthetic local regression fixture selling-price review') from public.products;
+reset role;
 -- Deterministic access helpers keep test credentials and generated IDs out of output.
 create function pg_temp.submit(key_suffix integer,guest_name text default 'guest-a',extra jsonb default null) returns public.orders language plpgsql as $$
 declare q uuid; body jsonb;
@@ -28,7 +41,7 @@ begin
   return private.place_order(sha256(convert_to(guest_name,'UTF8')),q,('70000000-0000-0000-0000-'||lpad(key_suffix::text,12,'0'))::uuid,body,sha256('test-ip'::bytea));
 end $$;
 create function pg_temp.qr() returns uuid language sql security definer set search_path='' as $$select qr_identifier from public.cafe_tables where table_number=5$$;
-create function pg_temp.order_id(n integer) returns uuid language sql security definer set search_path='' as $$select id from public.orders where queue_number=n order by created_at limit 1$$;
+create function pg_temp.order_id(n integer) returns uuid language sql security definer set search_path='' as $$select id from public.orders where queue_number=n+pg_temp.queue_base() and business_date=(clock_timestamp() at time zone 'Asia/Manila')::date order by created_at limit 1$$;
 create function pg_temp.guest_hash(n text) returns bytea language sql as $$select sha256(convert_to(n,'UTF8'))$$;
 
 select pg_temp.assert_ok((select count(*)=16 from pg_class c join pg_namespace n on n.oid=c.relnamespace where n.nspname in('public','private') and c.relkind='r' and c.relrowsecurity),'all 16 application tables RLS');
@@ -60,13 +73,13 @@ select pg_temp.expect_error($q$select pg_temp.submit(99,'guest-a','[{"product_id
 select pg_temp.expect_error($q$select pg_temp.submit(99,'guest-a','[{"product_id":"20000000-0000-0000-0000-000000000002","quantity":1,"size_option_id":"30000000-0000-0000-0000-000000000001"}]')$q$,'22023');
 select pg_temp.submit(2);
 select pg_temp.expect_error('select pg_temp.submit(3)','P0001');
-select pg_temp.assert_ok((pg_temp.submit(2)).queue_number=2,'retry bypasses unpaid allowance');
+select pg_temp.assert_ok((pg_temp.submit(2)).queue_number=2+pg_temp.queue_base(),'retry bypasses unpaid allowance');
 reset role;
 select pg_temp.assert_ok((select count(*)=2 from private.request_events where kind='order'),'retries create no new allowance events');
 update public.cafe_tables set is_active=false where table_number=5;
 set local role earvins_guest_server;
 select pg_temp.expect_error('select pg_temp.submit(99,''guest-b'')','22023');
-select pg_temp.assert_ok((pg_temp.submit(2)).queue_number=2,'existing retry survives table deactivation');
+select pg_temp.assert_ok((pg_temp.submit(2)).queue_number=2+pg_temp.queue_base(),'existing retry survives table deactivation');
 reset role;
 update public.cafe_tables set is_active=true where table_number=5;
 -- An authenticated browser with no staff membership still cannot read guest orders.
@@ -152,7 +165,7 @@ select pg_temp.expect_error('select pg_temp.submit(4)','P0001');
 select private.place_order(pg_temp.guest_hash('guest-a'),pg_temp.qr(),'70000000-0000-0000-0000-000000000004',
  '[{"product_id":"20000000-0000-0000-0000-000000000002","quantity":1}]',sha256('test-ip'::bytea),true);
 reset role;
-select pg_temp.assert_ok((select max(queue_number)=4 from public.orders),'cancelled queue numbers retained');
+select pg_temp.assert_ok((select max(queue_number)=4+pg_temp.queue_base() from public.orders),'cancelled queue numbers retained');
 update private.security_settings set ip_challenge_per_minute=1000,table_challenge_per_minute=1;
 set local role earvins_guest_server;
 select pg_temp.expect_error('select pg_temp.submit(5)','P0001');
@@ -195,6 +208,7 @@ select pg_temp.expect_error('select public.transition_order(pg_temp.order_id(3),
 reset role;
 
 -- Storage policy simulation; actual Storage API/MIME handling needs staging.
+select set_config('storage.operation','storage.object.upload',true);
 select set_config('request.jwt.claim.sub','00000000-0000-0000-0000-000000000004',true);select set_config('request.jwt.claims','{"aal":"aal2"}',true);
 set local role authenticated;
 insert into public.product_images(product_id,storage_path) values('20000000-0000-0000-0000-000000000002','products/20000000-0000-0000-0000-000000000002/main.webp');
@@ -204,11 +218,23 @@ select set_config('request.jwt.claim.sub','00000000-0000-0000-0000-000000000003'
 set local role authenticated;
 select pg_temp.expect_error($q$insert into public.product_images(product_id,storage_path) values('20000000-0000-0000-0000-000000000001','products/20000000-0000-0000-0000-000000000001/main.webp')$q$,'42501');
 select pg_temp.expect_error($q$insert into storage.objects(bucket_id,name) values('earvins-product-images','new-object.webp')$q$,'42501');
+select set_config('storage.operation','storage.object.upload_update',true);
 update storage.objects set metadata='{"replacement":true}' where bucket_id='earvins-product-images';
 select pg_temp.assert_ok((select count(*)=1 from storage.objects where metadata->>'replacement'='true'),'staff replaces existing image');
 reset role;
 -- Even an unrelated broad permissive policy cannot open the protected bucket.
 create policy test_broad on storage.objects for all to anon,authenticated using(true) with check(true);
+-- Even a broad permissive policy cannot reopen signing or unknown operations.
+select set_config('request.jwt.claim.sub','00000000-0000-0000-0000-000000000004',true);
+select set_config('request.jwt.claims','{"aal":"aal2"}',true);
+select set_config('storage.operation','storage.object.sign_upload_url',true);
+set local role authenticated;
+select pg_temp.expect_error($q$insert into storage.objects(bucket_id,name) values('earvins-product-images','products/20000000-0000-0000-0000-000000000002/main.webp')$q$,'42501');
+update storage.objects set metadata='{"unexpected":true}' where bucket_id='earvins-product-images';
+select pg_temp.assert_ok((select count(*)=0 from storage.objects where metadata->>'unexpected'='true'),'signing cannot update through permissive policy');
+select set_config('storage.operation','',true);
+select pg_temp.expect_error($q$insert into storage.objects(bucket_id,name) values('earvins-product-images','products/20000000-0000-0000-0000-000000000002/main.webp')$q$,'42501');
+reset role;
 select set_config('request.jwt.claim.sub','',true);select set_config('request.jwt.claims','{}',true);
 set local role anon;
 select pg_temp.assert_ok((select count(*)=1 from storage.objects),'published image public-readable through private bucket policy');

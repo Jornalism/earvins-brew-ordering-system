@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "status": "prepared-not-initialized",
+  "environment": "local-only",
+  "tableCount": 8,
+  "tableNumbers": [1, 2, 3, 4, 5, 6, 7, 8],
+  "newTableIsActive": true,
+  "qrIdentifierSource": "Database DEFAULT gen_random_uuid(), never provided by the caller",
+  "allowedInsertColumns": ["table_number", "is_active"],
+  "existingTablePolicy": "Preserve row UUID, QR identifier and activity state; report conflicts, never rotate/reactivate implicitly",
+  "seatingCapacity": null,
+  "guestOrdering": "One phone may submit a combined order; multiple guests may place separate orders using the same table QR",
+  "futureChanges": "Explicitly add numbers or deactivate tables; reducing tableCount never deletes or deactivates existing rows",
+  "qrUrlTemplate": "/menu?qr=<database-returned-identifier>",
+  "printableProductionQrGenerated": false
+}

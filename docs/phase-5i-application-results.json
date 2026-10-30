@@ -1,0 +1,19 @@
+{
+  "localOnly": true,
+  "migration": "20261018000900",
+  "applied": true,
+  "ddlHashes": [
+    "789d4aba7cf916b786579c47c944efed84ebfcccec9b39be86fe9f643dc5f568",
+    "f71dbccf11ffd9f77da9bfb83db2f7b80592def53ea7ad7867bc4f35de4e0d6d"
+  ],
+  "preservedTables": 54,
+  "allExistingTableFingerprintsMatch": true,
+  "storageByteHashesMatch": true,
+  "products": 108,
+  "images": 108,
+  "orders": 3,
+  "tables": 8,
+  "stagedPlans": 0,
+  "appliedImports": 0,
+  "accountsCreated": 0
+}

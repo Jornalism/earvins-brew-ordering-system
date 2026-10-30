@@ -1,0 +1,2246 @@
+{
+  "generatedAt": "2026-10-18T08:44:14.150Z",
+  "mode": "approved-identities-preparation-only",
+  "executionAllowed": false,
+  "reason": "New privileged manifest-registration operation requires separate security approval before application.",
+  "backup": {
+    "verified": true,
+    "tablesCompared": 55,
+    "currentDatabaseMatches": true,
+    "recoverableImages": 108
+  },
+  "counts": {
+    "currentProducts": 108,
+    "updates": 76,
+    "creates": 12,
+    "archives": 28,
+    "retained": 4,
+    "totalRecordsAfter": 120,
+    "nonArchivedAfter": 92
+  },
+  "confirmedMappings": [
+    {
+      "id": "ef637cc2-d7d0-5467-ab81-53d7efe72384",
+      "displayName": "Biscoff Milk Grab",
+      "pdfName": "Biscoff Milk"
+    },
+    {
+      "id": "92f2c077-b2a0-58c1-aacb-24c9c90a0479",
+      "displayName": "Iced Biscoff Latte with Caramel Drizzle",
+      "pdfName": "Biscoff Latte"
+    },
+    {
+      "id": "9141d87f-4def-51ab-9168-2c58e5c2ffb1",
+      "displayName": "Iced Dark Mocha with Whipped Cream",
+      "pdfName": "Iced Dark Mocha"
+    },
+    {
+      "id": "f09a166c-650b-5f5a-9f0a-56257a67f35f",
+      "displayName": "Iced White Mocha with Whipped Cream",
+      "pdfName": "Iced White Mocha"
+    }
+  ],
+  "retainedRecords": [
+    {
+      "id": "be3e0d03-8381-5e6a-9d8b-5abe6d97bae5",
+      "name": "Iced Latte",
+      "currentAvailable": true,
+      "proposedAvailable": false,
+      "proposedArchived": false,
+      "preserveImage": true,
+      "preserveHistoricalReferences": true,
+      "expectedUpdatedAt": "2026-10-18T06:06:02.733983+00:00"
+    },
+    {
+      "id": "a6eabe0b-ab0c-5f2f-ab7c-6c50406d5001",
+      "name": "Iced Nutella Latte",
+      "currentAvailable": true,
+      "proposedAvailable": false,
+      "proposedArchived": false,
+      "preserveImage": true,
+      "preserveHistoricalReferences": true,
+      "expectedUpdatedAt": "2026-10-18T06:07:52.02751+00:00"
+    },
+    {
+      "id": "f49106e3-72b7-50bd-b7a0-92d6499a8c45",
+      "name": "Iced Biscoff Latte",
+      "currentAvailable": true,
+      "proposedAvailable": false,
+      "proposedArchived": false,
+      "preserveImage": true,
+      "preserveHistoricalReferences": true,
+      "expectedUpdatedAt": "2026-10-18T06:07:09.626841+00:00"
+    },
+    {
+      "id": "e887c173-01c8-5d37-8ee8-83770c8fec24",
+      "name": "nameless",
+      "currentAvailable": true,
+      "proposedAvailable": false,
+      "proposedArchived": false,
+      "preserveImage": true,
+      "preserveHistoricalReferences": true,
+      "expectedUpdatedAt": "2026-10-18T06:12:30.628064+00:00"
+    }
+  ],
+  "products": [
+    {
+      "id": "ec130dbd-82f6-5f88-b742-8b530d442787",
+      "action": "create",
+      "pdfName": "Spaghetti",
+      "displayName": "Spaghetti",
+      "category": "Pasta",
+      "pdfGroup": "Pasta",
+      "page": 1,
+      "basePrice": 100,
+      "sizes": [],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [
+        "PDF crop requires visual approval; low native resolution cannot be recovered by upscaling."
+      ],
+      "imageSha256": "5c5837b1c86f78d411cf0f62af8c6e25cc8f2feb38c12097b7630b73a5efe7c8",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\ec130dbd-82f6-5f88-b742-8b530d442787.webp",
+      "expectedUpdatedAt": null
+    },
+    {
+      "id": "f0431f89-9690-5f9f-a940-747703255f26",
+      "action": "create",
+      "pdfName": "Carbonara",
+      "displayName": "Carbonara",
+      "category": "Pasta",
+      "pdfGroup": "Pasta",
+      "page": 1,
+      "basePrice": 130,
+      "sizes": [],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [
+        "PDF crop requires visual approval; low native resolution cannot be recovered by upscaling."
+      ],
+      "imageSha256": "c45b364cc72bbee59f91289b5a298570685f695a9bbaaec57cb6434e9e08830f",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\f0431f89-9690-5f9f-a940-747703255f26.webp",
+      "expectedUpdatedAt": null
+    },
+    {
+      "id": "7482b214-742b-5dfc-92e7-3ed8697c7959",
+      "action": "create",
+      "pdfName": "Pesto Pasta",
+      "displayName": "Pesto Pasta",
+      "category": "Pasta",
+      "pdfGroup": "Pasta",
+      "page": 1,
+      "basePrice": 150,
+      "sizes": [],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [
+        "PDF crop requires visual approval; low native resolution cannot be recovered by upscaling."
+      ],
+      "imageSha256": "0bfe20f2f1813d5d088c8019649ada418a9d8f0dc25e2bee59fcfd32eac21d85",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\7482b214-742b-5dfc-92e7-3ed8697c7959.webp",
+      "expectedUpdatedAt": null
+    },
+    {
+      "id": "cb5b1ab6-059e-52b3-8d07-e818a9010e5b",
+      "action": "create",
+      "pdfName": "Creamy Truffle",
+      "displayName": "Creamy Truffle",
+      "category": "Pasta",
+      "pdfGroup": "Pasta",
+      "page": 1,
+      "basePrice": 190,
+      "sizes": [],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [
+        "PDF crop requires visual approval; low native resolution cannot be recovered by upscaling."
+      ],
+      "imageSha256": "9b6c572ab7a31d8f442639fe4c11037c07b8196c3b9e5cdc3e30bd699a243e1e",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\cb5b1ab6-059e-52b3-8d07-e818a9010e5b.webp",
+      "expectedUpdatedAt": null
+    },
+    {
+      "id": "4c6f7e96-8933-53d7-8c62-bd6d5d03ccca",
+      "action": "create",
+      "pdfName": "Tiramisu",
+      "displayName": "Tiramisu",
+      "category": "Pastries",
+      "pdfGroup": "Cakes",
+      "page": 2,
+      "basePrice": 120,
+      "sizes": [],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [
+        "PDF crop requires visual approval; low native resolution cannot be recovered by upscaling."
+      ],
+      "imageSha256": "ffa2ca2e2748030758b0e3c64bfcbb65c9d808137ae7b6eb8675ff72acf79095",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\4c6f7e96-8933-53d7-8c62-bd6d5d03ccca.webp",
+      "expectedUpdatedAt": null
+    },
+    {
+      "id": "3b552860-5e1a-5618-a412-139442e6876d",
+      "action": "create",
+      "pdfName": "Biscoff",
+      "displayName": "Biscoff",
+      "category": "Pastries",
+      "pdfGroup": "Cakes",
+      "page": 2,
+      "basePrice": 150,
+      "sizes": [],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [
+        "PDF crop requires visual approval; low native resolution cannot be recovered by upscaling."
+      ],
+      "imageSha256": "ab7e29b12457b4d68c34ab2b856491dc5ce00e9a96b067b9194431b87d066055",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\3b552860-5e1a-5618-a412-139442e6876d.webp",
+      "expectedUpdatedAt": null
+    },
+    {
+      "id": "f8102dd3-2a3c-5e79-815d-a97a29598020",
+      "action": "create",
+      "pdfName": "Tiramisu Matcha",
+      "displayName": "Tiramisu Matcha",
+      "category": "Pastries",
+      "pdfGroup": "Cakes",
+      "page": 2,
+      "basePrice": 120,
+      "sizes": [],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [
+        "Existing Matcha Cake may be this item, but identity/photo is not conclusively the same. Do not create/archive until confirmed.",
+        "PDF crop requires visual approval; low native resolution cannot be recovered by upscaling."
+      ],
+      "imageSha256": "07cbe2cbac248c149dbbe997b048361189a486585981c17b0af3f6905f19a6ea",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\f8102dd3-2a3c-5e79-815d-a97a29598020.webp",
+      "expectedUpdatedAt": null
+    },
+    {
+      "id": "02900c7a-bfa7-54a0-952b-5a0eb78c3473",
+      "action": "update",
+      "pdfName": "Butter Croissant",
+      "displayName": "Butter Croissant",
+      "category": "Sandwiches",
+      "pdfGroup": "Croissant / Sandwiches",
+      "page": 3,
+      "basePrice": 70,
+      "sizes": [],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "ca582786b7b78d6f66d26940e48410ddf6d5c4d6b3d917eaa8542edfe7e40916",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\02900c7a-bfa7-54a0-952b-5a0eb78c3473.webp",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.508058+00:00"
+    },
+    {
+      "id": "b15e69e3-6c70-51d6-ab07-c24be65f676d",
+      "action": "update",
+      "pdfName": "Ham & Cheese Croissant",
+      "displayName": "Ham & Cheese Croissant",
+      "category": "Sandwiches",
+      "pdfGroup": "Croissant / Sandwiches",
+      "page": 3,
+      "basePrice": 90,
+      "sizes": [],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "c5e8865b6bdbc1dd40a0c4cca48f09a59dc27bfac96bd3da8b27a9009ba85cec",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\b15e69e3-6c70-51d6-ab07-c24be65f676d.webp",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.508644+00:00"
+    },
+    {
+      "id": "dc69e67e-1485-5032-8078-06a0de88e0dc",
+      "action": "update",
+      "pdfName": "Bacon & Cheese Croissant",
+      "displayName": "Bacon & Cheese Croissant",
+      "category": "Sandwiches",
+      "pdfGroup": "Croissant / Sandwiches",
+      "page": 3,
+      "basePrice": 90,
+      "sizes": [],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "7e795f07e3cb2384d64806476e48a69ee94b14c912e26de4ef7cb3aeb086cc09",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\dc69e67e-1485-5032-8078-06a0de88e0dc.webp",
+      "expectedUpdatedAt": "2026-10-18T02:04:20.075184+00:00"
+    },
+    {
+      "id": "c58af6e8-4c45-506a-8750-3a9e2ca29227",
+      "action": "update",
+      "pdfName": "Tuna Croissant",
+      "displayName": "Tuna Croissant",
+      "category": "Sandwiches",
+      "pdfGroup": "Croissant / Sandwiches",
+      "page": 3,
+      "basePrice": 90,
+      "sizes": [],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "20f36d06064a1ae5d0e4d0b9b0c41d4b70810c1fd091e20235a1c82ceaac9f16",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\c58af6e8-4c45-506a-8750-3a9e2ca29227.webp",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.510315+00:00"
+    },
+    {
+      "id": "f418818d-9235-5c78-8a23-05f91dcf328a",
+      "action": "update",
+      "pdfName": "Clubhouse",
+      "displayName": "Clubhouse",
+      "category": "Sandwiches",
+      "pdfGroup": "Croissant / Sandwiches",
+      "page": 3,
+      "basePrice": 195,
+      "sizes": [],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "6b79fb4a1bccf3e5c783092d2849765d8031c947afb2f242d7c11a349562e396",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\f418818d-9235-5c78-8a23-05f91dcf328a.webp",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.508237+00:00"
+    },
+    {
+      "id": "f6ee38fc-e97a-54f8-902a-91fa77aecd22",
+      "action": "update",
+      "pdfName": "Tuna Sandwich",
+      "displayName": "Tuna Sandwich",
+      "category": "Sandwiches",
+      "pdfGroup": "Croissant / Sandwiches",
+      "page": 3,
+      "basePrice": 80,
+      "sizes": [],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "5f43f708df829c86e7b3e5dec5d651e81fb3fc4cfb98a07b911222b36b4caec6",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\f6ee38fc-e97a-54f8-902a-91fa77aecd22.webp",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.51033+00:00"
+    },
+    {
+      "id": "83bebe4f-3d66-5a6a-97a8-9803f4476874",
+      "action": "update",
+      "pdfName": "Classic Waffle",
+      "displayName": "Classic Waffle",
+      "category": "Pastries",
+      "pdfGroup": "Belgian Waffle",
+      "page": 4,
+      "basePrice": 100,
+      "sizes": [],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "6ff9e837e9a7cd8a9b1814ca85fcaabbd8521fabf814f779731d718addb1bb7c",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\83bebe4f-3d66-5a6a-97a8-9803f4476874.webp",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.51026+00:00"
+    },
+    {
+      "id": "39124a1b-dee3-5ed8-a715-8d6da11a44f4",
+      "action": "update",
+      "pdfName": "Nutella Waffle",
+      "displayName": "Nutella Waffle",
+      "category": "Pastries",
+      "pdfGroup": "Belgian Waffle",
+      "page": 4,
+      "basePrice": 120,
+      "sizes": [],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "089ec005ce00b14da9b6700a92974f8355a6fcab37d75bdf644298c27b5094f4",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\39124a1b-dee3-5ed8-a715-8d6da11a44f4.webp",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.509908+00:00"
+    },
+    {
+      "id": "5703110e-c0e3-5237-88cf-57e86a5e242f",
+      "action": "update",
+      "pdfName": "Banana Walnut Waffle",
+      "displayName": "Banana Walnut Waffle",
+      "category": "Pastries",
+      "pdfGroup": "Belgian Waffle",
+      "page": 4,
+      "basePrice": 110,
+      "sizes": [],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "a91c798a6a73d55f09ad34d3809f41c1b39ee2318ee3865de7fb0a38a0aaae43",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\5703110e-c0e3-5237-88cf-57e86a5e242f.webp",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.507744+00:00"
+    },
+    {
+      "id": "3053d9cb-d800-5b7a-b6cc-456cc5ca5363",
+      "action": "update",
+      "pdfName": "Chocolate Chip Waffle",
+      "displayName": "Chocolate Chip Waffle",
+      "category": "Pastries",
+      "pdfGroup": "Belgian Waffle",
+      "page": 4,
+      "basePrice": 110,
+      "sizes": [],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "9b64feadedbc391f97721aa3e83f7c0f77c93841279f841830ea1c9f729b9b51",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\3053d9cb-d800-5b7a-b6cc-456cc5ca5363.webp",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.50821+00:00"
+    },
+    {
+      "id": "44cc9120-d288-5064-ad3c-88f46aae49fc",
+      "action": "update",
+      "pdfName": "Biscoff Waffle",
+      "displayName": "Biscoff Waffle",
+      "category": "Pastries",
+      "pdfGroup": "Belgian Waffle",
+      "page": 4,
+      "basePrice": 120,
+      "sizes": [],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "d8384b4e42454be84cc9009e35beb71a74b36ccafbe0a6e48251368019fd3cfd",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\44cc9120-d288-5064-ad3c-88f46aae49fc.webp",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.50784+00:00"
+    },
+    {
+      "id": "18210a0e-a90e-55cd-8c1e-34c7023fa652",
+      "action": "update",
+      "pdfName": "Caramel Waffle",
+      "displayName": "Caramel Waffle",
+      "category": "Pastries",
+      "pdfGroup": "Belgian Waffle",
+      "page": 4,
+      "basePrice": 110,
+      "sizes": [],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "7708fbdfbdbd5f5ed850ff2f381bfe68f13191344dbf54822b3bfa44351a9cd5",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\18210a0e-a90e-55cd-8c1e-34c7023fa652.webp",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.508069+00:00"
+    },
+    {
+      "id": "63a67de9-a7d8-53f1-ad08-4c6b6089df54",
+      "action": "update",
+      "pdfName": "Cinnamon Roll",
+      "displayName": "Cinnamon Roll",
+      "category": "Pastries",
+      "pdfGroup": "Pastries / Cookies",
+      "page": 5,
+      "basePrice": 70,
+      "sizes": [],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "64d4f6d5c7779a3d103a1de06ab506e73c514fb38e0d2731468f99c7403525ce",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\63a67de9-a7d8-53f1-ad08-4c6b6089df54.webp",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.508226+00:00"
+    },
+    {
+      "id": "853b43ea-33ab-5b59-8c10-283a105821c7",
+      "action": "update",
+      "pdfName": "Pain Au Chocolat",
+      "displayName": "Pain Au Chocolat",
+      "category": "Pastries",
+      "pdfGroup": "Pastries / Cookies",
+      "page": 5,
+      "basePrice": 60,
+      "sizes": [],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "c0ff0231bfcfe6a150d2ff2b0abcf36a5497d4bf854736193a19286e7d356c4f",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\853b43ea-33ab-5b59-8c10-283a105821c7.webp",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.509934+00:00"
+    },
+    {
+      "id": "9ac62468-c769-53f1-ad14-cad467e33da0",
+      "action": "update",
+      "pdfName": "Bibingka",
+      "displayName": "Bibingka",
+      "category": "Pastries",
+      "pdfGroup": "Pastries / Cookies",
+      "page": 5,
+      "basePrice": 70,
+      "sizes": [],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "b43636cd6604b5393ab76effd2105350e9cca2a1672fc0f581e93a4ac775c85d",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\9ac62468-c769-53f1-ad14-cad467e33da0.webp",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.507801+00:00"
+    },
+    {
+      "id": "114eb57a-9616-53bf-b995-6081377e5b91",
+      "action": "update",
+      "pdfName": "Ensaymada",
+      "displayName": "Ensaymada",
+      "category": "Pastries",
+      "pdfGroup": "Pastries / Cookies",
+      "page": 5,
+      "basePrice": 70,
+      "sizes": [],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "0ddb18f79c227d1477d90a6f6110a0b222ae2461f26d02aaab19aba8cd11511f",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\114eb57a-9616-53bf-b995-6081377e5b91.webp",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.508522+00:00"
+    },
+    {
+      "id": "3b82e1c4-f439-5303-bd99-8a3eabf43f2e",
+      "action": "update",
+      "pdfName": "Banana Bread",
+      "displayName": "Banana Bread",
+      "category": "Pastries",
+      "pdfGroup": "Pastries / Cookies",
+      "page": 5,
+      "basePrice": 70,
+      "sizes": [],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [
+        "PDF uses the chocolate-chip photo P002 under Banana Bread; old plain P003 remains a separate possible identity. Confirm archival."
+      ],
+      "imageSha256": "311e49e3c52437938e3129f454b42909a3ae95e62a62aa51bd57253f833ba0e1",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\3b82e1c4-f439-5303-bd99-8a3eabf43f2e.webp",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.507276+00:00"
+    },
+    {
+      "id": "bcd376c9-684b-5aa7-9988-d3d31fa11375",
+      "action": "update",
+      "pdfName": "Choco Muffin",
+      "displayName": "Choco Muffin",
+      "category": "Pastries",
+      "pdfGroup": "Pastries / Cookies",
+      "page": 5,
+      "basePrice": 60,
+      "sizes": [],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "c26f4da7ff1ebeea38398a270c244fe98f1a9362994cc64a73b4835af10b6679",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\bcd376c9-684b-5aa7-9988-d3d31fa11375.webp",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.508151+00:00"
+    },
+    {
+      "id": "61421626-5c2e-584e-8cf4-46b2a540e168",
+      "action": "update",
+      "pdfName": "Banana Walnut Muffin",
+      "displayName": "Banana Walnut Muffin",
+      "category": "Pastries",
+      "pdfGroup": "Pastries / Cookies",
+      "page": 5,
+      "basePrice": 70,
+      "sizes": [],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [
+        "PDF photo matches P004, not the old P005 Banana Walnut Muffin photo. Confirm which existing identity to preserve."
+      ],
+      "imageSha256": "b6dc9643e72c6faebd42916fa5af0d8562ccf7b0df2608f1d4e6adf9c7ca82f4",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\61421626-5c2e-584e-8cf4-46b2a540e168.webp",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.507301+00:00"
+    },
+    {
+      "id": "eb624e04-d97e-58f0-b8d3-484eded882cc",
+      "action": "update",
+      "pdfName": "Cheese Roll",
+      "displayName": "Cheese Roll",
+      "category": "Pastries",
+      "pdfGroup": "Pastries / Cookies",
+      "page": 5,
+      "basePrice": 60,
+      "sizes": [],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "2b7fa348993caa0f29bbd2b3f404c95306a61f9e203f56b539cf1c9500c2a1bc",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\eb624e04-d97e-58f0-b8d3-484eded882cc.webp",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.508124+00:00"
+    },
+    {
+      "id": "178b61b6-3d12-5ef1-b092-460fba6caf5e",
+      "action": "update",
+      "pdfName": "White Choco Cookies",
+      "displayName": "White Choco Cookies",
+      "category": "Pastries",
+      "pdfGroup": "Pastries / Cookies",
+      "page": 5,
+      "basePrice": 60,
+      "sizes": [],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "3b208c6830938ea49ac78d624c807b3d9430e7fc2ac2281b30bc3fe8f8e25361",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\178b61b6-3d12-5ef1-b092-460fba6caf5e.webp",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.510461+00:00"
+    },
+    {
+      "id": "ea46b70d-d07f-558c-a856-ac3463dfa559",
+      "action": "update",
+      "pdfName": "Red Velvet Cookies",
+      "displayName": "Red Velvet Cookies",
+      "category": "Pastries",
+      "pdfGroup": "Pastries / Cookies",
+      "page": 5,
+      "basePrice": 60,
+      "sizes": [],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "695555b4581475ddd1f592ce79e06dc8a4d0b1ad6f8c1adf0a3b430364b1778a",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\ea46b70d-d07f-558c-a856-ac3463dfa559.webp",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.510153+00:00"
+    },
+    {
+      "id": "adafb36f-6c3d-56d7-a123-e808ded4281d",
+      "action": "update",
+      "pdfName": "Cookie A La Mode",
+      "displayName": "Cookie A La Mode",
+      "category": "Pastries",
+      "pdfGroup": "Pastries / Cookies",
+      "page": 5,
+      "basePrice": 90,
+      "sizes": [],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "5ce3f70c079aae430f38cb4b1261affd20a748fa3c3c4498a187bab9bf5c4146",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\adafb36f-6c3d-56d7-a123-e808ded4281d.webp",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.508327+00:00"
+    },
+    {
+      "id": "58e85ceb-618c-53a8-b11c-e1ec88ff811c",
+      "action": "create",
+      "pdfName": "Pistachio Cookie A La Mode",
+      "displayName": "Pistachio Cookie A La Mode",
+      "category": "Pastries",
+      "pdfGroup": "Pastries / Cookies",
+      "page": 5,
+      "basePrice": 120,
+      "sizes": [],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [
+        "PDF crop requires visual approval; low native resolution cannot be recovered by upscaling."
+      ],
+      "imageSha256": "ed9aae8da5a65bf6614895608b435f7aaa040ea520c26ca92fca576c39db440c",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\58e85ceb-618c-53a8-b11c-e1ec88ff811c.webp",
+      "expectedUpdatedAt": null
+    },
+    {
+      "id": "a822905e-4947-5fb8-bde0-f2a98d3eda64",
+      "action": "update",
+      "pdfName": "Vietnamese Egg Coffee",
+      "displayName": "Vietnamese Egg Coffee",
+      "category": "Coffee",
+      "pdfGroup": "Egg Creme Series",
+      "page": 6,
+      "basePrice": 80,
+      "sizes": [
+        {
+          "label": "16oz",
+          "price": 80
+        },
+        {
+          "label": "22oz",
+          "price": 100
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [
+        "Main category follows explicit coffee/matcha content; PDF group retained separately. Confirm mapping before import."
+      ],
+      "imageSha256": "bd82093d6034a84dfe380c007b1ffd77190cfdd7645eb26850d91b8af3d8c16f",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\a822905e-4947-5fb8-bde0-f2a98d3eda64.webp",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.043319+00:00"
+    },
+    {
+      "id": "fa152e68-a90d-5257-84a8-958b4a43da5f",
+      "action": "update",
+      "pdfName": "Matcha Egg Creme",
+      "displayName": "Matcha Egg Creme",
+      "category": "Non-coffee",
+      "pdfGroup": "Egg Creme Series",
+      "page": 6,
+      "basePrice": 100,
+      "sizes": [
+        {
+          "label": "16oz",
+          "price": 100
+        },
+        {
+          "label": "22oz",
+          "price": 120
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "9d8320b7c820c966c060aa1581ccfcfefefb739610e55dec61144e2f2af1c858",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\fa152e68-a90d-5257-84a8-958b4a43da5f.webp",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.051738+00:00"
+    },
+    {
+      "id": "0679f6ac-1c99-55eb-8f4e-3bf356fb527b",
+      "action": "update",
+      "pdfName": "Ube White Choco",
+      "displayName": "Ube White Choco",
+      "category": "Pastries",
+      "pdfGroup": "Sweet New Additions",
+      "page": 7,
+      "basePrice": 90,
+      "sizes": [],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "d09f07ae7f2c047e8d16582bb9c5824fbf1b236e53e24c941bf9ec82732e40bb",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\0679f6ac-1c99-55eb-8f4e-3bf356fb527b.webp",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.510424+00:00"
+    },
+    {
+      "id": "21a8bd7a-fee7-591b-9cb7-8d0b6e2954f3",
+      "action": "update",
+      "pdfName": "Smore’s Cookie",
+      "displayName": "Smore’s Cookie",
+      "category": "Pastries",
+      "pdfGroup": "Sweet New Additions",
+      "page": 7,
+      "basePrice": 90,
+      "sizes": [],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "2e38a8ef8d6fb36ade0d2b7e0e4abc9fbb52b164094ce7274cafb0042b862c48",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\21a8bd7a-fee7-591b-9cb7-8d0b6e2954f3.webp",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.510164+00:00"
+    },
+    {
+      "id": "8c94637c-6da9-587f-b428-aa9200b5ab95",
+      "action": "update",
+      "pdfName": "Biscoff Cookie",
+      "displayName": "Biscoff Cookie",
+      "category": "Pastries",
+      "pdfGroup": "Sweet New Additions",
+      "page": 7,
+      "basePrice": 90,
+      "sizes": [],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "11dc2e29f94506c5ddee58258f5f23ff7fcf94c6d71f9be73347d21b69eb2fdf",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\8c94637c-6da9-587f-b428-aa9200b5ab95.webp",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.507817+00:00"
+    },
+    {
+      "id": "47260f63-3fac-56fe-bcab-4d73fcec78b0",
+      "action": "update",
+      "pdfName": "Matcha Cookie",
+      "displayName": "Matcha Cookie",
+      "category": "Pastries",
+      "pdfGroup": "Sweet New Additions",
+      "page": 7,
+      "basePrice": 80,
+      "sizes": [],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "1be386217bfbd2440c5a8e47cc08fcdcb3e4079e533e0d1c1d498049d63360a2",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\47260f63-3fac-56fe-bcab-4d73fcec78b0.webp",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.509726+00:00"
+    },
+    {
+      "id": "4cd9e27e-d1d7-5602-9e35-364d2559a104",
+      "action": "update",
+      "pdfName": "Nutella Cookie",
+      "displayName": "Nutella Cookie",
+      "category": "Pastries",
+      "pdfGroup": "Sweet New Additions",
+      "page": 7,
+      "basePrice": 90,
+      "sizes": [],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "afd6d74e4e0f54b499127283484330a9429efa233dedc596cbbf93e7505cea09",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\4cd9e27e-d1d7-5602-9e35-364d2559a104.webp",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.509853+00:00"
+    },
+    {
+      "id": "ee2f5d5e-354e-5016-8439-cc5d284751b8",
+      "action": "update",
+      "pdfName": "Pistachio Cookie",
+      "displayName": "Pistachio Cookie",
+      "category": "Pastries",
+      "pdfGroup": "Sweet New Additions",
+      "page": 7,
+      "basePrice": 105,
+      "sizes": [],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "80a8d113340835657e5d4287215393a76bee45d5179d46747256a32c7c3ab2d2",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\ee2f5d5e-354e-5016-8439-cc5d284751b8.webp",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.509993+00:00"
+    },
+    {
+      "id": "908acfa1-7f3e-52ea-a1ff-75bb7cdf3c97",
+      "action": "create",
+      "pdfName": "Dubai Chewy Chocolate",
+      "displayName": "Dubai Chewy Chocolate",
+      "category": "Pastries",
+      "pdfGroup": "Sweet New Additions",
+      "page": 7,
+      "basePrice": 120,
+      "sizes": [],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [
+        "PDF crop requires visual approval; low native resolution cannot be recovered by upscaling."
+      ],
+      "imageSha256": "afd749150dd39519df171060bee198facb582d74e640a7ea1743b46928b0a38b",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\908acfa1-7f3e-52ea-a1ff-75bb7cdf3c97.webp",
+      "expectedUpdatedAt": null
+    },
+    {
+      "id": "4957b26b-d384-53eb-b806-915283508beb",
+      "action": "update",
+      "pdfName": "Ube Milk",
+      "displayName": "Ube Milk",
+      "category": "Non-coffee",
+      "pdfGroup": "Seasonal Drinks",
+      "page": 8,
+      "basePrice": 80,
+      "sizes": [
+        {
+          "label": "16oz",
+          "price": 80
+        },
+        {
+          "label": "22oz",
+          "price": 100
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "f7514f9121a9cc3c0b958edf63b946193e55fbce09f34e6a9fc99842f4a4f6b2",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\4957b26b-d384-53eb-b806-915283508beb.webp",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.032135+00:00"
+    },
+    {
+      "id": "5834cb3b-95ff-5060-9bb0-6fc906802f10",
+      "action": "update",
+      "pdfName": "Ube Latte",
+      "displayName": "Ube Latte",
+      "category": "Coffee",
+      "pdfGroup": "Seasonal Drinks",
+      "page": 8,
+      "basePrice": 100,
+      "sizes": [
+        {
+          "label": "16oz",
+          "price": 100
+        },
+        {
+          "label": "22oz",
+          "price": 120
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [
+        "Main category follows explicit coffee/matcha content; PDF group retained separately. Confirm mapping before import."
+      ],
+      "imageSha256": "8c4e2bd6fdbc751804d1002b6912e0c45b9570613cc2a843e19c9c97d8072d3c",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\5834cb3b-95ff-5060-9bb0-6fc906802f10.webp",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.035216+00:00"
+    },
+    {
+      "id": "a196159c-5af5-528c-a811-775ab2b3f6a4",
+      "action": "update",
+      "pdfName": "Lychee Soda",
+      "displayName": "Lychee Soda",
+      "category": "Non-coffee",
+      "pdfGroup": "Fruit Soda",
+      "page": 9,
+      "basePrice": 50,
+      "sizes": [
+        {
+          "label": "16oz",
+          "price": 50
+        },
+        {
+          "label": "22oz",
+          "price": 70
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "a6fa0291ea03acc8677f50e8a81f30130ec8a6a2deb6588f9839969ebbfa92bb",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\a196159c-5af5-528c-a811-775ab2b3f6a4.webp",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.041801+00:00"
+    },
+    {
+      "id": "625a47a0-5a04-5415-9c81-567063aa9ea1",
+      "action": "update",
+      "pdfName": "Lemon Fruit Soda",
+      "displayName": "Lemon Fruit Soda",
+      "category": "Non-coffee",
+      "pdfGroup": "Fruit Soda",
+      "page": 9,
+      "basePrice": 50,
+      "sizes": [
+        {
+          "label": "16oz",
+          "price": 50
+        },
+        {
+          "label": "22oz",
+          "price": 70
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "f4b3f4b464b4d6a2e96ea85e17b0b977e1d2f9cbbacc380d5942003afd4567c1",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\625a47a0-5a04-5415-9c81-567063aa9ea1.webp",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.035697+00:00"
+    },
+    {
+      "id": "d2ae8eac-ab73-5326-ab7f-914859a6f106",
+      "action": "update",
+      "pdfName": "Green Apple Soda",
+      "displayName": "Green Apple Soda",
+      "category": "Non-coffee",
+      "pdfGroup": "Fruit Soda",
+      "page": 9,
+      "basePrice": 50,
+      "sizes": [
+        {
+          "label": "16oz",
+          "price": 50
+        },
+        {
+          "label": "22oz",
+          "price": 70
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "df76c3acadbfdc45fcd8e970f7592d5978d1eab44136cc8068e73ff18f830031",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\d2ae8eac-ab73-5326-ab7f-914859a6f106.webp",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.046921+00:00"
+    },
+    {
+      "id": "b87b8acd-ed1f-5b9c-8397-c1e27643bd28",
+      "action": "update",
+      "pdfName": "Strawberry Soda",
+      "displayName": "Strawberry Soda",
+      "category": "Non-coffee",
+      "pdfGroup": "Fruit Soda",
+      "page": 9,
+      "basePrice": 50,
+      "sizes": [
+        {
+          "label": "16oz",
+          "price": 50
+        },
+        {
+          "label": "22oz",
+          "price": 70
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "444f78dcaf0f7a60807ad747143fce586ed6ab164646f143d0d5a2c63459b671",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\b87b8acd-ed1f-5b9c-8397-c1e27643bd28.webp",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.044667+00:00"
+    },
+    {
+      "id": "66053a74-f246-562e-b42c-7d71c854b58f",
+      "action": "update",
+      "pdfName": "Blueberry Soda",
+      "displayName": "Blueberry Soda",
+      "category": "Non-coffee",
+      "pdfGroup": "Fruit Soda",
+      "page": 9,
+      "basePrice": 50,
+      "sizes": [
+        {
+          "label": "16oz",
+          "price": 50
+        },
+        {
+          "label": "22oz",
+          "price": 70
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "50011590765a9f645df04fd161107b96ab8a7b9e89cd1f8e777345cc778d6e43",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\66053a74-f246-562e-b42c-7d71c854b58f.webp",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.036938+00:00"
+    },
+    {
+      "id": "bc89c586-7a31-511e-a564-e0747960dd92",
+      "action": "update",
+      "pdfName": "Mango Soda",
+      "displayName": "Mango Soda",
+      "category": "Non-coffee",
+      "pdfGroup": "Fruit Soda",
+      "page": 9,
+      "basePrice": 50,
+      "sizes": [
+        {
+          "label": "16oz",
+          "price": 50
+        },
+        {
+          "label": "22oz",
+          "price": 70
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "944c99e795876ce09bec269115c9ab1120e13d5440ccf4e41c4c330862fa31a1",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\bc89c586-7a31-511e-a564-e0747960dd92.webp",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.045008+00:00"
+    },
+    {
+      "id": "aeca5523-4714-5b2e-91e2-2d2655e055d3",
+      "action": "update",
+      "pdfName": "Peach Mango Soda",
+      "displayName": "Peach Mango Soda",
+      "category": "Non-coffee",
+      "pdfGroup": "Fruit Soda",
+      "page": 9,
+      "basePrice": 50,
+      "sizes": [
+        {
+          "label": "8oz",
+          "price": 50
+        },
+        {
+          "label": "12oz",
+          "price": 70
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [
+        "PDF shows 8oz/12oz, unlike the other fruit sodas; confirm before ordering."
+      ],
+      "imageSha256": "4c88e3474953686d916d37f7dda2d96eddb79a2ee51bf9a4d80d0699ce820f78",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\aeca5523-4714-5b2e-91e2-2d2655e055d3.webp",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.043737+00:00"
+    },
+    {
+      "id": "2f47df16-bfb4-50b9-8668-d57fcc7ba5cc",
+      "action": "update",
+      "pdfName": "Dark Mocha Frost",
+      "displayName": "Dark Mocha Frost",
+      "category": "Coffee",
+      "pdfGroup": "Ice Blended",
+      "page": 10,
+      "basePrice": 120,
+      "sizes": [
+        {
+          "label": "16oz",
+          "price": 120
+        },
+        {
+          "label": "22oz",
+          "price": 140
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [
+        "Main category follows explicit coffee/matcha content; PDF group retained separately. Confirm mapping before import."
+      ],
+      "imageSha256": "422bc48ab203b198ca9c8ddaf22d119f0a8879b8f67383554fe572c998fd3843",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\2f47df16-bfb4-50b9-8668-d57fcc7ba5cc.webp",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.028429+00:00"
+    },
+    {
+      "id": "1d7481c0-8506-5794-8277-feb064a42310",
+      "action": "update",
+      "pdfName": "Cookies & Cream Frost",
+      "displayName": "Cookies & Cream Frost",
+      "category": "Non-coffee",
+      "pdfGroup": "Ice Blended",
+      "page": 10,
+      "basePrice": 120,
+      "sizes": [
+        {
+          "label": "16oz",
+          "price": 120
+        },
+        {
+          "label": "22oz",
+          "price": 140
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [
+        "Description starts with apparent stray S; preserve source, confirm copy."
+      ],
+      "imageSha256": "4015c97b00f98d28d8c40692f7954c5c837c002e70b37a338f2db13f4ab2ceb1",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\1d7481c0-8506-5794-8277-feb064a42310.webp",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.024852+00:00"
+    },
+    {
+      "id": "d0b83871-2c87-5c3c-88be-700b92a18259",
+      "action": "update",
+      "pdfName": "Java Chip Frost",
+      "displayName": "Java Chip Frost",
+      "category": "Coffee",
+      "pdfGroup": "Ice Blended",
+      "page": 10,
+      "basePrice": 120,
+      "sizes": [
+        {
+          "label": "16oz",
+          "price": 120
+        },
+        {
+          "label": "22oz",
+          "price": 140
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [
+        "Main category follows explicit coffee/matcha content; PDF group retained separately. Confirm mapping before import."
+      ],
+      "imageSha256": "8157eaf44575ffd479ffeeffc828bb038126d7db089755cafddce96b413e1747",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\d0b83871-2c87-5c3c-88be-700b92a18259.webp",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.046411+00:00"
+    },
+    {
+      "id": "1f653470-df05-5fa4-90c3-b270c9487049",
+      "action": "update",
+      "pdfName": "Nutty Choco Frost",
+      "displayName": "Nutty Choco Frost",
+      "category": "Non-coffee",
+      "pdfGroup": "Ice Blended",
+      "page": 10,
+      "basePrice": 120,
+      "sizes": [
+        {
+          "label": "16oz",
+          "price": 120
+        },
+        {
+          "label": "22oz",
+          "price": 140
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "cc971a034c387f67268d0552adaf989ce26a540fcedaf46b2ed75d98129a5e82",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\1f653470-df05-5fa4-90c3-b270c9487049.webp",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.026378+00:00"
+    },
+    {
+      "id": "0f980f99-8c9b-532e-a5c6-aa319498297c",
+      "action": "update",
+      "pdfName": "Strawberries & Cream Frost",
+      "displayName": "Strawberries & Cream Frost",
+      "category": "Non-coffee",
+      "pdfGroup": "Ice Blended",
+      "page": 10,
+      "basePrice": 120,
+      "sizes": [
+        {
+          "label": "16oz",
+          "price": 120
+        },
+        {
+          "label": "22oz",
+          "price": 140
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [
+        "Description says soda for an Ice Blended drink; confirm copy."
+      ],
+      "imageSha256": "97752a2e0d8e922470187b61d65622719c8b3e3e970dbb43de4c7a3b130beaf4",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\0f980f99-8c9b-532e-a5c6-aa319498297c.webp",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.021966+00:00"
+    },
+    {
+      "id": "1a8c301c-3adc-587b-8b4a-c5c020e3b621",
+      "action": "update",
+      "pdfName": "Matcha Frost",
+      "displayName": "Matcha Frost",
+      "category": "Non-coffee",
+      "pdfGroup": "Ice Blended",
+      "page": 10,
+      "basePrice": 115,
+      "sizes": [
+        {
+          "label": "16oz",
+          "price": 115
+        },
+        {
+          "label": "22oz",
+          "price": 130
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [
+        "Description says fizzy for an Ice Blended drink; confirm copy."
+      ],
+      "imageSha256": "25d9853cb09a6fad8fdf40ea34228cb52a3aa4e90b6930ce3c3179520b33d2e9",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\1a8c301c-3adc-587b-8b4a-c5c020e3b621.webp",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.023268+00:00"
+    },
+    {
+      "id": "f4bf46e7-062b-5c0a-8b9d-595c8820bbe9",
+      "action": "update",
+      "pdfName": "Blueberry Yogurt Frost",
+      "displayName": "Blueberry Yogurt Frost",
+      "category": "Non-coffee",
+      "pdfGroup": "Ice Blended",
+      "page": 10,
+      "basePrice": 120,
+      "sizes": [
+        {
+          "label": "16oz",
+          "price": 120
+        },
+        {
+          "label": "22oz",
+          "price": 140
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [
+        "Description says sparkling for an Ice Blended drink; confirm copy."
+      ],
+      "imageSha256": "6dba496461408e4f80edf3d0b4ad66ae4975b2fbf569df625bff9032cb708383",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\f4bf46e7-062b-5c0a-8b9d-595c8820bbe9.webp",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.051415+00:00"
+    },
+    {
+      "id": "5736d6fa-8f1f-550e-baaa-1ef77fe8232d",
+      "action": "update",
+      "pdfName": "Mixed Berries Yogurt Frost",
+      "displayName": "Mixed Berries Yogurt Frost",
+      "category": "Non-coffee",
+      "pdfGroup": "Ice Blended",
+      "page": 10,
+      "basePrice": 120,
+      "sizes": [
+        {
+          "label": "16oz",
+          "price": 120
+        },
+        {
+          "label": "22oz",
+          "price": 140
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [
+        "Description says soda for an Ice Blended drink; confirm copy."
+      ],
+      "imageSha256": "3f02e1aadea4c06c2871ddec8648b62d206180e09675a602ce35165d89a65f95",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\5736d6fa-8f1f-550e-baaa-1ef77fe8232d.webp",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.034233+00:00"
+    },
+    {
+      "id": "3ea559cf-54e8-5b89-a9cb-21fecf282dc9",
+      "action": "update",
+      "pdfName": "Milo Dinosaur",
+      "displayName": "Milo Dinosaur",
+      "category": "Non-coffee",
+      "pdfGroup": "Non-Coffee",
+      "page": 11,
+      "basePrice": 90,
+      "sizes": [
+        {
+          "label": "16oz",
+          "price": 90
+        },
+        {
+          "label": "22oz",
+          "price": 100
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [
+        "Description duplicates Biscoff Milk, inconsistent with product name; confirm."
+      ],
+      "imageSha256": "e52a27162192318d583ba5e027df90305c20ad49e5fe4c887d7d7c566e9d2e5c",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\3ea559cf-54e8-5b89-a9cb-21fecf282dc9.webp",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.030532+00:00"
+    },
+    {
+      "id": "ef637cc2-d7d0-5467-ab81-53d7efe72384",
+      "action": "update",
+      "pdfName": "Biscoff Milk",
+      "displayName": "Biscoff Milk Grab",
+      "category": "Non-coffee",
+      "pdfGroup": "Non-Coffee",
+      "page": 11,
+      "basePrice": 110,
+      "sizes": [
+        {
+          "label": "16oz",
+          "price": 110
+        },
+        {
+          "label": "22oz",
+          "price": 120
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "b61d4391ec048ad5002766ac4b6d644c56a2b9e27fba17a461b396203f83cde1",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\ef637cc2-d7d0-5467-ab81-53d7efe72384.webp",
+      "expectedUpdatedAt": "2026-10-18T06:09:09.877738+00:00"
+    },
+    {
+      "id": "e6970f60-383f-5247-9129-6f1bba4289ce",
+      "action": "update",
+      "pdfName": "Iced Matcha Latte",
+      "displayName": "Iced Matcha Latte",
+      "category": "Non-coffee",
+      "pdfGroup": "Non-Coffee",
+      "page": 11,
+      "basePrice": 110,
+      "sizes": [
+        {
+          "label": "16oz",
+          "price": 110
+        },
+        {
+          "label": "22oz",
+          "price": 120
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [
+        "Name/size/photo are iced; description also mentions hot. Do not invent a temperature selector."
+      ],
+      "imageSha256": "f1f804f823c768b59412f6446834d3dc1770487b73dc3dca683c8e5db98906f3",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\e6970f60-383f-5247-9129-6f1bba4289ce.webp",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.048706+00:00"
+    },
+    {
+      "id": "887c699f-1e7a-574e-8d72-b4840ec137f7",
+      "action": "update",
+      "pdfName": "Strawberries & Matcha Latte",
+      "displayName": "Strawberries & Matcha Latte",
+      "category": "Non-coffee",
+      "pdfGroup": "Non-Coffee",
+      "page": 11,
+      "basePrice": 115,
+      "sizes": [
+        {
+          "label": "16oz",
+          "price": 115
+        },
+        {
+          "label": "22oz",
+          "price": 130
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "aefa1ae8c4f0682a10e48d3895ebf97756aaa2111d505d8b82af97ddbb6f00b1",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\887c699f-1e7a-574e-8d72-b4840ec137f7.webp",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.040124+00:00"
+    },
+    {
+      "id": "940b7a0e-8e95-5429-8df0-96133f372e8d",
+      "action": "create",
+      "pdfName": "Iced Biscoff Matcha Latte",
+      "displayName": "Iced Biscoff Matcha Latte",
+      "category": "Non-coffee",
+      "pdfGroup": "Non-Coffee",
+      "page": 11,
+      "basePrice": 120,
+      "sizes": [
+        {
+          "label": "16oz",
+          "price": 120
+        },
+        {
+          "label": "22oz",
+          "price": 140
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [
+        "PDF crop requires visual approval; low native resolution cannot be recovered by upscaling."
+      ],
+      "imageSha256": "68c13b9da5e223b24dafc5f76584fd8719f40692bbe490a1d72c0108cf70383a",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\940b7a0e-8e95-5429-8df0-96133f372e8d.webp",
+      "expectedUpdatedAt": null
+    },
+    {
+      "id": "92f2c077-b2a0-58c1-aacb-24c9c90a0479",
+      "action": "update",
+      "pdfName": "Biscoff Latte",
+      "displayName": "Iced Biscoff Latte with Caramel Drizzle",
+      "category": "Coffee",
+      "pdfGroup": "Iced Coffee",
+      "page": 12,
+      "basePrice": 120,
+      "sizes": [
+        {
+          "label": "16oz",
+          "price": 120
+        },
+        {
+          "label": "22oz",
+          "price": 140
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "90ab79fa5727f4db771b4ddd6481c898aa78c28df08fcd48943e520fb10ce514",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\92f2c077-b2a0-58c1-aacb-24c9c90a0479.webp",
+      "expectedUpdatedAt": "2026-10-18T05:52:34.807265+00:00"
+    },
+    {
+      "id": "a804510d-7534-5b34-86de-a296f18b9521",
+      "action": "update",
+      "pdfName": "Nutella Latte",
+      "displayName": "Nutella Latte",
+      "category": "Coffee",
+      "pdfGroup": "Iced Coffee",
+      "page": 12,
+      "basePrice": 120,
+      "sizes": [
+        {
+          "label": "16oz",
+          "price": 120
+        },
+        {
+          "label": "22oz",
+          "price": 140
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "c8e02a535c1aae222f5d6bc8bb19c2bee1f18cd6af7f9bc79a27a81167d3db3b",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\a804510d-7534-5b34-86de-a296f18b9521.webp",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.042839+00:00"
+    },
+    {
+      "id": "2ae30bc6-9ab6-52e3-bdc4-8c96b7f947d8",
+      "action": "update",
+      "pdfName": "Iced Vietnamese Latte",
+      "displayName": "Iced Vietnamese Latte",
+      "category": "Coffee",
+      "pdfGroup": "Iced Coffee",
+      "page": 12,
+      "basePrice": 115,
+      "sizes": [
+        {
+          "label": "16oz",
+          "price": 115
+        },
+        {
+          "label": "22oz",
+          "price": 130
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "0a57d7fd1a051e06867e9464ada8ff40427608fee6a7ec6f1730ca51498c80a6",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\2ae30bc6-9ab6-52e3-bdc4-8c96b7f947d8.webp",
+      "expectedUpdatedAt": "2026-10-17T01:57:25.080703+00:00"
+    },
+    {
+      "id": "4f3f934b-2a43-543c-8649-dbad40dbd649",
+      "action": "update",
+      "pdfName": "Spanish Latte",
+      "displayName": "Spanish Latte",
+      "category": "Coffee",
+      "pdfGroup": "Iced Coffee",
+      "page": 12,
+      "basePrice": 115,
+      "sizes": [
+        {
+          "label": "16oz",
+          "price": 115
+        },
+        {
+          "label": "22oz",
+          "price": 130
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "67ddd2386fac3ee6f4dc5cddba0ae82f5879cae35641e539ed64f1601550dfa8",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\4f3f934b-2a43-543c-8649-dbad40dbd649.webp",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.032966+00:00"
+    },
+    {
+      "id": "75deef4e-8e7b-5a40-a626-0c0ee4978372",
+      "action": "update",
+      "pdfName": "Iced Hazelnut Latte",
+      "displayName": "Iced Hazelnut Latte",
+      "category": "Coffee",
+      "pdfGroup": "Iced Coffee",
+      "page": 12,
+      "basePrice": 115,
+      "sizes": [
+        {
+          "label": "16oz",
+          "price": 115
+        },
+        {
+          "label": "22oz",
+          "price": 130
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "eb2005395a8d26cf7c72591c4bd80abba546a241f990689273b00827a4eb9c38",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\75deef4e-8e7b-5a40-a626-0c0ee4978372.webp",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.039637+00:00"
+    },
+    {
+      "id": "7068c125-6187-5350-891f-8443e27107ad",
+      "action": "update",
+      "pdfName": "Iced Seasalt Latte",
+      "displayName": "Iced Seasalt Latte",
+      "category": "Coffee",
+      "pdfGroup": "Iced Coffee",
+      "page": 12,
+      "basePrice": 115,
+      "sizes": [
+        {
+          "label": "16oz",
+          "price": 115
+        },
+        {
+          "label": "22oz",
+          "price": 130
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "125ea3d7299b40cd2af8f9dc424b804945c3cbbe47df4d3f3726f0272fc2f195",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\7068c125-6187-5350-891f-8443e27107ad.webp",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.039195+00:00"
+    },
+    {
+      "id": "d75160ac-ae11-5e95-b644-cb304a55ebb4",
+      "action": "update",
+      "pdfName": "Caramel Macchiato",
+      "displayName": "Caramel Macchiato",
+      "category": "Coffee",
+      "pdfGroup": "Iced Coffee",
+      "page": 12,
+      "basePrice": 115,
+      "sizes": [
+        {
+          "label": "8oz",
+          "price": 115
+        },
+        {
+          "label": "12oz",
+          "price": 130
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [
+        "Iced page explicitly shows 8oz/12oz; confirm rather than assuming 16oz/22oz."
+      ],
+      "imageSha256": "6961e327fca2180a7ca8b76373edb05179e61e4b02faf8c046360647610a1120",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\d75160ac-ae11-5e95-b644-cb304a55ebb4.webp",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.048163+00:00"
+    },
+    {
+      "id": "d3b4f94f-44a4-5dc4-a63a-f099cd4b2c21",
+      "action": "update",
+      "pdfName": "Iced Americano",
+      "displayName": "Iced Americano",
+      "category": "Coffee",
+      "pdfGroup": "Iced Coffee",
+      "page": 13,
+      "basePrice": 90,
+      "sizes": [
+        {
+          "label": "16oz",
+          "price": 90
+        },
+        {
+          "label": "22oz",
+          "price": 100
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "d99ebb5a0f3b0e6b77154cbda474b0fa3e6c80c96df5b44554e950809060a5c5",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\d3b4f94f-44a4-5dc4-a63a-f099cd4b2c21.webp",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.047399+00:00"
+    },
+    {
+      "id": "1ef7a313-d2b1-57f4-8d35-00a699b29dbb",
+      "action": "update",
+      "pdfName": "Cold Brew",
+      "displayName": "Cold Brew",
+      "category": "Coffee",
+      "pdfGroup": "Iced Coffee",
+      "page": 13,
+      "basePrice": 95,
+      "sizes": [
+        {
+          "label": "16oz",
+          "price": 95
+        },
+        {
+          "label": "22oz",
+          "price": 105
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [
+        "One menu entry names three flavors; current schema has only size/sweetness. Confirm flavor modeling before import.",
+        "P072 is the photographed Vanilla variant; it does not prove identical presentation for Hazelnut/Almond."
+      ],
+      "imageSha256": "385d674f5fb3e658d8b6f41d1fcfd73f4f2dad01d45f97a2f1c93cbf2905f2ae",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\1ef7a313-d2b1-57f4-8d35-00a699b29dbb.webp",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.025417+00:00"
+    },
+    {
+      "id": "fe0dc64a-dc70-5c87-bfb7-85c5a774e80d",
+      "action": "update",
+      "pdfName": "Iced Cappuccino",
+      "displayName": "Iced Cappuccino",
+      "category": "Coffee",
+      "pdfGroup": "Iced Coffee",
+      "page": 13,
+      "basePrice": 105,
+      "sizes": [
+        {
+          "label": "16oz",
+          "price": 105
+        },
+        {
+          "label": "22oz",
+          "price": 115
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "adf3623da5d7bce46bee21a0dcefed8718e66350a0e4e94207bf3d3a0639e775",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\fe0dc64a-dc70-5c87-bfb7-85c5a774e80d.webp",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.052217+00:00"
+    },
+    {
+      "id": "476d25c5-8601-50ef-ab69-bae70e8358d2",
+      "action": "update",
+      "pdfName": "Iced Latte",
+      "displayName": "Iced Latte",
+      "category": "Coffee",
+      "pdfGroup": "Iced Coffee",
+      "page": 13,
+      "basePrice": 110,
+      "sizes": [
+        {
+          "label": "16oz",
+          "price": 110
+        },
+        {
+          "label": "22oz",
+          "price": 120
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "d35ad522f8cb81e7669533b156bf77bc4f6c7a1917f40ff539808711942b7575",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\476d25c5-8601-50ef-ab69-bae70e8358d2.webp",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.031821+00:00"
+    },
+    {
+      "id": "9141d87f-4def-51ab-9168-2c58e5c2ffb1",
+      "action": "update",
+      "pdfName": "Iced Dark Mocha",
+      "displayName": "Iced Dark Mocha with Whipped Cream",
+      "category": "Coffee",
+      "pdfGroup": "Iced Coffee",
+      "page": 13,
+      "basePrice": 115,
+      "sizes": [
+        {
+          "label": "16oz",
+          "price": 115
+        },
+        {
+          "label": "22oz",
+          "price": 130
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "9fe18560279b8a78004af0ef21cb23694169d7a5b570662599972af64bfef198",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\9141d87f-4def-51ab-9168-2c58e5c2ffb1.webp",
+      "expectedUpdatedAt": "2026-10-18T06:06:44.883489+00:00"
+    },
+    {
+      "id": "f09a166c-650b-5f5a-9f0a-56257a67f35f",
+      "action": "update",
+      "pdfName": "Iced White Mocha",
+      "displayName": "Iced White Mocha with Whipped Cream",
+      "category": "Coffee",
+      "pdfGroup": "Iced Coffee",
+      "page": 13,
+      "basePrice": 115,
+      "sizes": [
+        {
+          "label": "16oz",
+          "price": 115
+        },
+        {
+          "label": "22oz",
+          "price": 130
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "f98c4ff58a88f40649fa0f1868ca70174adadd69d37bfa70330c8e56fab9e882",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\f09a166c-650b-5f5a-9f0a-56257a67f35f.webp",
+      "expectedUpdatedAt": "2026-10-18T06:12:07.633424+00:00"
+    },
+    {
+      "id": "295c8234-5ad4-5661-b428-3a20c6152969",
+      "action": "update",
+      "pdfName": "Americano",
+      "displayName": "Americano",
+      "category": "Coffee",
+      "pdfGroup": "Hot Coffee",
+      "page": 14,
+      "basePrice": 105,
+      "sizes": [
+        {
+          "label": "8oz",
+          "price": 105
+        },
+        {
+          "label": "12oz",
+          "price": 120
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [
+        "Description starts with apparent stray S; confirm copy."
+      ],
+      "imageSha256": "6a764184f0214e3299de2033edb0a7518ae3ff492b6e983f8bd3b7afc879a4a6",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\295c8234-5ad4-5661-b428-3a20c6152969.webp",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.027793+00:00"
+    },
+    {
+      "id": "43236afc-76f9-5b98-b054-8b078e24d97d",
+      "action": "update",
+      "pdfName": "Cappuccino",
+      "displayName": "Cappuccino",
+      "category": "Coffee",
+      "pdfGroup": "Hot Coffee",
+      "page": 14,
+      "basePrice": 110,
+      "sizes": [
+        {
+          "label": "8oz",
+          "price": 110
+        },
+        {
+          "label": "12oz",
+          "price": 125
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "e52cdb6a957d068377f7a6eb8055b7faa9bb9d60fe383842767c6e584ce3928d",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\43236afc-76f9-5b98-b054-8b078e24d97d.webp",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.031507+00:00"
+    },
+    {
+      "id": "b066327f-0090-56d2-b9c8-354e9c9ded5f",
+      "action": "update",
+      "pdfName": "Latte",
+      "displayName": "Latte",
+      "category": "Coffee",
+      "pdfGroup": "Hot Coffee",
+      "page": 14,
+      "basePrice": 90,
+      "sizes": [
+        {
+          "label": "8oz",
+          "price": 90
+        },
+        {
+          "label": "12oz",
+          "price": 100
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "adb3bea82d55767d902f180eadccc1bc1d3dac31833d10f77d8ae60733f3fb81",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\b066327f-0090-56d2-b9c8-354e9c9ded5f.webp",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.044202+00:00"
+    },
+    {
+      "id": "68c6d5a2-1256-516a-936d-00c7027b5843",
+      "action": "update",
+      "pdfName": "Dark Mocha",
+      "displayName": "Dark Mocha",
+      "category": "Coffee",
+      "pdfGroup": "Hot Coffee",
+      "page": 14,
+      "basePrice": 100,
+      "sizes": [
+        {
+          "label": "8oz",
+          "price": 100
+        },
+        {
+          "label": "12oz",
+          "price": 115
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "f5c8a6d18720f119a646f08f7d6eeea3d7466ffb7551e0cc8c205449593fedae",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\68c6d5a2-1256-516a-936d-00c7027b5843.webp",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.03792+00:00"
+    },
+    {
+      "id": "3c13ec5d-2835-55b6-aac9-ae68b2e9e3cd",
+      "action": "update",
+      "pdfName": "White Mocha",
+      "displayName": "White Mocha",
+      "category": "Coffee",
+      "pdfGroup": "Hot Coffee",
+      "page": 14,
+      "basePrice": 100,
+      "sizes": [
+        {
+          "label": "8oz",
+          "price": 100
+        },
+        {
+          "label": "12oz",
+          "price": 115
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "0dcd3b95cfc1594bb968827cc278e28364b99ff83f1e677306f1b374411d34c2",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\3c13ec5d-2835-55b6-aac9-ae68b2e9e3cd.webp",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.029794+00:00"
+    },
+    {
+      "id": "e88e0ae3-1cd6-516b-bcfa-014c54c4edca",
+      "action": "update",
+      "pdfName": "Vietnamese Latte",
+      "displayName": "Vietnamese Latte",
+      "category": "Coffee",
+      "pdfGroup": "Hot Coffee",
+      "page": 14,
+      "basePrice": 100,
+      "sizes": [
+        {
+          "label": "8oz",
+          "price": 100
+        },
+        {
+          "label": "12oz",
+          "price": 115
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "6f6abda53abb2e491d75f969d05b0d83af7c2baa672f239f299020351356b37a",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\e88e0ae3-1cd6-516b-bcfa-014c54c4edca.webp",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.049492+00:00"
+    },
+    {
+      "id": "56ef565d-b05a-5630-b9a5-e6c929b99f61",
+      "action": "update",
+      "pdfName": "Spanish Latte",
+      "displayName": "Spanish Latte",
+      "category": "Coffee",
+      "pdfGroup": "Hot Coffee",
+      "page": 14,
+      "basePrice": 100,
+      "sizes": [
+        {
+          "label": "8oz",
+          "price": 100
+        },
+        {
+          "label": "12oz",
+          "price": 115
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "acaf881cb811d0b503d2d0750159d68cef486aa4461579e817bf312d3b727f0b",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\56ef565d-b05a-5630-b9a5-e6c929b99f61.webp",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.033608+00:00"
+    },
+    {
+      "id": "1ac6dbaf-54f9-54b3-b8bb-258c3e36f152",
+      "action": "update",
+      "pdfName": "Hazelnut Latte",
+      "displayName": "Hazelnut Latte",
+      "category": "Coffee",
+      "pdfGroup": "Hot Coffee",
+      "page": 14,
+      "basePrice": 100,
+      "sizes": [
+        {
+          "label": "8oz",
+          "price": 100
+        },
+        {
+          "label": "12oz",
+          "price": 115
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "65413eea18af306629b071e777795a2896de99035f502aa18841710eab66fa5b",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\1ac6dbaf-54f9-54b3-b8bb-258c3e36f152.webp",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.024108+00:00"
+    },
+    {
+      "id": "0e1d57c4-7392-59d4-940e-6d55267222f2",
+      "action": "update",
+      "pdfName": "Sea Salt Latte",
+      "displayName": "Sea Salt Latte",
+      "category": "Coffee",
+      "pdfGroup": "Hot Coffee",
+      "page": 14,
+      "basePrice": 100,
+      "sizes": [
+        {
+          "label": "8oz",
+          "price": 100
+        },
+        {
+          "label": "12oz",
+          "price": 115
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "db0fd1b24d24edec09198193eb3bd3efce5eb5091ee3cd6ca92957f4c64af953",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\0e1d57c4-7392-59d4-940e-6d55267222f2.webp",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.020022+00:00"
+    },
+    {
+      "id": "d4187386-725e-5dbb-876c-776c3b80bbf0",
+      "action": "update",
+      "pdfName": "Caramel Macchiato",
+      "displayName": "Caramel Macchiato",
+      "category": "Coffee",
+      "pdfGroup": "Hot Coffee",
+      "page": 14,
+      "basePrice": 100,
+      "sizes": [
+        {
+          "label": "8oz",
+          "price": 100
+        },
+        {
+          "label": "12oz",
+          "price": 115
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [],
+      "imageSha256": "07159ee0b1e6e711e4e0e315f412e8812d5995ffd7bfcf21c7d8afd63855c7e8",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\d4187386-725e-5dbb-876c-776c3b80bbf0.webp",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.047749+00:00"
+    },
+    {
+      "id": "3889ff5f-d9cb-5cc1-858b-fc120f04b77e",
+      "action": "update",
+      "pdfName": "Matcha Latte",
+      "displayName": "Matcha Latte",
+      "category": "Non-coffee",
+      "pdfGroup": "Hot Coffee",
+      "page": 14,
+      "basePrice": 90,
+      "sizes": [
+        {
+          "label": "8oz",
+          "price": 90
+        },
+        {
+          "label": "12oz",
+          "price": 110
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [
+        "Main category follows explicit coffee/matcha content; PDF group retained separately. Confirm mapping before import."
+      ],
+      "imageSha256": "03f30a2e4189d549452dfc6b8b504460c03522cad7cdaad6eb7d75e1f543b05d",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\3889ff5f-d9cb-5cc1-858b-fc120f04b77e.webp",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.029298+00:00"
+    },
+    {
+      "id": "c962cfc9-5638-5473-8105-ce7662cf998c",
+      "action": "create",
+      "pdfName": "Earvin’s Brew",
+      "displayName": "Earvin’s Brew",
+      "category": "Coffee",
+      "pdfGroup": "Signature Coffee",
+      "page": 15,
+      "basePrice": 120,
+      "sizes": [
+        {
+          "label": "8oz",
+          "price": 120
+        },
+        {
+          "label": "12oz",
+          "price": 130
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [
+        "Hot/Ice is documented but temperature-option storage is not implemented; confirm representation.",
+        "PDF crop requires visual approval; low native resolution cannot be recovered by upscaling."
+      ],
+      "imageSha256": "3618c520154206670eb0544651ab8fd52bd39e0cfac68f219aac5d94f27c8c49",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\c962cfc9-5638-5473-8105-ce7662cf998c.webp",
+      "expectedUpdatedAt": null
+    },
+    {
+      "id": "3e4f1a55-1b71-59e6-bb2a-ce30749079e5",
+      "action": "create",
+      "pdfName": "The Super Charged",
+      "displayName": "The Super Charged",
+      "category": "Coffee",
+      "pdfGroup": "Signature Coffee",
+      "page": 15,
+      "basePrice": 150,
+      "sizes": [
+        {
+          "label": "12oz",
+          "price": 150
+        },
+        {
+          "label": "22oz",
+          "price": 165
+        }
+      ],
+      "ownerPriceApproved": false,
+      "productionCheckoutAllowed": false,
+      "requiresReview": [
+        "PDF crop requires visual approval; low native resolution cannot be recovered by upscaling."
+      ],
+      "imageSha256": "598625b032779a52e6ce094a971dd28601fab374b7c68e83cfe6de666b0eb6d1",
+      "imagePath": "C:\\Users\\nico\\Documents\\Earvins-Brew-Website\\generated-assets\\menu-review\\complete-menu\\products\\3e4f1a55-1b71-59e6-bb2a-ce30749079e5.webp",
+      "expectedUpdatedAt": null
+    }
+  ],
+  "archives": [
+    {
+      "id": "33bb11eb-2728-5df2-8149-1534fd0988ae",
+      "name": "Banana Bread",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.507292+00:00"
+    },
+    {
+      "id": "c36ac7f1-d6f3-5cb6-b7d4-0040fb08f4db",
+      "name": "Iced Cappuccino — photo P057 (presentation review)",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.045904+00:00"
+    },
+    {
+      "id": "22b57b4c-87d6-5fa7-8290-36b3bfc9a595",
+      "name": "Cucumber Soda",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.027098+00:00"
+    },
+    {
+      "id": "424209d6-4699-5aaf-8d0e-7b99a1bafc47",
+      "name": "Iced Nutella Latte — photo P069 (presentation review)",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.031028+00:00"
+    },
+    {
+      "id": "49ff108d-dd14-5657-b93e-3e4b171c13c2",
+      "name": "Iced Biscoff Latte — photo P054 (presentation review)",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.032569+00:00"
+    },
+    {
+      "id": "574bfb9c-911f-5e7d-b4ea-5c5354275414",
+      "name": "Iced Dark Mocha — photo P061 (presentation review)",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.034698+00:00"
+    },
+    {
+      "id": "64a2c83c-c3d1-5f19-9303-765b3a24893b",
+      "name": "Iced Coffee Jelly",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.036014+00:00"
+    },
+    {
+      "id": "69c4bb5a-2e35-56b3-a268-6d4c25fbbbdb",
+      "name": "Iced Caramel Macchiato — photo P059 (presentation review)",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.03856+00:00"
+    },
+    {
+      "id": "6616d2ae-a2f1-535f-866b-dda62ec05bbf",
+      "name": "Blended Coffee Jelly",
+      "expectedUpdatedAt": "2026-10-17T03:47:40.735867+00:00"
+    },
+    {
+      "id": "99fe8426-0b70-579f-a482-cd2b190de4b8",
+      "name": "Cold Brew",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.041407+00:00"
+    },
+    {
+      "id": "5ee77d20-7307-597a-885b-2db339bcecd4",
+      "name": "Banana Walnut Muffin",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.507723+00:00"
+    },
+    {
+      "id": "37723044-a5b6-5f22-b024-66ebe13ad567",
+      "name": "Blueberry Muffin",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.508+00:00"
+    },
+    {
+      "id": "0929be57-0394-5eff-9758-945c5ceb89a3",
+      "name": "Chocolate Chip Muffin",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.50814+00:00"
+    },
+    {
+      "id": "3c800bba-6e18-52ef-a796-5a7719842954",
+      "name": "Chocolate Chip Cookie",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.508162+00:00"
+    },
+    {
+      "id": "90d3af9f-720c-5ee7-9cec-aad3026d5562",
+      "name": "Double Chocolate Cookie — photo P028 (presentation review)",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.508412+00:00"
+    },
+    {
+      "id": "dc396669-5c7f-5214-bd37-3d86f2633e17",
+      "name": "Double Chocolate Cookie — photo P029 (presentation review)",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.508428+00:00"
+    },
+    {
+      "id": "0a995bc3-5333-52b0-9847-ee68d19a9900",
+      "name": "Double Chocolate Muffin",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.50844+00:00"
+    },
+    {
+      "id": "f97f3a78-b39e-531c-9f5e-2c5b2ff768b6",
+      "name": "Dubai Brownie — photo P031 (presentation review)",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.508451+00:00"
+    },
+    {
+      "id": "0b3b5495-67c9-5efd-8acd-c786c22db91f",
+      "name": "Dubai Brownie — photo P032 (presentation review)",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.508506+00:00"
+    },
+    {
+      "id": "aa1f211c-bff5-5db5-9ee5-de429ab71c67",
+      "name": "Grilled Cheese",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.508622+00:00"
+    },
+    {
+      "id": "0d41054d-578b-5991-9b59-c1b3e513d9ac",
+      "name": "Grilled Ham and Cheese",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.508633+00:00"
+    },
+    {
+      "id": "a07f59be-3816-5e02-9a84-78281b65f684",
+      "name": "Matcha Cake",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.50971+00:00"
+    },
+    {
+      "id": "0b4aa158-903e-5150-a37f-93a7329439eb",
+      "name": "Pistachio Cake",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.510008+00:00"
+    },
+    {
+      "id": "707e94a4-a96c-5b0b-912b-c432270243ce",
+      "name": "Pistachio Croffle",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.510036+00:00"
+    },
+    {
+      "id": "b326f8cf-ed43-51a8-81f0-61c6fa34e0d7",
+      "name": "Red Muffin",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.510138+00:00"
+    },
+    {
+      "id": "3a33799e-bb40-5da8-9340-91daeaa3d91d",
+      "name": "Strawberry Muffin",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.510249+00:00"
+    },
+    {
+      "id": "36d61296-a258-51ae-a891-0993618ee3fa",
+      "name": "Red Velvet Muffin — identity review",
+      "expectedUpdatedAt": "2026-10-16T14:33:32.510516+00:00"
+    },
+    {
+      "id": "6d978e25-dd49-5c93-8d54-0170508efc95",
+      "name": "Vietnamese Coconut Latte",
+      "expectedUpdatedAt": "2026-10-17T02:17:40.038897+00:00"
+    }
+  ],
+  "security": {
+    "browserManifestWrites": false,
+    "browserProvenanceUpdate": false,
+    "existingImportFunctions": []
+  },
+  "remainingReviewEntries": 30,
+  "databaseWrites": 0,
+  "uploads": 0
+}

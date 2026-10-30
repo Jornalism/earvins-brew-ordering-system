@@ -1,0 +1,112 @@
+{
+  "success": true,
+  "counts": {
+    "images": 143,
+    "objects": 143,
+    "archived": 27,
+    "products": 143,
+    "sections": 16,
+    "orphanObjects": 0
+  },
+  "published": 112,
+  "available": 58,
+  "sections": [
+    {
+      "name": "Pasta",
+      "products": 4,
+      "available": 0
+    },
+    {
+      "name": "Cakes",
+      "products": 3,
+      "available": 0
+    },
+    {
+      "name": "Croissants / Sandwiches",
+      "products": 6,
+      "available": 6
+    },
+    {
+      "name": "Belgian Waffle",
+      "products": 6,
+      "available": 6
+    },
+    {
+      "name": "Pastries / Cookies",
+      "products": 19,
+      "available": 15
+    },
+    {
+      "name": "Egg Creme Series",
+      "products": 2,
+      "available": 1
+    },
+    {
+      "name": "Seasonal Drinks",
+      "products": 2,
+      "available": 1
+    },
+    {
+      "name": "Fruit Soda",
+      "products": 7,
+      "available": 6
+    },
+    {
+      "name": "Ice Blended",
+      "products": 8,
+      "available": 1
+    },
+    {
+      "name": "Non-Coffee",
+      "products": 5,
+      "available": 2
+    },
+    {
+      "name": "Iced Coffee",
+      "products": 13,
+      "available": 11
+    },
+    {
+      "name": "Hot Coffee",
+      "products": 11,
+      "available": 9
+    },
+    {
+      "name": "Signature Coffee",
+      "products": 2,
+      "available": 0
+    },
+    {
+      "name": "Meals",
+      "products": 13,
+      "available": 0
+    },
+    {
+      "name": "Croffles",
+      "products": 10,
+      "available": 0
+    },
+    {
+      "name": "Nachos",
+      "products": 1,
+      "available": 0
+    }
+  ],
+  "protectedTables": 10,
+  "protectedFingerprintsMatch": true,
+  "authComparison": {
+    "after": 2,
+    "before": 2,
+    "sameIds": 2,
+    "changedColumns": [
+      "updated_at"
+    ]
+  },
+  "existingIds": 120,
+  "unchangedExceptSectionVersion": 119,
+  "newAndRestoredImagesVerified": 24,
+  "generatedBytes": 675272,
+  "conditional304": 3,
+  "originalSourceHashesMatch": true,
+  "newAndRestoredProductionApproved": 0
+}

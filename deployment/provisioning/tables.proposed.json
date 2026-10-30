@@ -1,0 +1,18 @@
+{
+  "status": "PROPOSED_NOT_EXECUTED",
+  "projectRef": "yzcyhxokibfyprpbkrkv",
+  "requires": "Verified hosted Developer JWT with AAL2; existing INSERT RLS",
+  "payload": [
+    {"table_number": 1, "is_active": true},
+    {"table_number": 2, "is_active": true},
+    {"table_number": 3, "is_active": true},
+    {"table_number": 4, "is_active": true},
+    {"table_number": 5, "is_active": true},
+    {"table_number": 6, "is_active": true},
+    {"table_number": 7, "is_active": true},
+    {"table_number": 8, "is_active": true}
+  ],
+  "omit": ["id", "qr_identifier", "created_at"],
+  "conflictPolicy": "Stop; never upsert, rotate or overwrite an existing table",
+  "printProductionQRs": false
+}

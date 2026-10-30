@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';
+import {assertCatalogConflicts} from './catalog-initialization-rules.mjs';
+const category={id:'category',slug:'coffee',name:'Coffee'},product={id:'product',slug:'coffee',base_price:1,price_is_test_placeholder:true,catalog_review:{a:1,b:2}};
+const existing={categories:[category],products:[{...product,price_is_approved:false,price_revision:0}]};
+assertCatalogConflicts({categories:[],products:[]},[category],[product]);
+assertCatalogConflicts(existing,[category],[product]);
+assertCatalogConflicts(existing,[category],[{...product,catalog_review:{b:2,a:1}}]);
+for(const change of [{price_is_approved:true},{base_price:125},{price_is_test_placeholder:false},{price_revision:1},{slug:'other'},{catalog_review:{a:9}}])assert.throws(()=>assertCatalogConflicts({...existing,products:[{...existing.products[0],...change}]},[category],[product]));
+assert.throws(()=>assertCatalogConflicts({...existing,categories:[{...category,id:'different'}]},[category],[product]));
+assert.throws(()=>assertCatalogConflicts({...existing,products:[{...existing.products[0],id:'different'}]},[category],[product]));
+console.log('PASS 11 initializer planning scenarios: deterministic no-op, canonical metadata, approved-price protection and conflicting category/product/revision refusal; no database writes');

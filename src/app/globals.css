@@ -4,3 +4,17 @@
 
 /* Keep the full original logo visible in a slightly shorter mobile header. */
 @media(max-width:767px){.brand-logo{width:74%;max-width:360px}}
+/* One shared single-row strip; arrows occupy their own columns, never labels. */
+.section-navigation.categories,.section-navigation.admin-category-filters{display:grid;grid-template-columns:minmax(0,1fr);align-items:center;gap:4px;overflow:visible;min-width:0;padding:8px 6px;background:#fbedcf;max-width:100%;scrollbar-width:none}
+.section-navigation[data-overflow=true]{grid-template-columns:44px minmax(0,1fr) 44px}
+.section-navigation .category-viewport{min-width:0;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;scrollbar-width:none;padding-block:4px}
+.section-navigation .category-viewport::-webkit-scrollbar{display:none}
+.section-navigation .category-options{display:flex;flex-wrap:nowrap;gap:4px;width:max-content;min-width:100%}
+.section-navigation .category-options button{flex:0 0 auto;min-width:44px;min-height:44px;padding:9px 8px;border-radius:8px;white-space:nowrap;background:transparent;color:#471013;font-size:12px;line-height:1.4}
+.section-navigation .category-options button[aria-pressed=true]{background:#073a2b;color:white}
+.section-navigation .category-arrow{display:flex;align-items:center;justify-content:center;width:44px;height:44px;min-width:44px;padding:0;border-radius:50%;background:#f2e2be;color:#073a2b;font-size:30px;line-height:1;flex:none}
+.section-navigation .category-arrow[hidden]{display:none}
+.section-navigation .category-arrow:disabled{opacity:.3}
+.section-navigation .category-arrow:not(:disabled):hover{background:#e8d5a9}
+.section-navigation button:focus-visible{outline:3px solid #51705c;outline-offset:-3px}
+@media(min-width:768px){.section-navigation .category-options button{font-size:13px}}

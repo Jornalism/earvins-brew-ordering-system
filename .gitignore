@@ -1,6 +1,7 @@
 # Dependencies and Next.js build output
 node_modules/
 .next/
+.next-guest-tests/
 out/
 build/
 dist/
@@ -34,3 +35,6 @@ references/product-images/
 *.tsbuildinfo
 test-results/
 playwright-report/
+
+# Reproducible local image conversions and reference-review renders
+generated-assets/menu-review/

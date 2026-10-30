@@ -1,0 +1,779 @@
+{
+  "generatedAt": "2026-10-18T07:55:17.505Z",
+  "mode": "read-only-dry-run",
+  "executionAllowed": false,
+  "backupVerified": true,
+  "backupTablesCompared": 55,
+  "recoverableOriginalImages": 108,
+  "applicationTablesCompared": 13,
+  "applicationTablesUnchanged": true,
+  "existingOrders": 3,
+  "protectedManifestBrowserWrites": false,
+  "currentProducts": 108,
+  "currentNonArchived": 108,
+  "proposed": {
+    "updates": 76,
+    "creates": 12,
+    "archives": 32,
+    "sourceEntries": 88,
+    "categoryBreakdown": {
+      "Coffee": 29,
+      "Non-coffee": 21,
+      "Pastries": 28,
+      "Sandwiches": 6,
+      "Pasta": 4,
+      "Meals": 0,
+      "Add-ons": 0
+    }
+  },
+  "identityConflicts": [
+    {
+      "id": "be3e0d03-8381-5e6a-9d8b-5abe6d97bae5",
+      "currentName": "Iced Latte",
+      "previousManifestName": "Iced Latte — photo P065 (presentation review)",
+      "proposedName": null,
+      "proposedAction": "archive",
+      "resolution": "Keep unchanged; explicit identity/archival decision required."
+    },
+    {
+      "id": "ef637cc2-d7d0-5467-ab81-53d7efe72384",
+      "currentName": "Biscoff Milk Grab",
+      "previousManifestName": "Biscoff Milk",
+      "proposedName": "Biscoff Milk",
+      "proposedAction": "update",
+      "resolution": "Keep unchanged; explicit identity/archival decision required."
+    },
+    {
+      "id": "e887c173-01c8-5d37-8ee8-83770c8fec24",
+      "currentName": "nameless",
+      "previousManifestName": "Iced White Mocha — photo P074 (presentation review)",
+      "proposedName": null,
+      "proposedAction": "archive",
+      "resolution": "Keep unchanged; explicit identity/archival decision required."
+    },
+    {
+      "id": "92f2c077-b2a0-58c1-aacb-24c9c90a0479",
+      "currentName": "Iced Biscoff Latte with Caramel Drizzle",
+      "previousManifestName": "Iced Biscoff Latte — photo P053 (presentation review)",
+      "proposedName": "Biscoff Latte",
+      "proposedAction": "update",
+      "resolution": "Keep unchanged; explicit identity/archival decision required."
+    },
+    {
+      "id": "9141d87f-4def-51ab-9168-2c58e5c2ffb1",
+      "currentName": "Iced Dark Mocha with Whipped Cream",
+      "previousManifestName": "Iced Dark Mocha — photo P062 (presentation review)",
+      "proposedName": "Iced Dark Mocha",
+      "proposedAction": "update",
+      "resolution": "Keep unchanged; explicit identity/archival decision required."
+    },
+    {
+      "id": "a6eabe0b-ab0c-5f2f-ab7c-6c50406d5001",
+      "currentName": "Iced Nutella Latte",
+      "previousManifestName": "Iced Nutella Latte — photo P067 (presentation review)",
+      "proposedName": null,
+      "proposedAction": "archive",
+      "resolution": "Keep unchanged; explicit identity/archival decision required."
+    },
+    {
+      "id": "f49106e3-72b7-50bd-b7a0-92d6499a8c45",
+      "currentName": "Iced Biscoff Latte",
+      "previousManifestName": "Iced Biscoff Latte — photo P052 (presentation review)",
+      "proposedName": null,
+      "proposedAction": "archive",
+      "resolution": "Keep unchanged; explicit identity/archival decision required."
+    },
+    {
+      "id": "f09a166c-650b-5f5a-9f0a-56257a67f35f",
+      "currentName": "Iced White Mocha with Whipped Cream",
+      "previousManifestName": "Iced White Mocha — photo P075 (presentation review)",
+      "proposedName": "Iced White Mocha",
+      "proposedAction": "update",
+      "resolution": "Keep unchanged; explicit identity/archival decision required."
+    }
+  ],
+  "priceConflicts": [],
+  "reviewEntries": [
+    {
+      "id": "ec130dbd-82f6-5f88-b742-8b530d442787",
+      "name": "Spaghetti",
+      "reasons": [
+        "PDF crop requires visual approval; low native resolution cannot be recovered by upscaling."
+      ]
+    },
+    {
+      "id": "f0431f89-9690-5f9f-a940-747703255f26",
+      "name": "Carbonara",
+      "reasons": [
+        "PDF crop requires visual approval; low native resolution cannot be recovered by upscaling."
+      ]
+    },
+    {
+      "id": "7482b214-742b-5dfc-92e7-3ed8697c7959",
+      "name": "Pesto Pasta",
+      "reasons": [
+        "PDF crop requires visual approval; low native resolution cannot be recovered by upscaling."
+      ]
+    },
+    {
+      "id": "cb5b1ab6-059e-52b3-8d07-e818a9010e5b",
+      "name": "Creamy Truffle",
+      "reasons": [
+        "PDF crop requires visual approval; low native resolution cannot be recovered by upscaling."
+      ]
+    },
+    {
+      "id": "4c6f7e96-8933-53d7-8c62-bd6d5d03ccca",
+      "name": "Tiramisu",
+      "reasons": [
+        "PDF crop requires visual approval; low native resolution cannot be recovered by upscaling."
+      ]
+    },
+    {
+      "id": "3b552860-5e1a-5618-a412-139442e6876d",
+      "name": "Biscoff",
+      "reasons": [
+        "PDF crop requires visual approval; low native resolution cannot be recovered by upscaling."
+      ]
+    },
+    {
+      "id": "f8102dd3-2a3c-5e79-815d-a97a29598020",
+      "name": "Tiramisu Matcha",
+      "reasons": [
+        "Existing Matcha Cake may be this item, but identity/photo is not conclusively the same. Do not create/archive until confirmed.",
+        "PDF crop requires visual approval; low native resolution cannot be recovered by upscaling."
+      ]
+    },
+    {
+      "id": "3b82e1c4-f439-5303-bd99-8a3eabf43f2e",
+      "name": "Banana Bread",
+      "reasons": [
+        "PDF uses the chocolate-chip photo P002 under Banana Bread; old plain P003 remains a separate possible identity. Confirm archival."
+      ]
+    },
+    {
+      "id": "61421626-5c2e-584e-8cf4-46b2a540e168",
+      "name": "Banana Walnut Muffin",
+      "reasons": [
+        "PDF photo matches P004, not the old P005 Banana Walnut Muffin photo. Confirm which existing identity to preserve."
+      ]
+    },
+    {
+      "id": "58e85ceb-618c-53a8-b11c-e1ec88ff811c",
+      "name": "Pistachio Cookie A La Mode",
+      "reasons": [
+        "PDF crop requires visual approval; low native resolution cannot be recovered by upscaling."
+      ]
+    },
+    {
+      "id": "a822905e-4947-5fb8-bde0-f2a98d3eda64",
+      "name": "Vietnamese Egg Coffee",
+      "reasons": [
+        "Main category follows explicit coffee/matcha content; PDF group retained separately. Confirm mapping before import."
+      ]
+    },
+    {
+      "id": "908acfa1-7f3e-52ea-a1ff-75bb7cdf3c97",
+      "name": "Dubai Chewy Chocolate",
+      "reasons": [
+        "PDF crop requires visual approval; low native resolution cannot be recovered by upscaling."
+      ]
+    },
+    {
+      "id": "5834cb3b-95ff-5060-9bb0-6fc906802f10",
+      "name": "Ube Latte",
+      "reasons": [
+        "Main category follows explicit coffee/matcha content; PDF group retained separately. Confirm mapping before import."
+      ]
+    },
+    {
+      "id": "aeca5523-4714-5b2e-91e2-2d2655e055d3",
+      "name": "Peach Mango Soda",
+      "reasons": [
+        "PDF shows 8oz/12oz, unlike the other fruit sodas; confirm before ordering."
+      ]
+    },
+    {
+      "id": "2f47df16-bfb4-50b9-8668-d57fcc7ba5cc",
+      "name": "Dark Mocha Frost",
+      "reasons": [
+        "Main category follows explicit coffee/matcha content; PDF group retained separately. Confirm mapping before import."
+      ]
+    },
+    {
+      "id": "1d7481c0-8506-5794-8277-feb064a42310",
+      "name": "Cookies & Cream Frost",
+      "reasons": [
+        "Description starts with apparent stray S; preserve source, confirm copy."
+      ]
+    },
+    {
+      "id": "d0b83871-2c87-5c3c-88be-700b92a18259",
+      "name": "Java Chip Frost",
+      "reasons": [
+        "Main category follows explicit coffee/matcha content; PDF group retained separately. Confirm mapping before import."
+      ]
+    },
+    {
+      "id": "0f980f99-8c9b-532e-a5c6-aa319498297c",
+      "name": "Strawberries & Cream Frost",
+      "reasons": [
+        "Description says soda for an Ice Blended drink; confirm copy."
+      ]
+    },
+    {
+      "id": "1a8c301c-3adc-587b-8b4a-c5c020e3b621",
+      "name": "Matcha Frost",
+      "reasons": [
+        "Description says fizzy for an Ice Blended drink; confirm copy."
+      ]
+    },
+    {
+      "id": "f4bf46e7-062b-5c0a-8b9d-595c8820bbe9",
+      "name": "Blueberry Yogurt Frost",
+      "reasons": [
+        "Description says sparkling for an Ice Blended drink; confirm copy."
+      ]
+    },
+    {
+      "id": "5736d6fa-8f1f-550e-baaa-1ef77fe8232d",
+      "name": "Mixed Berries Yogurt Frost",
+      "reasons": [
+        "Description says soda for an Ice Blended drink; confirm copy."
+      ]
+    },
+    {
+      "id": "3ea559cf-54e8-5b89-a9cb-21fecf282dc9",
+      "name": "Milo Dinosaur",
+      "reasons": [
+        "Description duplicates Biscoff Milk, inconsistent with product name; confirm."
+      ]
+    },
+    {
+      "id": "ef637cc2-d7d0-5467-ab81-53d7efe72384",
+      "name": "Biscoff Milk",
+      "reasons": [
+        "STOP: current database name differs from the old manifest; preserve staff edits until reviewed."
+      ]
+    },
+    {
+      "id": "e6970f60-383f-5247-9129-6f1bba4289ce",
+      "name": "Iced Matcha Latte",
+      "reasons": [
+        "Name/size/photo are iced; description also mentions hot. Do not invent a temperature selector."
+      ]
+    },
+    {
+      "id": "940b7a0e-8e95-5429-8df0-96133f372e8d",
+      "name": "Iced Biscoff Matcha Latte",
+      "reasons": [
+        "PDF crop requires visual approval; low native resolution cannot be recovered by upscaling."
+      ]
+    },
+    {
+      "id": "92f2c077-b2a0-58c1-aacb-24c9c90a0479",
+      "name": "Biscoff Latte",
+      "reasons": [
+        "STOP: current database name differs from the old manifest; preserve staff edits until reviewed."
+      ]
+    },
+    {
+      "id": "d75160ac-ae11-5e95-b644-cb304a55ebb4",
+      "name": "Caramel Macchiato",
+      "reasons": [
+        "Iced page explicitly shows 8oz/12oz; confirm rather than assuming 16oz/22oz."
+      ]
+    },
+    {
+      "id": "1ef7a313-d2b1-57f4-8d35-00a699b29dbb",
+      "name": "Cold Brew",
+      "reasons": [
+        "One menu entry names three flavors; current schema has only size/sweetness. Confirm flavor modeling before import.",
+        "P072 is the photographed Vanilla variant; it does not prove identical presentation for Hazelnut/Almond."
+      ]
+    },
+    {
+      "id": "9141d87f-4def-51ab-9168-2c58e5c2ffb1",
+      "name": "Iced Dark Mocha",
+      "reasons": [
+        "STOP: current database name differs from the old manifest; preserve staff edits until reviewed."
+      ]
+    },
+    {
+      "id": "f09a166c-650b-5f5a-9f0a-56257a67f35f",
+      "name": "Iced White Mocha",
+      "reasons": [
+        "STOP: current database name differs from the old manifest; preserve staff edits until reviewed."
+      ]
+    },
+    {
+      "id": "295c8234-5ad4-5661-b428-3a20c6152969",
+      "name": "Americano",
+      "reasons": [
+        "Description starts with apparent stray S; confirm copy."
+      ]
+    },
+    {
+      "id": "3889ff5f-d9cb-5cc1-858b-fc120f04b77e",
+      "name": "Matcha Latte",
+      "reasons": [
+        "Main category follows explicit coffee/matcha content; PDF group retained separately. Confirm mapping before import."
+      ]
+    },
+    {
+      "id": "c962cfc9-5638-5473-8105-ce7662cf998c",
+      "name": "Earvin’s Brew",
+      "reasons": [
+        "Hot/Ice is documented but temperature-option storage is not implemented; confirm representation.",
+        "PDF crop requires visual approval; low native resolution cannot be recovered by upscaling."
+      ]
+    },
+    {
+      "id": "3e4f1a55-1b71-59e6-bb2a-ce30749079e5",
+      "name": "The Super Charged",
+      "reasons": [
+        "PDF crop requires visual approval; low native resolution cannot be recovered by upscaling."
+      ]
+    }
+  ],
+  "expectedVersions": [
+    {
+      "id": "3b82e1c4-f439-5303-bd99-8a3eabf43f2e",
+      "updatedAt": "2026-10-16T14:33:32.507276+00:00"
+    },
+    {
+      "id": "33bb11eb-2728-5df2-8149-1534fd0988ae",
+      "updatedAt": "2026-10-16T14:33:32.507292+00:00"
+    },
+    {
+      "id": "b066327f-0090-56d2-b9c8-354e9c9ded5f",
+      "updatedAt": "2026-10-17T02:17:40.044202+00:00"
+    },
+    {
+      "id": "dc69e67e-1485-5032-8078-06a0de88e0dc",
+      "updatedAt": "2026-10-18T02:04:20.075184+00:00"
+    },
+    {
+      "id": "b87b8acd-ed1f-5b9c-8397-c1e27643bd28",
+      "updatedAt": "2026-10-17T02:17:40.044667+00:00"
+    },
+    {
+      "id": "2ae30bc6-9ab6-52e3-bdc4-8c96b7f947d8",
+      "updatedAt": "2026-10-17T01:57:25.080703+00:00"
+    },
+    {
+      "id": "bc89c586-7a31-511e-a564-e0747960dd92",
+      "updatedAt": "2026-10-17T02:17:40.045008+00:00"
+    },
+    {
+      "id": "be3e0d03-8381-5e6a-9d8b-5abe6d97bae5",
+      "updatedAt": "2026-10-18T06:06:02.733983+00:00"
+    },
+    {
+      "id": "d3b4f94f-44a4-5dc4-a63a-f099cd4b2c21",
+      "updatedAt": "2026-10-17T02:17:40.047399+00:00"
+    },
+    {
+      "id": "d4187386-725e-5dbb-876c-776c3b80bbf0",
+      "updatedAt": "2026-10-17T02:17:40.047749+00:00"
+    },
+    {
+      "id": "c36ac7f1-d6f3-5cb6-b7d4-0040fb08f4db",
+      "updatedAt": "2026-10-17T02:17:40.045904+00:00"
+    },
+    {
+      "id": "d0b83871-2c87-5c3c-88be-700b92a18259",
+      "updatedAt": "2026-10-17T02:17:40.046411+00:00"
+    },
+    {
+      "id": "d2ae8eac-ab73-5326-ab7f-914859a6f106",
+      "updatedAt": "2026-10-17T02:17:40.046921+00:00"
+    },
+    {
+      "id": "ef637cc2-d7d0-5467-ab81-53d7efe72384",
+      "updatedAt": "2026-10-18T06:09:09.877738+00:00"
+    },
+    {
+      "id": "e887c173-01c8-5d37-8ee8-83770c8fec24",
+      "updatedAt": "2026-10-18T06:12:30.628064+00:00"
+    },
+    {
+      "id": "d75160ac-ae11-5e95-b644-cb304a55ebb4",
+      "updatedAt": "2026-10-17T02:17:40.048163+00:00"
+    },
+    {
+      "id": "e6970f60-383f-5247-9129-6f1bba4289ce",
+      "updatedAt": "2026-10-17T02:17:40.048706+00:00"
+    },
+    {
+      "id": "e88e0ae3-1cd6-516b-bcfa-014c54c4edca",
+      "updatedAt": "2026-10-17T02:17:40.049492+00:00"
+    },
+    {
+      "id": "0e1d57c4-7392-59d4-940e-6d55267222f2",
+      "updatedAt": "2026-10-17T02:17:40.020022+00:00"
+    },
+    {
+      "id": "0f980f99-8c9b-532e-a5c6-aa319498297c",
+      "updatedAt": "2026-10-17T02:17:40.021966+00:00"
+    },
+    {
+      "id": "1a8c301c-3adc-587b-8b4a-c5c020e3b621",
+      "updatedAt": "2026-10-17T02:17:40.023268+00:00"
+    },
+    {
+      "id": "1ac6dbaf-54f9-54b3-b8bb-258c3e36f152",
+      "updatedAt": "2026-10-17T02:17:40.024108+00:00"
+    },
+    {
+      "id": "1d7481c0-8506-5794-8277-feb064a42310",
+      "updatedAt": "2026-10-17T02:17:40.024852+00:00"
+    },
+    {
+      "id": "1ef7a313-d2b1-57f4-8d35-00a699b29dbb",
+      "updatedAt": "2026-10-17T02:17:40.025417+00:00"
+    },
+    {
+      "id": "1f653470-df05-5fa4-90c3-b270c9487049",
+      "updatedAt": "2026-10-17T02:17:40.026378+00:00"
+    },
+    {
+      "id": "22b57b4c-87d6-5fa7-8290-36b3bfc9a595",
+      "updatedAt": "2026-10-17T02:17:40.027098+00:00"
+    },
+    {
+      "id": "295c8234-5ad4-5661-b428-3a20c6152969",
+      "updatedAt": "2026-10-17T02:17:40.027793+00:00"
+    },
+    {
+      "id": "2f47df16-bfb4-50b9-8668-d57fcc7ba5cc",
+      "updatedAt": "2026-10-17T02:17:40.028429+00:00"
+    },
+    {
+      "id": "3889ff5f-d9cb-5cc1-858b-fc120f04b77e",
+      "updatedAt": "2026-10-17T02:17:40.029298+00:00"
+    },
+    {
+      "id": "3c13ec5d-2835-55b6-aac9-ae68b2e9e3cd",
+      "updatedAt": "2026-10-17T02:17:40.029794+00:00"
+    },
+    {
+      "id": "3ea559cf-54e8-5b89-a9cb-21fecf282dc9",
+      "updatedAt": "2026-10-17T02:17:40.030532+00:00"
+    },
+    {
+      "id": "424209d6-4699-5aaf-8d0e-7b99a1bafc47",
+      "updatedAt": "2026-10-17T02:17:40.031028+00:00"
+    },
+    {
+      "id": "43236afc-76f9-5b98-b054-8b078e24d97d",
+      "updatedAt": "2026-10-17T02:17:40.031507+00:00"
+    },
+    {
+      "id": "476d25c5-8601-50ef-ab69-bae70e8358d2",
+      "updatedAt": "2026-10-17T02:17:40.031821+00:00"
+    },
+    {
+      "id": "49ff108d-dd14-5657-b93e-3e4b171c13c2",
+      "updatedAt": "2026-10-17T02:17:40.032569+00:00"
+    },
+    {
+      "id": "4f3f934b-2a43-543c-8649-dbad40dbd649",
+      "updatedAt": "2026-10-17T02:17:40.032966+00:00"
+    },
+    {
+      "id": "56ef565d-b05a-5630-b9a5-e6c929b99f61",
+      "updatedAt": "2026-10-17T02:17:40.033608+00:00"
+    },
+    {
+      "id": "5736d6fa-8f1f-550e-baaa-1ef77fe8232d",
+      "updatedAt": "2026-10-17T02:17:40.034233+00:00"
+    },
+    {
+      "id": "574bfb9c-911f-5e7d-b4ea-5c5354275414",
+      "updatedAt": "2026-10-17T02:17:40.034698+00:00"
+    },
+    {
+      "id": "5834cb3b-95ff-5060-9bb0-6fc906802f10",
+      "updatedAt": "2026-10-17T02:17:40.035216+00:00"
+    },
+    {
+      "id": "625a47a0-5a04-5415-9c81-567063aa9ea1",
+      "updatedAt": "2026-10-17T02:17:40.035697+00:00"
+    },
+    {
+      "id": "64a2c83c-c3d1-5f19-9303-765b3a24893b",
+      "updatedAt": "2026-10-17T02:17:40.036014+00:00"
+    },
+    {
+      "id": "66053a74-f246-562e-b42c-7d71c854b58f",
+      "updatedAt": "2026-10-17T02:17:40.036938+00:00"
+    },
+    {
+      "id": "68c6d5a2-1256-516a-936d-00c7027b5843",
+      "updatedAt": "2026-10-17T02:17:40.03792+00:00"
+    },
+    {
+      "id": "69c4bb5a-2e35-56b3-a268-6d4c25fbbbdb",
+      "updatedAt": "2026-10-17T02:17:40.03856+00:00"
+    },
+    {
+      "id": "7068c125-6187-5350-891f-8443e27107ad",
+      "updatedAt": "2026-10-17T02:17:40.039195+00:00"
+    },
+    {
+      "id": "75deef4e-8e7b-5a40-a626-0c0ee4978372",
+      "updatedAt": "2026-10-17T02:17:40.039637+00:00"
+    },
+    {
+      "id": "6616d2ae-a2f1-535f-866b-dda62ec05bbf",
+      "updatedAt": "2026-10-17T03:47:40.735867+00:00"
+    },
+    {
+      "id": "887c699f-1e7a-574e-8d72-b4840ec137f7",
+      "updatedAt": "2026-10-17T02:17:40.040124+00:00"
+    },
+    {
+      "id": "99fe8426-0b70-579f-a482-cd2b190de4b8",
+      "updatedAt": "2026-10-17T02:17:40.041407+00:00"
+    },
+    {
+      "id": "a196159c-5af5-528c-a811-775ab2b3f6a4",
+      "updatedAt": "2026-10-17T02:17:40.041801+00:00"
+    },
+    {
+      "id": "92f2c077-b2a0-58c1-aacb-24c9c90a0479",
+      "updatedAt": "2026-10-18T05:52:34.807265+00:00"
+    },
+    {
+      "id": "9141d87f-4def-51ab-9168-2c58e5c2ffb1",
+      "updatedAt": "2026-10-18T06:06:44.883489+00:00"
+    },
+    {
+      "id": "a804510d-7534-5b34-86de-a296f18b9521",
+      "updatedAt": "2026-10-17T02:17:40.042839+00:00"
+    },
+    {
+      "id": "aeca5523-4714-5b2e-91e2-2d2655e055d3",
+      "updatedAt": "2026-10-17T02:17:40.043737+00:00"
+    },
+    {
+      "id": "a6eabe0b-ab0c-5f2f-ab7c-6c50406d5001",
+      "updatedAt": "2026-10-18T06:07:52.02751+00:00"
+    },
+    {
+      "id": "61421626-5c2e-584e-8cf4-46b2a540e168",
+      "updatedAt": "2026-10-16T14:33:32.507301+00:00"
+    },
+    {
+      "id": "5ee77d20-7307-597a-885b-2db339bcecd4",
+      "updatedAt": "2026-10-16T14:33:32.507723+00:00"
+    },
+    {
+      "id": "5703110e-c0e3-5237-88cf-57e86a5e242f",
+      "updatedAt": "2026-10-16T14:33:32.507744+00:00"
+    },
+    {
+      "id": "9ac62468-c769-53f1-ad14-cad467e33da0",
+      "updatedAt": "2026-10-16T14:33:32.507801+00:00"
+    },
+    {
+      "id": "8c94637c-6da9-587f-b428-aa9200b5ab95",
+      "updatedAt": "2026-10-16T14:33:32.507817+00:00"
+    },
+    {
+      "id": "44cc9120-d288-5064-ad3c-88f46aae49fc",
+      "updatedAt": "2026-10-16T14:33:32.50784+00:00"
+    },
+    {
+      "id": "37723044-a5b6-5f22-b024-66ebe13ad567",
+      "updatedAt": "2026-10-16T14:33:32.508+00:00"
+    },
+    {
+      "id": "02900c7a-bfa7-54a0-952b-5a0eb78c3473",
+      "updatedAt": "2026-10-16T14:33:32.508058+00:00"
+    },
+    {
+      "id": "18210a0e-a90e-55cd-8c1e-34c7023fa652",
+      "updatedAt": "2026-10-16T14:33:32.508069+00:00"
+    },
+    {
+      "id": "eb624e04-d97e-58f0-b8d3-484eded882cc",
+      "updatedAt": "2026-10-16T14:33:32.508124+00:00"
+    },
+    {
+      "id": "0929be57-0394-5eff-9758-945c5ceb89a3",
+      "updatedAt": "2026-10-16T14:33:32.50814+00:00"
+    },
+    {
+      "id": "bcd376c9-684b-5aa7-9988-d3d31fa11375",
+      "updatedAt": "2026-10-16T14:33:32.508151+00:00"
+    },
+    {
+      "id": "3c800bba-6e18-52ef-a796-5a7719842954",
+      "updatedAt": "2026-10-16T14:33:32.508162+00:00"
+    },
+    {
+      "id": "3053d9cb-d800-5b7a-b6cc-456cc5ca5363",
+      "updatedAt": "2026-10-16T14:33:32.50821+00:00"
+    },
+    {
+      "id": "63a67de9-a7d8-53f1-ad08-4c6b6089df54",
+      "updatedAt": "2026-10-16T14:33:32.508226+00:00"
+    },
+    {
+      "id": "f418818d-9235-5c78-8a23-05f91dcf328a",
+      "updatedAt": "2026-10-16T14:33:32.508237+00:00"
+    },
+    {
+      "id": "adafb36f-6c3d-56d7-a123-e808ded4281d",
+      "updatedAt": "2026-10-16T14:33:32.508327+00:00"
+    },
+    {
+      "id": "90d3af9f-720c-5ee7-9cec-aad3026d5562",
+      "updatedAt": "2026-10-16T14:33:32.508412+00:00"
+    },
+    {
+      "id": "dc396669-5c7f-5214-bd37-3d86f2633e17",
+      "updatedAt": "2026-10-16T14:33:32.508428+00:00"
+    },
+    {
+      "id": "0a995bc3-5333-52b0-9847-ee68d19a9900",
+      "updatedAt": "2026-10-16T14:33:32.50844+00:00"
+    },
+    {
+      "id": "f97f3a78-b39e-531c-9f5e-2c5b2ff768b6",
+      "updatedAt": "2026-10-16T14:33:32.508451+00:00"
+    },
+    {
+      "id": "0b3b5495-67c9-5efd-8acd-c786c22db91f",
+      "updatedAt": "2026-10-16T14:33:32.508506+00:00"
+    },
+    {
+      "id": "114eb57a-9616-53bf-b995-6081377e5b91",
+      "updatedAt": "2026-10-16T14:33:32.508522+00:00"
+    },
+    {
+      "id": "aa1f211c-bff5-5db5-9ee5-de429ab71c67",
+      "updatedAt": "2026-10-16T14:33:32.508622+00:00"
+    },
+    {
+      "id": "0d41054d-578b-5991-9b59-c1b3e513d9ac",
+      "updatedAt": "2026-10-16T14:33:32.508633+00:00"
+    },
+    {
+      "id": "b15e69e3-6c70-51d6-ab07-c24be65f676d",
+      "updatedAt": "2026-10-16T14:33:32.508644+00:00"
+    },
+    {
+      "id": "a07f59be-3816-5e02-9a84-78281b65f684",
+      "updatedAt": "2026-10-16T14:33:32.50971+00:00"
+    },
+    {
+      "id": "47260f63-3fac-56fe-bcab-4d73fcec78b0",
+      "updatedAt": "2026-10-16T14:33:32.509726+00:00"
+    },
+    {
+      "id": "4cd9e27e-d1d7-5602-9e35-364d2559a104",
+      "updatedAt": "2026-10-16T14:33:32.509853+00:00"
+    },
+    {
+      "id": "39124a1b-dee3-5ed8-a715-8d6da11a44f4",
+      "updatedAt": "2026-10-16T14:33:32.509908+00:00"
+    },
+    {
+      "id": "853b43ea-33ab-5b59-8c10-283a105821c7",
+      "updatedAt": "2026-10-16T14:33:32.509934+00:00"
+    },
+    {
+      "id": "ee2f5d5e-354e-5016-8439-cc5d284751b8",
+      "updatedAt": "2026-10-16T14:33:32.509993+00:00"
+    },
+    {
+      "id": "0b4aa158-903e-5150-a37f-93a7329439eb",
+      "updatedAt": "2026-10-16T14:33:32.510008+00:00"
+    },
+    {
+      "id": "707e94a4-a96c-5b0b-912b-c432270243ce",
+      "updatedAt": "2026-10-16T14:33:32.510036+00:00"
+    },
+    {
+      "id": "b326f8cf-ed43-51a8-81f0-61c6fa34e0d7",
+      "updatedAt": "2026-10-16T14:33:32.510138+00:00"
+    },
+    {
+      "id": "ea46b70d-d07f-558c-a856-ac3463dfa559",
+      "updatedAt": "2026-10-16T14:33:32.510153+00:00"
+    },
+    {
+      "id": "21a8bd7a-fee7-591b-9cb7-8d0b6e2954f3",
+      "updatedAt": "2026-10-16T14:33:32.510164+00:00"
+    },
+    {
+      "id": "3a33799e-bb40-5da8-9340-91daeaa3d91d",
+      "updatedAt": "2026-10-16T14:33:32.510249+00:00"
+    },
+    {
+      "id": "83bebe4f-3d66-5a6a-97a8-9803f4476874",
+      "updatedAt": "2026-10-16T14:33:32.51026+00:00"
+    },
+    {
+      "id": "c58af6e8-4c45-506a-8750-3a9e2ca29227",
+      "updatedAt": "2026-10-16T14:33:32.510315+00:00"
+    },
+    {
+      "id": "f6ee38fc-e97a-54f8-902a-91fa77aecd22",
+      "updatedAt": "2026-10-16T14:33:32.51033+00:00"
+    },
+    {
+      "id": "0679f6ac-1c99-55eb-8f4e-3bf356fb527b",
+      "updatedAt": "2026-10-16T14:33:32.510424+00:00"
+    },
+    {
+      "id": "178b61b6-3d12-5ef1-b092-460fba6caf5e",
+      "updatedAt": "2026-10-16T14:33:32.510461+00:00"
+    },
+    {
+      "id": "36d61296-a258-51ae-a891-0993618ee3fa",
+      "updatedAt": "2026-10-16T14:33:32.510516+00:00"
+    },
+    {
+      "id": "4957b26b-d384-53eb-b806-915283508beb",
+      "updatedAt": "2026-10-17T02:17:40.032135+00:00"
+    },
+    {
+      "id": "6d978e25-dd49-5c93-8d54-0170508efc95",
+      "updatedAt": "2026-10-17T02:17:40.038897+00:00"
+    },
+    {
+      "id": "a822905e-4947-5fb8-bde0-f2a98d3eda64",
+      "updatedAt": "2026-10-17T02:17:40.043319+00:00"
+    },
+    {
+      "id": "f4bf46e7-062b-5c0a-8b9d-595c8820bbe9",
+      "updatedAt": "2026-10-17T02:17:40.051415+00:00"
+    },
+    {
+      "id": "fa152e68-a90d-5257-84a8-958b4a43da5f",
+      "updatedAt": "2026-10-17T02:17:40.051738+00:00"
+    },
+    {
+      "id": "fe0dc64a-dc70-5c87-bfb7-85c5a774e80d",
+      "updatedAt": "2026-10-17T02:17:40.052217+00:00"
+    },
+    {
+      "id": "f49106e3-72b7-50bd-b7a0-92d6499a8c45",
+      "updatedAt": "2026-10-18T06:07:09.626841+00:00"
+    },
+    {
+      "id": "f09a166c-650b-5f5a-9f0a-56257a67f35f",
+      "updatedAt": "2026-10-18T06:12:07.633424+00:00"
+    }
+  ],
+  "blockers": [
+    "Staff-edited identities intersect update/archival candidates; preserve them pending explicit reconciliation.",
+    "Developer-only transactional import and LOCAL manifest registration have not been implemented or applied."
+  ],
+  "recordsWritten": 0,
+  "imagesUploaded": 0
+}

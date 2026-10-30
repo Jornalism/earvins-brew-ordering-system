@@ -1,0 +1,1 @@
+module.exports=async function(source){const {default:ts}=await import('typescript');return ts.transpileModule(source,{compilerOptions:{jsx:ts.JsxEmit.ReactJSX,target:ts.ScriptTarget.ES2022,module:ts.ModuleKind.ESNext}}).outputText;};

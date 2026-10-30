@@ -1,0 +1,12 @@
+{
+  "passed": 6,
+  "checks": [
+    "main Node adapter retry cache stable",
+    "callers cannot mutate cached bytes",
+    "source bytes preserved",
+    "proportional resize and 1 MiB output",
+    "oversized source denied",
+    "forged WebP denied"
+  ],
+  "nodeAdapter": true
+}

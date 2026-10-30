@@ -1,0 +1,16 @@
+{
+  "checkedAt": "2026-10-22T15:40:49.062Z",
+  "status": "MATCH",
+  "hostedConnections": 0,
+  "persistentWrites": 0,
+  "fourOrdersUnchanged": true,
+  "sourceFingerprint": {
+    "images": "257a32552a154b545025ed8103360af8",
+    "orders": "ff1c2f3e0c321c76ba69c12e22acb24a",
+    "queues": "e979e554b562becd3970a592f6140588",
+    "tables": "7b767e7c29c934e13e288d693d66ab75",
+    "products": "8cd85e951cd016fb812cbb6f608006a4",
+    "orderCount": 4
+  },
+  "limitation": "Current preparation window only; not a retrospective historical fingerprint audit."
+}

@@ -1,0 +1,433 @@
+{
+  "localOnly": true,
+  "readOnly": true,
+  "inventory": {
+    "views": [],
+    "images": 144,
+    "orders": 3,
+    "tables": 8,
+    "policies": [
+      {
+        "table": "categories",
+        "using": "is_active",
+        "policy": "categories_public_read",
+        "command": "SELECT"
+      },
+      {
+        "table": "categories",
+        "using": "( SELECT private.is_staff() AS is_staff)",
+        "policy": "categories_staff_read",
+        "command": "SELECT"
+      },
+      {
+        "table": "categories",
+        "using": null,
+        "policy": "categories_developer_insert",
+        "command": "INSERT"
+      },
+      {
+        "table": "categories",
+        "using": "( SELECT private.is_developer() AS is_developer)",
+        "policy": "categories_developer_update",
+        "command": "UPDATE"
+      },
+      {
+        "table": "menu_sections",
+        "using": "(is_active OR ( SELECT private.is_staff() AS is_staff))",
+        "policy": "menu_sections_read",
+        "command": "SELECT"
+      },
+      {
+        "table": "menu_sections",
+        "using": null,
+        "policy": "menu_sections_create",
+        "command": "INSERT"
+      },
+      {
+        "table": "menu_sections",
+        "using": "( SELECT private.is_developer() AS is_developer)",
+        "policy": "menu_sections_edit",
+        "command": "UPDATE"
+      },
+      {
+        "table": "menu_sections",
+        "using": "(( SELECT private.is_developer() AS is_developer) AND ((id)::text = current_setting('earvins.remove_section_id'::text, true)))",
+        "policy": "menu_sections_guarded_delete",
+        "command": "DELETE"
+      },
+      {
+        "table": "product_images",
+        "using": "(EXISTS ( SELECT 1\n   FROM products p\n  WHERE (p.id = product_images.product_id)))",
+        "policy": "catalog_read",
+        "command": "SELECT"
+      },
+      {
+        "table": "product_images",
+        "using": "( SELECT private.is_staff() AS is_staff)",
+        "policy": "staff_read",
+        "command": "SELECT"
+      },
+      {
+        "table": "product_images",
+        "using": "( SELECT private.is_staff() AS is_staff)",
+        "policy": "staff_update",
+        "command": "UPDATE"
+      },
+      {
+        "table": "product_images",
+        "using": null,
+        "policy": "developer_insert",
+        "command": "INSERT"
+      },
+      {
+        "table": "product_images",
+        "using": "private.product_draft_access(product_id)",
+        "policy": "draft_read_guard",
+        "command": "SELECT"
+      },
+      {
+        "table": "product_images",
+        "using": null,
+        "policy": "draft_insert_guard",
+        "command": "INSERT"
+      },
+      {
+        "table": "product_images",
+        "using": "private.product_draft_access(product_id)",
+        "policy": "draft_update_guard",
+        "command": "UPDATE"
+      },
+      {
+        "table": "product_sizes",
+        "using": "(is_active AND (EXISTS ( SELECT 1\n   FROM products p\n  WHERE (p.id = product_sizes.product_id))))",
+        "policy": "catalog_read",
+        "command": "SELECT"
+      },
+      {
+        "table": "product_sizes",
+        "using": "( SELECT private.is_staff() AS is_staff)",
+        "policy": "staff_read",
+        "command": "SELECT"
+      },
+      {
+        "table": "product_sizes",
+        "using": null,
+        "policy": "staff_insert",
+        "command": "INSERT"
+      },
+      {
+        "table": "product_sizes",
+        "using": "( SELECT private.is_staff() AS is_staff)",
+        "policy": "staff_update",
+        "command": "UPDATE"
+      },
+      {
+        "table": "product_sizes",
+        "using": "private.product_draft_access(product_id)",
+        "policy": "draft_read_guard",
+        "command": "SELECT"
+      },
+      {
+        "table": "product_sizes",
+        "using": null,
+        "policy": "draft_insert_guard",
+        "command": "INSERT"
+      },
+      {
+        "table": "product_sizes",
+        "using": "private.product_draft_access(product_id)",
+        "policy": "draft_update_guard",
+        "command": "UPDATE"
+      },
+      {
+        "table": "product_sweetness_options",
+        "using": "(is_active AND (EXISTS ( SELECT 1\n   FROM products p\n  WHERE (p.id = product_sweetness_options.product_id))))",
+        "policy": "catalog_read",
+        "command": "SELECT"
+      },
+      {
+        "table": "product_sweetness_options",
+        "using": "( SELECT private.is_staff() AS is_staff)",
+        "policy": "staff_read",
+        "command": "SELECT"
+      },
+      {
+        "table": "product_sweetness_options",
+        "using": null,
+        "policy": "staff_insert",
+        "command": "INSERT"
+      },
+      {
+        "table": "product_sweetness_options",
+        "using": "( SELECT private.is_staff() AS is_staff)",
+        "policy": "staff_update",
+        "command": "UPDATE"
+      },
+      {
+        "table": "product_sweetness_options",
+        "using": "private.product_draft_access(product_id)",
+        "policy": "draft_read_guard",
+        "command": "SELECT"
+      },
+      {
+        "table": "product_sweetness_options",
+        "using": null,
+        "policy": "draft_insert_guard",
+        "command": "INSERT"
+      },
+      {
+        "table": "product_sweetness_options",
+        "using": "private.product_draft_access(product_id)",
+        "policy": "draft_update_guard",
+        "command": "UPDATE"
+      },
+      {
+        "table": "products",
+        "using": "((NOT is_archived) AND (EXISTS ( SELECT 1\n   FROM categories c\n  WHERE ((c.id = products.category_id) AND c.is_active))))",
+        "policy": "products_public_read",
+        "command": "SELECT"
+      },
+      {
+        "table": "products",
+        "using": "( SELECT private.is_staff() AS is_staff)",
+        "policy": "products_staff_read",
+        "command": "SELECT"
+      },
+      {
+        "table": "products",
+        "using": null,
+        "policy": "products_developer_insert",
+        "command": "INSERT"
+      },
+      {
+        "table": "products",
+        "using": "( SELECT private.is_staff() AS is_staff)",
+        "policy": "products_staff_update",
+        "command": "UPDATE"
+      },
+      {
+        "table": "products",
+        "using": "private.product_draft_access(id)",
+        "policy": "product_draft_read_guard",
+        "command": "SELECT"
+      },
+      {
+        "table": "products",
+        "using": "private.product_draft_access(id)",
+        "policy": "product_draft_edit_guard",
+        "command": "UPDATE"
+      }
+    ],
+    "products": 144,
+    "heldFacts": [
+      {
+        "id": "a6eabe0b-ab0c-5f2f-ab7c-6c50406d5001",
+        "archived": false,
+        "available": false,
+        "publication": "published"
+      },
+      {
+        "id": "be3e0d03-8381-5e6a-9d8b-5abe6d97bae5",
+        "archived": false,
+        "available": false,
+        "publication": "published"
+      },
+      {
+        "id": "e887c173-01c8-5d37-8ee8-83770c8fec24",
+        "archived": false,
+        "available": false,
+        "publication": "published"
+      },
+      {
+        "id": "f49106e3-72b7-50bd-b7a0-92d6499a8c45",
+        "archived": false,
+        "available": false,
+        "publication": "published"
+      }
+    ],
+    "migrations": 12,
+    "publicRpcs": [
+      {
+        "name": "approve_product_prices",
+        "securityDefiner": false,
+        "anonymousExecute": false
+      },
+      {
+        "name": "resolve_table_qr",
+        "securityDefiner": false,
+        "anonymousExecute": true
+      },
+      {
+        "name": "rotate_table_qr",
+        "securityDefiner": false,
+        "anonymousExecute": false
+      },
+      {
+        "name": "transition_order",
+        "securityDefiner": false,
+        "anonymousExecute": false
+      },
+      {
+        "name": "hold_counter_payment",
+        "securityDefiner": false,
+        "anonymousExecute": false
+      },
+      {
+        "name": "record_manual_refund",
+        "securityDefiner": false,
+        "anonymousExecute": false
+      },
+      {
+        "name": "save_existing_product",
+        "securityDefiner": false,
+        "anonymousExecute": false
+      },
+      {
+        "name": "apply_local_catalog_import",
+        "securityDefiner": false,
+        "anonymousExecute": false
+      },
+      {
+        "name": "create_catalog_product",
+        "securityDefiner": false,
+        "anonymousExecute": false
+      },
+      {
+        "name": "save_existing_product_section",
+        "securityDefiner": false,
+        "anonymousExecute": false
+      },
+      {
+        "name": "manage_menu_section",
+        "securityDefiner": false,
+        "anonymousExecute": false
+      },
+      {
+        "name": "remove_unused_menu_section",
+        "securityDefiner": false,
+        "anonymousExecute": false
+      },
+      {
+        "name": "read_product_creation_request",
+        "securityDefiner": true,
+        "anonymousExecute": false
+      },
+      {
+        "name": "create_product_draft",
+        "securityDefiner": false,
+        "anonymousExecute": false
+      }
+    ]
+  },
+  "findings": [
+    {
+      "resource": "products",
+      "status": 200,
+      "visibleRows": 4
+    },
+    {
+      "resource": "product_sizes",
+      "status": 200,
+      "visibleRows": 8
+    },
+    {
+      "resource": "product_sweetness_options",
+      "status": 200,
+      "visibleRows": 12
+    },
+    {
+      "resource": "product_images",
+      "status": 200,
+      "visibleRows": 4
+    },
+    {
+      "resource": "held-rest-embedding",
+      "status": 200,
+      "visibleProducts": 4
+    },
+    {
+      "resource": "archived-products",
+      "status": 200,
+      "visibleRows": 0
+    },
+    {
+      "resource": "archived-product_sizes",
+      "status": 200,
+      "visibleRows": 0
+    },
+    {
+      "resource": "archived-product_sweetness_options",
+      "status": 200,
+      "visibleRows": 0
+    },
+    {
+      "resource": "archived-product_images",
+      "status": 200,
+      "visibleRows": 0
+    },
+    {
+      "resource": "archived-storage-image",
+      "status": 400,
+      "readable": false
+    },
+    {
+      "resource": "private-image-helper-not-public-rpc",
+      "status": 404
+    },
+    {
+      "resource": "held-storage-image",
+      "status": 200,
+      "readable": true
+    },
+    {
+      "resource": "held-customer-image-api",
+      "status": 404
+    },
+    {
+      "resource": "held-storage-image",
+      "status": 200,
+      "readable": true
+    },
+    {
+      "resource": "held-customer-image-api",
+      "status": 404
+    },
+    {
+      "resource": "held-storage-image",
+      "status": 200,
+      "readable": true
+    },
+    {
+      "resource": "held-customer-image-api",
+      "status": 404
+    },
+    {
+      "resource": "held-storage-image",
+      "status": 200,
+      "readable": true
+    },
+    {
+      "resource": "held-customer-image-api",
+      "status": 404
+    }
+  ],
+  "ports": {
+    "5432/tcp": [
+      {
+        "HostIp": "",
+        "HostPort": "54322"
+      }
+    ]
+  },
+  "mounts": [
+    {
+      "type": "volume",
+      "name": "supabase_db_Earvins-Brew-Website",
+      "destination": "/var/lib/postgresql/data"
+    }
+  ],
+  "customerCatalogEntries": 112,
+  "heldCustomerEntries": 0,
+  "protectedTables": 19,
+  "preservationVerified": true
+}

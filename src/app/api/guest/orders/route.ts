@@ -1,0 +1,10 @@
+import { submit } from '@/lib/guest/checkout';
+import { methodNotAllowed } from '@/lib/guest/security';
+export const runtime = 'nodejs';
+export const dynamic = 'force-dynamic';
+export const POST = submit;
+export const GET = methodNotAllowed;
+export const PUT = methodNotAllowed;
+export const PATCH = methodNotAllowed;
+export const DELETE = methodNotAllowed;
+export const OPTIONS = methodNotAllowed;

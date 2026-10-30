@@ -1,0 +1,19 @@
+{
+  "passed": 6,
+  "checks": [
+    "official offline binding decodes/transforms real WebP to bounded derivative",
+    "private response",
+    "over 1 MiB input denied",
+    "corrupt pixels denied",
+    "PNG with forged WebP MIME denied",
+    "incorrect MIME denied"
+  ],
+  "localOffline": true,
+  "lowFidelity": true,
+  "hostedBindingTested": false,
+  "applicationIntegrated": false,
+  "sourceBytes": 3316,
+  "outputBytes": 2622,
+  "cpuMeasured": false,
+  "memoryMeasured": false
+}

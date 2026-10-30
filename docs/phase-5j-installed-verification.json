@@ -1,0 +1,32 @@
+{
+  "success": true,
+  "counts": {
+    "images": 120,
+    "orders": 3,
+    "tables": 8,
+    "objects": 120,
+    "archived": 28,
+    "products": 120,
+    "orphanedObjects": 0
+  },
+  "publishedProducts": 88,
+  "available": 58,
+  "reviewHolds": 30,
+  "categories": {
+    "Pasta": 4,
+    "Pastries": 28,
+    "Sandwiches": 6,
+    "Coffee": 29,
+    "Non-coffee": 21
+  },
+  "newExistingProductSizes": 26,
+  "verifiedImages": 88,
+  "imageBytes": 4434534,
+  "privateImageCaching": true,
+  "imageConditional304Checks": 3,
+  "staleValidator200Checks": 3,
+  "catalogConditionalStatus": 304,
+  "protectedTablesCompared": 11,
+  "allProtectedFingerprintsMatch": true,
+  "productionPricesApproved": 0
+}

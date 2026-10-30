@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "independentConnections": true,
+  "passed": 2,
+  "checks": [
+    "Removal waits for in-flight assignment section lock and times out safely",
+    "Assignment validation waits for removal-style exclusive section lock"
+  ],
+  "committedWrites": false
+}

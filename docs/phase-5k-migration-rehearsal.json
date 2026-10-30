@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "sha": "ea1b858301ecdfbdc981f67b098675435fbb93e5a693b6dabf60b97abe7d9002",
+  "code": 0,
+  "checks": [
+    "Developer AAL2 creates section",
+    "stale section edit denied",
+    "Cafe admin assigns existing section through atomic editor",
+    "Cafe admin section creation denied",
+    "Cafe admin direct REST-equivalent insert denied",
+    "unknown section rejected",
+    "stale product rejected",
+    "permanent product deletion denied",
+    "Cafe admin product creation denied",
+    "inactive section rejected",
+    "existing JWT banned staff denied",
+    "existing JWT deleted staff denied",
+    "role revoked staff denied",
+    "AAL1 edit denied",
+    "anonymous section RPC denied",
+    "anonymous assignment denied",
+    "sections RLS enabled",
+    "section deletion not granted",
+    "guest login has no direct section read"
+  ],
+  "diagnostic": null,
+  "passed": 19,
+  "rollbackPreserved": true
+}

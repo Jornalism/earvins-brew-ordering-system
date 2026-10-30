@@ -1,0 +1,50 @@
+{
+  "manifestSha256": "a33a3dd88a676905fd7f96a2da9572bf719ca36c1851d9832f8455b00d11182e",
+  "categoriesInserted": 0,
+  "productsInserted": 0,
+  "tablesInserted": 0,
+  "imageSlotsInserted": 0,
+  "imagesUploaded": 0,
+  "identicalImagesSkipped": 108,
+  "operatorRemoved": true,
+  "operatorRetainedForStorageOwnership": false,
+  "operatorRoleRevoked": true,
+  "operatorBanned": false,
+  "operatorSessionsRevoked": true,
+  "revokedUploadDenied": false,
+  "success": true,
+  "runs": [
+    {
+      "manifestSha256": "a33a3dd88a676905fd7f96a2da9572bf719ca36c1851d9832f8455b00d11182e",
+      "categoriesInserted": 7,
+      "productsInserted": 108,
+      "tablesInserted": 8,
+      "imageSlotsInserted": 108,
+      "imagesUploaded": 108,
+      "identicalImagesSkipped": 0,
+      "operatorRemoved": false,
+      "operatorRetainedForStorageOwnership": true,
+      "operatorRoleRevoked": true,
+      "operatorBanned": true,
+      "operatorSessionsRevoked": true,
+      "revokedUploadDenied": true,
+      "success": true
+    },
+    {
+      "manifestSha256": "a33a3dd88a676905fd7f96a2da9572bf719ca36c1851d9832f8455b00d11182e",
+      "categoriesInserted": 0,
+      "productsInserted": 0,
+      "tablesInserted": 0,
+      "imageSlotsInserted": 0,
+      "imagesUploaded": 0,
+      "identicalImagesSkipped": 108,
+      "operatorRemoved": true,
+      "operatorRetainedForStorageOwnership": false,
+      "operatorRoleRevoked": true,
+      "operatorBanned": false,
+      "operatorSessionsRevoked": true,
+      "revokedUploadDenied": false,
+      "success": true
+    }
+  ]
+}

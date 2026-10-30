@@ -1,0 +1,17 @@
+import {readFile} from 'node:fs/promises';
+import {spawn} from 'node:child_process';
+import {randomBytes} from 'node:crypto';
+import {fileURLToPath} from 'node:url';
+import {ROOT,guardLocal,run,assert} from './local-guest-db-tools.mjs';
+await guardLocal();
+const path=fileURLToPath(new URL('.env.local-orders.local',ROOT)).replaceAll("'","''");
+const acl=JSON.parse(await run('powershell.exe',['-NoProfile','-Command',`$a=Get-Acl -LiteralPath '${path}';$sid=[System.Security.Principal.WindowsIdentity]::GetCurrent().User.Value;[pscustomobject]@{Protected=$a.AreAccessRulesProtected;Unexpected=@($a.Access|Where-Object{$_.IsInherited -or $_.IdentityReference.Translate([System.Security.Principal.SecurityIdentifier]).Value -notin @($sid,'S-1-5-18')}).Count}|ConvertTo-Json -Compress`]));
+assert(acl.Protected&&acl.Unexpected===0,'Unsafe local secret ACL');
+const lines=(await readFile(path,'utf8')).trim().split(/\r?\n/);assert(lines.length===1&&lines[0].startsWith('EARVINS_GUEST_DATABASE_URL='),'Invalid config');
+const url=new URL(lines[0].slice(lines[0].indexOf('=')+1));assert(url.hostname==='127.0.0.1'&&url.port==='54322'&&url.username==='earvins_local_order_login','Nonlocal DB');
+const statusText=await run(process.execPath,['node_modules/supabase/dist/supabase.js','status','-o','json']),status=JSON.parse(statusText.slice(statusText.indexOf('{')));
+assert(status.API_URL==='http://127.0.0.1:54321','Nonlocal API');
+const port=Number(process.argv[2]||3002);assert(Number.isInteger(port)&&port>=1024&&port<=65535,'Invalid port');
+const child=spawn(process.execPath,['node_modules/next/dist/bin/next','start','--hostname','127.0.0.1','--port',String(port)],{cwd:ROOT,windowsHide:true,stdio:'inherit',env:{...process.env,EARVINS_GUEST_TEST_DIST:process.env.EARVINS_GUEST_TEST_DIST==='1'?'1':'0',EARVINS_LOCAL_ORDERING:'1',EARVINS_GUEST_LOCAL_BACKEND:'1',EARVINS_GUEST_DATABASE_URL:url.toString(),EARVINS_GUEST_ORIGIN:`http://127.0.0.1:${port}`,EARVINS_GUEST_ALLOW_INSECURE_LOCAL_HTTP:'1',EARVINS_GUEST_IP_HMAC_KEY:randomBytes(32).toString('base64url'),EARVINS_LOCAL_ANON_KEY:status.ANON_KEY||status.PUBLISHABLE_KEY}});
+child.on('exit',code=>process.exitCode=code||0);
+console.log(`Customer site: http://127.0.0.1:${port}/menu — scan a local table QR to order.`);

@@ -1,0 +1,3515 @@
+{
+  "localOnly": true,
+  "productionApproval": false,
+  "source": "references/FinalOriginalcustomerDesign.png",
+  "summary": {
+    "Coffee": 39,
+    "Non-coffee": 22,
+    "configured": 61
+  },
+  "reviewTemplate": {
+    "name": "Developer-approved LOCAL defaults for ALL drinks, 2026-10-17",
+    "sizes": [
+      {
+        "label": "16oz",
+        "testPrice": 1
+      },
+      {
+        "label": "22oz",
+        "testPrice": 1
+      }
+    ],
+    "sweetness": [
+      "Original",
+      "Less Sweet",
+      "Sweeter"
+    ],
+    "universalLocalDrinkDefault": true,
+    "universalProductionDrinkDefault": false,
+    "productionRequiresOwnerConfirmation": true
+  },
+  "products": [
+    {
+      "id": "6616d2ae-a2f1-535f-866b-dda62ec05bbf",
+      "name": "Blended Coffee Jelly",
+      "slug": "blended-coffee-jelly",
+      "sizes": [
+        {
+          "id": "5a0017bd-dcaf-45e3-a770-66c3ff21faa4",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "8c4f8f85-67bb-4d40-bc4e-46bb8faf6d1d",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "6ade29fc-0965-4659-826b-3f3386201d1a",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "a6126c9d-59e3-4b9c-b760-5446fdeaab12",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "6923ec4c-11b5-4807-8eac-17d985b70569",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": true,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "99fe8426-0b70-579f-a482-cd2b190de4b8",
+      "name": "Cold Brew",
+      "slug": "cold-brew",
+      "sizes": [
+        {
+          "id": "39b85556-a1f9-443c-af6c-d887aa2931ef",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "a60a334c-4058-4417-900e-97831b5622b8",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "c583bd9e-0029-47d8-b35d-3e16d52d6809",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "11bc3375-a09d-4904-ad88-dd5c9714dd50",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "038caebd-14b8-4b7c-a317-5f9f7cac8111",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": false,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "2f47df16-bfb4-50b9-8668-d57fcc7ba5cc",
+      "name": "Dark Mocha Frost",
+      "slug": "dark-mocha-frost",
+      "sizes": [
+        {
+          "id": "f74e1b6c-caee-4b55-b4c8-96ed12e74cc1",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "61706c9b-2861-42f0-9d62-3de12c92b11e",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "386445ac-b979-44e4-bf94-90adab5b3b07",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "c08a859e-c630-4b08-83e1-0371a294eef6",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "ed64e83b-67b9-4a74-b75f-5a7e75f8390d",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": true,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "1ac6dbaf-54f9-54b3-b8bb-258c3e36f152",
+      "name": "Hazelnut Latte",
+      "slug": "hazelnut-latte",
+      "sizes": [
+        {
+          "id": "903b359e-b69d-443d-b029-eac020bd2a2c",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "8009122e-1749-4df1-8bf8-a7e786f65814",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "a91dea5f-1816-4203-8014-bd694fa1f0a3",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "1a7b8b26-1bc6-47a7-ab1f-c31e9b5f793f",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "8c4b93c9-6ccd-4a1a-a3e8-5dc99f9ea540",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": true,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "295c8234-5ad4-5661-b428-3a20c6152969",
+      "name": "Hot Americano",
+      "slug": "hot-americano",
+      "sizes": [
+        {
+          "id": "c864b70a-cf31-4555-b6ec-aadf228a389a",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "76a88153-0745-4359-9aab-3e9922856939",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "a62fe039-88fd-4235-ac25-c28f7e258c13",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "3658e5ef-28ba-4ffc-a99a-8fb89628ab0d",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "5eeaae74-9e35-4251-a1e0-9a0f782197e4",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": false,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "43236afc-76f9-5b98-b054-8b078e24d97d",
+      "name": "Hot Cappuccino",
+      "slug": "hot-cappuccino",
+      "sizes": [
+        {
+          "id": "33b502da-6023-480c-b3ce-383328bc199c",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "f05dd0e6-22ef-4350-b887-e84c664740ba",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "0dbc4e0a-f547-4265-bb56-dcf3e0b67982",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "586be46d-8584-43f0-a6b7-3410e304202a",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "a2a17e1b-e081-49f9-ad7b-f435bc52bc78",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": true,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "d4187386-725e-5dbb-876c-776c3b80bbf0",
+      "name": "Hot Caramel Macchiato",
+      "slug": "hot-caramel-macchiato",
+      "sizes": [
+        {
+          "id": "4ab71253-755e-46d5-81bc-2f2bb467a696",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "220cb106-4a91-4068-810a-b9a6fcf79d1f",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "82f47533-36d8-4842-b00f-20dba3e69557",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "bf4086b0-e9e4-4886-bbea-9d40072fd8eb",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "c80ff912-9014-4f05-bd32-9f1123ff3814",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": false,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "68c6d5a2-1256-516a-936d-00c7027b5843",
+      "name": "Hot Dark Mocha",
+      "slug": "hot-dark-mocha",
+      "sizes": [
+        {
+          "id": "a53ad48d-c607-4b9c-ad64-2f6f5f7da6f7",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "652fddf2-f847-455e-86ec-db69dd8662c9",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "f9d9176f-ca29-46b9-b654-a30f0da6764e",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "a639998f-266e-404d-9940-0e3ecba8e957",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "ee061a12-3bff-42e8-9fcc-b241bce0b85e",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": false,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "b066327f-0090-56d2-b9c8-354e9c9ded5f",
+      "name": "Hot Latte",
+      "slug": "hot-latte",
+      "sizes": [
+        {
+          "id": "c91c2c5b-8276-4f3a-a950-07132d2da32b",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "ec4d722b-9d90-4f2a-ba95-9f2bf46e3fbd",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "0627af6c-9397-4465-94d0-e9e8fd0aa9bf",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "bad3be88-459d-4f1d-92bd-4193a8fad25a",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "06fd3946-6a10-4d78-9cde-863ecd014e18",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": false,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "0e1d57c4-7392-59d4-940e-6d55267222f2",
+      "name": "Hot Sea Salt Latte",
+      "slug": "hot-sea-salt-latte",
+      "sizes": [
+        {
+          "id": "058614f8-b74d-4101-850e-bc2da84780d6",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "79a731cb-ed0b-473c-97a0-916e1fdb89fd",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "6c801bed-2f6a-4e0e-a41d-8eaf687c7fe8",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "d4b4a488-e202-46d8-b61d-ade145ffdc39",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "b0915c83-4414-4d60-ae8a-471a9ed37434",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": false,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "56ef565d-b05a-5630-b9a5-e6c929b99f61",
+      "name": "Hot Spanish Latte",
+      "slug": "hot-spanish-latte",
+      "sizes": [
+        {
+          "id": "7029a53a-5780-461f-b535-85097c555dce",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "a848f240-838b-4568-b296-0e751ffbdd0d",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "7d93f76f-2a33-48e9-ab69-b7c970c443c2",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "df306e77-e3c0-45d7-ae8d-90aba2caf232",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "da833904-853e-4d56-b25e-c826ecfe20e4",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": false,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "e88e0ae3-1cd6-516b-bcfa-014c54c4edca",
+      "name": "Hot Vietnamese Latte",
+      "slug": "hot-vietnamese-latte",
+      "sizes": [
+        {
+          "id": "5868dc24-1f9a-4701-aedd-f0fb28f4d94c",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "5c89b437-5a75-4b31-9862-f34ef1802cb9",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "e88eb9b4-5a2b-40fe-98ff-a31dcc6739b8",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "b0a41be0-38f4-4731-8bea-b8f3e0328546",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "92a9a942-c3fd-422d-8979-a6bd6585893e",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": false,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "3c13ec5d-2835-55b6-aac9-ae68b2e9e3cd",
+      "name": "Hot White Mocha",
+      "slug": "hot-white-mocha",
+      "sizes": [
+        {
+          "id": "cb309b95-3e46-4f08-8bd9-941653f8a6e3",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "f03dee73-7a2e-4252-bd3a-04ae5232b6f0",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "1ffee8f9-8d3e-4df0-b7d9-eb5501879fd4",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "a729f3eb-c402-41b5-9d95-2e20df95c90d",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "b1272f02-2bc7-4f38-929d-434afee10fcd",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": false,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "d3b4f94f-44a4-5dc4-a63a-f099cd4b2c21",
+      "name": "Iced Americano",
+      "slug": "iced-americano",
+      "sizes": [
+        {
+          "id": "ec97bfb6-5828-4347-b3db-f782415e022c",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "4f8f89af-1b50-48e5-8a00-53ef84026b14",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "ed4e0b13-d523-46d2-aacf-d94e1c79da21",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "39a0d21c-7324-4f93-a8b1-44147d0ed95f",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "e4b5d9f7-d970-455c-8f99-7000a583147c",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": false,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "f49106e3-72b7-50bd-b7a0-92d6499a8c45",
+      "name": "Iced Biscoff Latte — photo P052 (presentation review)",
+      "slug": "iced-biscoff-latte",
+      "sizes": [
+        {
+          "id": "9d08894a-dc54-4add-a76d-508b1da48cd4",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "51d08025-703b-4e5a-83bb-9d2b258872d3",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "7344a37f-7310-409c-b43a-64ac393afd99",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "621ffac9-841f-4c9c-b222-814cf617ebbd",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "b4d04005-663e-4272-88ea-f12c84d7bcdc",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": true,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "92f2c077-b2a0-58c1-aacb-24c9c90a0479",
+      "name": "Iced Biscoff Latte — photo P053 (presentation review)",
+      "slug": "iced-biscoff-latte-photo-p053",
+      "sizes": [
+        {
+          "id": "8f17bcf8-f3bb-4d70-beac-4726d5d396f4",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "03068a28-7965-4621-a7ed-5767e62ed6ca",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "02153132-5ab0-4921-9109-a4cf55c76348",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "285f6f67-4dca-43ec-a06d-958396b66c40",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "7afe9fea-1178-4feb-ae1b-0b343353d369",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": true,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "49ff108d-dd14-5657-b93e-3e4b171c13c2",
+      "name": "Iced Biscoff Latte — photo P054 (presentation review)",
+      "slug": "iced-biscoff-latte-photo-p054",
+      "sizes": [
+        {
+          "id": "02972929-23c9-4ea4-bfce-ccd5821ee9fa",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "e6fcd0ca-e30e-4857-85f7-4010dea92649",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "5c5598e2-0b93-4a1a-9c40-aa9b790287b8",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "f091e681-0bc4-4146-ac6c-01a9e52a82f2",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "ccd8ffab-f75d-4566-848a-31ab608e1c94",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": true,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "fe0dc64a-dc70-5c87-bfb7-85c5a774e80d",
+      "name": "Iced Cappuccino — photo P056 (presentation review)",
+      "slug": "iced-cappuccino",
+      "sizes": [
+        {
+          "id": "0756b46d-b32f-481c-90b5-5905ed7862a3",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "d7477a72-bffe-4dc1-97fb-ace84241ea92",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "e9991d25-2a08-4295-b15d-c5463eb76f90",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "7591f6c3-0e59-4631-bb8d-b06bc71f6339",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "ee1fab53-d567-4c68-9d1c-70d5c1e204cc",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": true,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "c36ac7f1-d6f3-5cb6-b7d4-0040fb08f4db",
+      "name": "Iced Cappuccino — photo P057 (presentation review)",
+      "slug": "iced-cappuccino-photo-p057",
+      "sizes": [
+        {
+          "id": "69511234-dc8d-4da2-bea9-f327ad825f2e",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "db2a997d-ac5f-4078-bce2-6aeddc6b5438",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "794be7f0-ea82-4fd8-b283-362df9bbfcb8",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "26dad027-9cd9-4145-ae80-2d1baa25d716",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "e469f184-f62d-4706-b6fa-b1406ca452f6",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": true,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "d75160ac-ae11-5e95-b644-cb304a55ebb4",
+      "name": "Iced Caramel Macchiato — photo P058 (presentation review)",
+      "slug": "iced-caramel-macchiato",
+      "sizes": [
+        {
+          "id": "bcf2b5c4-962d-4419-856b-b73b84e7e50b",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "1d32a016-a29c-4f64-bdd8-ce015704e5f7",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "7690baae-6568-4e2e-84a7-41168ecc3b11",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "307ec313-9372-4122-90c2-89ddb953b30c",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "ac5c2fd6-9a0f-49ba-8156-65a9f66dafa2",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": true,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "69c4bb5a-2e35-56b3-a268-6d4c25fbbbdb",
+      "name": "Iced Caramel Macchiato — photo P059 (presentation review)",
+      "slug": "iced-caramel-macchiato-photo-p059",
+      "sizes": [
+        {
+          "id": "2ceba934-359b-48b3-bda6-1e978c5fbd0d",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "46ac6623-87f1-4fb4-bb8d-0a4722afd4f3",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "91eb8ff3-6c6c-476f-a585-4109d2eebae3",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "6197db2c-1fd5-444e-a1ad-8d9b9bee61af",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "bc9d7cd7-12c6-4f42-91e1-d155d575acf4",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": true,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "64a2c83c-c3d1-5f19-9303-765b3a24893b",
+      "name": "Iced Coffee Jelly",
+      "slug": "iced-coffee-jelly",
+      "sizes": [
+        {
+          "id": "2dcf1701-32c6-4f7a-ae8c-f1fa12b1bbb2",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "4cab029d-2f6d-4466-8b5b-1aaa9acbd9d4",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "d1cc61b7-e2a2-4b94-9f8c-a0c1bfeccccd",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "435e5275-8219-4539-ad67-a459d6af9043",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "ccce6dc4-a6af-4662-b283-4aae4eb4a573",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": true,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "574bfb9c-911f-5e7d-b4ea-5c5354275414",
+      "name": "Iced Dark Mocha — photo P061 (presentation review)",
+      "slug": "iced-dark-mocha",
+      "sizes": [
+        {
+          "id": "fa9d4eaf-715b-4980-84ca-7cd573106614",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "e4677603-ac86-4cf0-aa72-a3c829fa85f8",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "f5ff0f31-3baf-4bcd-bf7d-d6c8b8fb3864",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "0cf54af2-f6cd-40d8-a7d3-e02d4e18aaf5",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "bf3f83f5-3c99-43e9-92be-077b0bc11f92",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": true,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "9141d87f-4def-51ab-9168-2c58e5c2ffb1",
+      "name": "Iced Dark Mocha — photo P062 (presentation review)",
+      "slug": "iced-dark-mocha-photo-p062",
+      "sizes": [
+        {
+          "id": "28d40d93-5c87-47a6-b46b-4906a28e909b",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "5ebcff7b-9892-44a6-b931-1a621662bc1e",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "84a25e61-d1a4-4a4b-9020-ddef4cd9f377",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "3c310d37-e56b-4211-b4f7-a2792beb0c24",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "7fc998cb-7e91-43a0-be56-5573e5f6c361",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": true,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "75deef4e-8e7b-5a40-a626-0c0ee4978372",
+      "name": "Iced Hazelnut Latte",
+      "slug": "iced-hazelnut-latte",
+      "sizes": [
+        {
+          "id": "6ef4b477-c70a-4a81-bec0-ea8e8b802e9c",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "3ba38f8f-4dfd-4380-a9ae-91b824a6f7c2",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "e6178d0c-37dd-4871-b497-353e1fffab1f",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "33de675d-7cb3-4a7c-84bd-b49dc671ae35",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "9e1b870c-3b8d-478e-a7b0-b7c44fa54ee8",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": false,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "476d25c5-8601-50ef-ab69-bae70e8358d2",
+      "name": "Iced Latte — photo P064 (presentation review)",
+      "slug": "iced-latte",
+      "sizes": [
+        {
+          "id": "3256c22c-43a5-42b6-967e-4906cd7fd097",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "cd640af5-6d47-402a-a40d-feffbd782850",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "943cc8b3-3f2b-4638-8110-c73b6056f52c",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "7396a238-0e3a-4380-a2c6-3a644207869a",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "788ab2bc-f62a-49ea-8e4e-cacacde52ae1",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": true,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "be3e0d03-8381-5e6a-9d8b-5abe6d97bae5",
+      "name": "Iced Latte — photo P065 (presentation review)",
+      "slug": "iced-latte-photo-p065",
+      "sizes": [
+        {
+          "id": "7b082a21-ee65-4369-bc6e-084bdaed041f",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "ae12562a-502c-48ab-bb28-88b9a5a152ca",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "f63c6e80-5a2f-4ad2-9074-85970b9eaf97",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "0890e505-e4cf-45d1-b224-d004f2a7e51c",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "eec37bcf-d2be-4b3d-8a32-4c94d610a8c2",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": true,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "a6eabe0b-ab0c-5f2f-ab7c-6c50406d5001",
+      "name": "Iced Nutella Latte — photo P067 (presentation review)",
+      "slug": "iced-nutella-latte",
+      "sizes": [
+        {
+          "id": "70ae9247-d9bc-4bac-a1a4-fd6e7c6199ea",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "263aee32-2aab-4403-993c-17248911e813",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "71365b29-0a52-4ecf-b1f3-76dd12efd4eb",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "b5e50c69-ffbe-4b06-9b2c-d9366c25456f",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "0ccd9bba-bd28-4643-b519-a5f94bc731ac",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": true,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "a804510d-7534-5b34-86de-a296f18b9521",
+      "name": "Iced Nutella Latte — photo P068 (presentation review)",
+      "slug": "iced-nutella-latte-photo-p068",
+      "sizes": [
+        {
+          "id": "3fa30595-71b9-456f-af0e-7f973186784f",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "5707828a-0351-4a4a-9a5c-36893103d65e",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "0cf243f7-2f97-4ceb-b2b4-56b40f3d901f",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "e19aba0c-29ba-49fb-bf25-4b00f6859000",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "6f920196-ca08-473f-a275-2aa5b0a9c11e",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": true,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "424209d6-4699-5aaf-8d0e-7b99a1bafc47",
+      "name": "Iced Nutella Latte — photo P069 (presentation review)",
+      "slug": "iced-nutella-latte-photo-p069",
+      "sizes": [
+        {
+          "id": "18036290-0eee-4707-9a47-f627b9725c58",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "7c2eb119-1610-4569-9ec6-fb9b4ac50dab",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "d66ca321-07c9-4964-897c-3b3837b1e7c6",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "bae1d57e-e110-4436-a436-59e6b1ff6074",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "03101edd-11ec-4fad-a188-e2cd3b957e52",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": true,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "7068c125-6187-5350-891f-8443e27107ad",
+      "name": "Iced Sea Salt Latte",
+      "slug": "iced-sea-salt-latte",
+      "sizes": [
+        {
+          "id": "c2a81a4a-7f95-48a4-8c62-6d95a0f3f77a",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "22db58d6-a046-402c-bbe5-0bac1c50eb8b",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "2da96cf3-11a4-4bc1-aa8b-39bf4ca466b2",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "209a9406-3a89-4f84-9c9c-ef519a6c3e2b",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "855b2481-adef-4a29-8319-8aeb193a6d9a",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": false,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "4f3f934b-2a43-543c-8649-dbad40dbd649",
+      "name": "Iced Spanish Latte",
+      "slug": "iced-spanish-latte",
+      "sizes": [
+        {
+          "id": "9dd0da45-f927-4fbb-9ad5-f3a527e2e319",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "f1953e5e-4f90-4d57-a8a0-b2bac0d86446",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "07a96bcb-8b14-4dd5-a929-f838d6798f95",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "596b41e9-85dc-41ec-aaa6-ff27363845c9",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "3db8cb48-3d3e-4191-b42f-914ee5957472",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": false,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "2ae30bc6-9ab6-52e3-bdc4-8c96b7f947d8",
+      "name": "Iced Vietnamese Latte",
+      "slug": "vietnamese-coffee",
+      "sizes": [
+        {
+          "id": "dbb389ff-8fdf-4442-aefb-0fd71e29db6f",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "b670a21d-bea5-490d-bd6f-d168241acef2",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "10e31a6a-172c-4ce9-a329-891d672c0a26",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "a305170c-a6c8-40fa-ba98-eed8e953b472",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "0c1b0549-5300-4c82-a510-ab2582897b30",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": true,
+      "testPlaceholder": true,
+      "source": "FinalOriginalcustomerDesign.png: complete Vietnamese choice groups; user confirmed local identity mapping 2026-10-17",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "e887c173-01c8-5d37-8ee8-83770c8fec24",
+      "name": "Iced White Mocha — photo P074 (presentation review)",
+      "slug": "iced-white-mocha",
+      "sizes": [
+        {
+          "id": "f2784525-0234-4b65-9f34-8490aba414dc",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "0ae6b2fc-4534-4820-8c00-9cec57d4ae93",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "7d95bcbe-5677-4489-bfec-292e95c59b4a",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "ad9f12cc-a70a-4b80-8f0f-fc1f6e4c207c",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "edadcbd5-d9ab-480e-af84-96b5d42a8c11",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": true,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "f09a166c-650b-5f5a-9f0a-56257a67f35f",
+      "name": "Iced White Mocha — photo P075 (presentation review)",
+      "slug": "iced-white-mocha-photo-p075",
+      "sizes": [
+        {
+          "id": "162a121d-66fd-42cd-a33b-b988941522a0",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "52c2a1a7-32ac-4100-95d6-3f2e76542c0d",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "6465ed25-195c-4c36-9e47-6b9af91630b3",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "c8ce36c2-59f0-4ce2-985c-e19a3a459cb2",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "ae767d79-9e9c-4aea-81c3-adc6022b8006",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": true,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "d0b83871-2c87-5c3c-88be-700b92a18259",
+      "name": "Java Chip Frost",
+      "slug": "java-chip-frost",
+      "sizes": [
+        {
+          "id": "bcf2d419-0f10-4e09-ad07-4fc6e6dd8d4f",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "f795cab4-d26b-4cb0-a365-a7f410d1993c",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "2640de5e-3c50-4abb-8d5c-ed585544ff71",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "0f057957-0282-4dc1-be83-3a1e94024667",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "2b95580a-a962-442c-af3f-55e46766e594",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": true,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "1ef7a313-d2b1-57f4-8d35-00a699b29dbb",
+      "name": "Vanilla Cold Brew",
+      "slug": "vanilla-cold-brew",
+      "sizes": [
+        {
+          "id": "68148f92-0cf1-47c4-8bca-e67daf0acad5",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "7c0f56bf-aa18-403c-b9cf-aee4a44bce26",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "2ddd1042-a8b1-4519-b4d8-b1567cef77c3",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "dce31288-e925-4ed6-8f7d-36e90b043410",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "97faf581-6d36-4e4c-a053-5704069027d6",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": false,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "6d978e25-dd49-5c93-8d54-0170508efc95",
+      "name": "Vietnamese Coconut Latte",
+      "slug": "vietnamese-coconut-latte",
+      "sizes": [
+        {
+          "id": "b7c30f4f-5f07-4834-8273-4ff277bf8f2f",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "a68dc3a3-010e-4392-8126-74c7bc18436c",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "d866f1eb-fc05-40b1-a329-da46eda62c16",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "3db89b07-b312-4a39-9c8b-3441a165f48d",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "f0c9e801-c2f5-4eae-8681-8f6924ee1152",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": false,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "a822905e-4947-5fb8-bde0-f2a98d3eda64",
+      "name": "Vietnamese Egg Coffee",
+      "slug": "vietnamese-egg-coffee",
+      "sizes": [
+        {
+          "id": "10a41358-95c8-4a41-857a-fd04b657fe14",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "600b787e-f9f5-4d99-904c-daaf780ab918",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "d5347a66-a7e5-4f75-a928-e48b1830e2a2",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "ce99d017-6874-4bf7-a191-a51e79108f15",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "421b544c-d428-43c8-9b36-dea6f1d92654",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": false,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "ef637cc2-d7d0-5467-ab81-53d7efe72384",
+      "name": "Biscoff Milk",
+      "slug": "biscoff-milk",
+      "sizes": [
+        {
+          "id": "9308a8d3-2a28-496c-8d6d-fe1cd2aa3882",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "88422675-4807-4b98-8254-5e415f2180a4",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Non-coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "3c54112e-32d7-4930-92a2-fe8740f46051",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "01b70e21-17b0-4876-bf5c-71b99b8935b0",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "846ad1d4-7da5-48ae-9f44-0fdc330a98dc",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": true,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "66053a74-f246-562e-b42c-7d71c854b58f",
+      "name": "Blueberry Soda",
+      "slug": "blueberry-soda",
+      "sizes": [
+        {
+          "id": "dc39760e-c1e6-4fc6-8b26-c49499aa724f",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "11835578-2acd-4dbc-8c5c-55b581064261",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Non-coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "85028796-a319-4aa2-9c5c-df3cea1a3769",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "4eb49ec6-0273-4397-bff9-805eb0d96bc6",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "a7c3936e-483e-460d-9e9c-9161ec49dc4c",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": false,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "f4bf46e7-062b-5c0a-8b9d-595c8820bbe9",
+      "name": "Blueberry Yogurt Frost",
+      "slug": "blueberry-yogurt-frost",
+      "sizes": [
+        {
+          "id": "2ef14545-225a-43a0-93e7-ab2ede074063",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "f300e851-9f69-41e7-a4ee-69e6360a214b",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Non-coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "9bbc1c09-cc52-44e8-87fb-140eac6dcbe4",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "ab13aa93-1780-426f-bef0-35cb041a6073",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "a05bad52-0fd6-4cd0-bdc7-ddbdf8754335",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": false,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "1d7481c0-8506-5794-8277-feb064a42310",
+      "name": "Cookies and Cream Frost",
+      "slug": "cookies-cream-frost",
+      "sizes": [
+        {
+          "id": "a024f355-456e-4d88-9a4a-fc6527cbcc06",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "23ed71be-f453-443d-bc78-906a09e0273f",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Non-coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "1715f8a0-7103-4f81-b3c9-ea41cbacd7d5",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "f6e35aa8-7b17-4964-92d0-b0d5ac0a8d6d",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "deff5ad9-5f90-4eea-a6e9-0d8046ea0bc0",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": false,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "22b57b4c-87d6-5fa7-8290-36b3bfc9a595",
+      "name": "Cucumber Soda",
+      "slug": "cucumber-soda",
+      "sizes": [
+        {
+          "id": "d2205adc-6068-48fd-aa38-851169de5b42",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "984012ff-1915-4ff5-be66-002eb5ae35bd",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Non-coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "bdcab7b2-1fdb-4746-a460-ff22ac2b0ca0",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "d00a05c2-67b3-42ed-98e6-089cf1a535fa",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "7ebd7d51-6470-4f1e-a7fa-70f4f4a6dbba",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": false,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "d2ae8eac-ab73-5326-ab7f-914859a6f106",
+      "name": "Green Apple Soda",
+      "slug": "green-apple-soda",
+      "sizes": [
+        {
+          "id": "94d7b5b5-fd4e-4110-a85e-589cd75bbf3f",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "f1114444-0def-4879-8ec8-daa142a50f1c",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Non-coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "11cdcd90-0e24-40c3-b24f-3278834642e9",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "9aa9ba69-acfd-4684-88e4-3e94d6aa5065",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "c03cf428-54b4-49ee-9118-7a6e97cd115c",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": false,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "e6970f60-383f-5247-9129-6f1bba4289ce",
+      "name": "Iced Matcha Latte",
+      "slug": "iced-matcha",
+      "sizes": [
+        {
+          "id": "dc9f9a85-b55e-4a69-83fb-ae0d92dc318a",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "dfabd1a6-bc60-4a94-86a0-d4e7dce612c9",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Non-coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "26cb2ccf-db37-4045-bbab-1917b7619b1a",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "5a581539-ba2d-4c36-8706-1a4e2ddba3c9",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "1d27137f-32be-4396-abbb-bef29675a5df",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": true,
+      "testPlaceholder": true,
+      "source": "Historical cart shows 22oz and Original only; no complete choice group or confirmed current identity",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "625a47a0-5a04-5415-9c81-567063aa9ea1",
+      "name": "Lemon Fruit Soda",
+      "slug": "lemon-soda",
+      "sizes": [
+        {
+          "id": "b3116738-54c5-4350-b147-91bc6a16d0ce",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "edeed35c-9146-4ddc-889f-4c0d5fb53d75",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Non-coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "28a59280-db53-408e-aa78-d18a3e84225b",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "90250ebb-c208-4033-9957-4af9fb18d2f6",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "c1aa6191-06f2-4b95-b53f-c82eeb5dcbc4",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": false,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "a196159c-5af5-528c-a811-775ab2b3f6a4",
+      "name": "Lychee Soda",
+      "slug": "lychee-soda",
+      "sizes": [
+        {
+          "id": "c8b8e0e3-a76d-44d0-987a-9834ee309f1e",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "05dcf9b5-bc8d-4b06-89d8-adfe4d4b1409",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Non-coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "7ac0b267-64f8-4194-865c-9d638833bc86",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "cddd934b-0d35-4f0e-a482-6a4e98e5d10c",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "4cda838b-7691-4ce7-bd25-b89caff58bf4",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": false,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "bc89c586-7a31-511e-a564-e0747960dd92",
+      "name": "Mango Soda",
+      "slug": "mango-soda",
+      "sizes": [
+        {
+          "id": "9cbdd09a-042c-4cb9-bd9e-b4aff24206d1",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "b01c9afe-a5ef-495a-b525-c44bf9c4319b",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Non-coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "80ea288b-c0b6-4fb6-ac29-2867a5c464b3",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "3cab9a0f-14f2-4d26-bf78-2402772c1748",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "2b319bc6-3a63-495e-bcd5-165b2fb708e9",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": false,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "fa152e68-a90d-5257-84a8-958b4a43da5f",
+      "name": "Matcha Egg Creme",
+      "slug": "matcha-egg-creme",
+      "sizes": [
+        {
+          "id": "e58c965d-efb5-4bf3-9cb0-b76c4054c612",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "5fa63cd9-d406-43fc-b262-6ea2c96d0678",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Non-coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "0c77ad84-c7a7-41f7-9057-ef0ee0b69ae6",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "7c1688c5-f37f-4044-a6cc-20be32d9d9de",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "cbed63c5-3306-4588-bc35-94057ce71ff2",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": false,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "1a8c301c-3adc-587b-8b4a-c5c020e3b621",
+      "name": "Matcha Frost",
+      "slug": "matcha-frost",
+      "sizes": [
+        {
+          "id": "af9fdc75-bd8c-4b64-a2f0-d82400ad4c81",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "acd2f5aa-977b-430e-b5ad-10a320f7f050",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Non-coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "6edd013f-10db-4e6b-84da-e33cce333d8e",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "e155c81b-c815-42d5-ba3a-48d389d77cfa",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "7abef755-e2d3-446d-84f0-b3ee7037129f",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": false,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "3889ff5f-d9cb-5cc1-858b-fc120f04b77e",
+      "name": "Matcha Latte",
+      "slug": "hot-matcha-latte",
+      "sizes": [
+        {
+          "id": "344d6495-95f0-4ac0-abe0-a4679884ad65",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "5c65c749-4ac9-42e3-bdb6-2a16c4f34e4c",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Non-coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "9d91ad73-b8aa-43f6-8ce9-64f1df2f1a17",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "0032dfeb-e71e-42bd-9855-e121521442bf",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "95519b28-b5fe-41fc-b908-1c841094dca4",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": true,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "3ea559cf-54e8-5b89-a9cb-21fecf282dc9",
+      "name": "Milo Dinosaur",
+      "slug": "milo-dinosaur",
+      "sizes": [
+        {
+          "id": "665aed8e-f6d1-48c6-83de-ccd13b7ff7c5",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "196699a1-d540-4b16-b62d-e043330c6e12",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Non-coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "c3b08e9a-c65b-4211-8469-7a565703384d",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "2d778d45-a88d-4603-9097-98614d0799fe",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "9ce1a134-8410-4db0-a91d-6e92f3e03139",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": false,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "5736d6fa-8f1f-550e-baaa-1ef77fe8232d",
+      "name": "Mixed Berries Yogurt Frost",
+      "slug": "mixed-berries-yogurt-frost",
+      "sizes": [
+        {
+          "id": "68b98f5e-c940-4231-84c9-fe7cab4075d3",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "8ed7384d-106c-40dc-9bc7-cf0d457ba8f0",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Non-coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "1fda48e8-d05c-440d-a482-c956984a9321",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "50c286ac-8de4-4e2b-858a-8b503a654949",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "c4470854-acef-4642-b287-5181b385078e",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": false,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "1f653470-df05-5fa4-90c3-b270c9487049",
+      "name": "Nutty Choco Frost",
+      "slug": "nutty-choco-frost",
+      "sizes": [
+        {
+          "id": "8a826463-fcd2-4c56-b99d-9b3688f75f21",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "d49fea5d-f610-49ac-ac7b-933ca78a7bd0",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Non-coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "f9afc30e-406f-4818-8f08-67889cc11984",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "714baee3-79c4-49d5-ac80-a11c433d4284",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "d1a44b74-1411-4092-af2c-385a36281af0",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": true,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "aeca5523-4714-5b2e-91e2-2d2655e055d3",
+      "name": "Peach Mango Soda",
+      "slug": "peach-mango-soda",
+      "sizes": [
+        {
+          "id": "4fe89be3-bac5-4eed-a012-3579d3239a8b",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "913f6f5e-bfbf-43ab-ac1f-f1f454c05efc",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Non-coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "0377bb05-1e64-4764-aacc-49d67400f8dd",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "f8422361-485c-4217-a616-416dfd7f676a",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "ed2e89bf-a1cf-4fec-9c47-0eb76e458ced",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": false,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "0f980f99-8c9b-532e-a5c6-aa319498297c",
+      "name": "Strawberries and Cream Frost",
+      "slug": "strawberries-cream-frost",
+      "sizes": [
+        {
+          "id": "e8004f50-747c-45dc-9d9a-12a6ea64c64c",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "0c0c4638-2012-4011-aa1a-7618a4cc3107",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Non-coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "a576fa42-1b37-4cd9-acdb-635a308e52fd",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "85cfaee2-00c1-416c-9f8c-a61a00440dad",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "37e96b41-8721-406e-bd3b-3fd890360ba7",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": false,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "887c699f-1e7a-574e-8d72-b4840ec137f7",
+      "name": "Strawberry and Matcha",
+      "slug": "strawberry-matcha",
+      "sizes": [
+        {
+          "id": "244b35c7-e5b8-4d9a-bc09-e9497cf829d0",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "3eeffb62-7343-4d34-bc22-ee44aec6947e",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Non-coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "2df232a5-ae6b-47ed-a4c6-a3f00217c3d9",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "b9967329-06c8-4038-ae86-16586e3d1ca3",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "8ec08406-548c-4f32-87f4-5346627e0e8b",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": false,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "b87b8acd-ed1f-5b9c-8397-c1e27643bd28",
+      "name": "Strawberry Soda",
+      "slug": "strawberry-soda",
+      "sizes": [
+        {
+          "id": "195ff681-bd07-4a58-a4e0-5a380aab40db",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "0c7513e7-2de0-48af-a474-ef9b5dc8328c",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Non-coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "d6129c9e-5cf6-4b93-ab96-058a05747ae1",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "7067c7a3-4ea6-4288-be5e-c515d28cb3c8",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "5de28e66-07ae-4245-9008-bf2f2e6bd722",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": false,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "5834cb3b-95ff-5060-9bb0-6fc906802f10",
+      "name": "Ube Latte",
+      "slug": "ube-latte",
+      "sizes": [
+        {
+          "id": "5df16bd5-a898-4c70-aa73-aa5011015437",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "05bb65fc-e144-4dbc-9c3e-e5114ed61ae8",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Non-coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "24d861dd-c2e9-44b2-81af-f8307717197b",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "8f514062-4913-48b6-a4b1-ab2a56b003aa",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "b27638bd-a84d-432e-a112-8c3118e93d8f",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": true,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    },
+    {
+      "id": "4957b26b-d384-53eb-b806-915283508beb",
+      "name": "Ube Milk",
+      "slug": "ube-milk",
+      "sizes": [
+        {
+          "id": "358d92ad-40f5-4aa2-99b2-78939c8331e4",
+          "label": "16oz",
+          "active": true,
+          "testPrice": 1
+        },
+        {
+          "id": "f1cfe36d-883d-4f41-b38c-ebeaec8b9fc5",
+          "label": "22oz",
+          "active": true,
+          "testPrice": 1
+        }
+      ],
+      "category": "Non-coffee",
+      "basePrice": 1,
+      "sweetness": [
+        {
+          "id": "7bbbe718-b1d0-4444-82b8-9c6c7162e9cb",
+          "label": "Original",
+          "active": true
+        },
+        {
+          "id": "b0d70207-a009-4e59-a484-10adbd204636",
+          "label": "Less Sweet",
+          "active": true
+        },
+        {
+          "id": "d28f357f-b0d4-4b9c-a066-b9fd6a0fa4b3",
+          "label": "Sweeter",
+          "active": true
+        }
+      ],
+      "priceApproved": false,
+      "identityReview": true,
+      "testPlaceholder": true,
+      "source": "No complete choice list in reviewed product sources",
+      "ownerConfirmationRequired": true,
+      "developerDraft": {
+        "profile": "local-all-drinks",
+        "sizes": [
+          "16oz",
+          "22oz"
+        ],
+        "sweetness": [
+          "Original",
+          "Less Sweet",
+          "Sweeter"
+        ],
+        "localConfigurationApproved": true,
+        "officialCurrentMenuApproved": false
+      }
+    }
+  ],
+  "catalogSafeguards": {
+    "onePesoBasePrices": 108,
+    "initializedProducts": 108,
+    "unapprovedPlaceholders": 108
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "purpose": "PROPOSAL ONLY: not Wrangler configuration or active application settings",
+  "status": "BLOCKED_PENDING_RUNTIME_AND_SECURITY_APPROVAL",
+  "deploymentAllowed": false,
+  "publicOrderingEnabled": false,
+  "privateTestOrderingEnabled": false,
+  "canonicalOrigin": "https://YOUR_WORKER.YOUR_SUBDOMAIN.workers.dev",
+  "runtimeChoice": "PENDING: vinext compatibility evaluation; OpenNext alternative requires a separate decision",
+  "compatibilityDateProposal": "2026-10-17",
+  "nodeCompatibility": "Verify adapter requirements; current Workers dates enable Node compatibility by default",
+  "databaseTransport": "PENDING: scoped PostgreSQL login through Supavisor; never an administrator/service-role application connection",
+  "hyperdriveEnabled": false,
+  "databaseResultCachingEnabled": false,
+  "requiredServerSecretNames": ["GUEST_DATABASE_CONNECTION", "GUEST_IP_HMAC_KEY"],
+  "requiredNonSecretSettings": ["SUPABASE_PROJECT_URL", "SUPABASE_PUBLISHABLE_KEY", "CANONICAL_ORIGIN", "ACCESS_TEAM_ISSUER", "ACCESS_APPLICATION_AUDIENCE"],
+  "denyLocalFlags": ["EARVINS_LOCAL_ORDERING", "EARVINS_GUEST_LOCAL_BACKEND", "EARVINS_GUEST_ALLOW_INSECURE_LOCAL_HTTP", "EARVINS_LOCAL_ANON_KEY", "EARVINS_GUEST_TEST_DIST"],
+  "excludeFromPublishedArtifacts": [".env*", "references/", "generated-assets/", "tmp/", "supabase/local-only/", "scripts/", "tests*/", "docs/", ".git/"],
+  "removeProductionRoutes": ["/local-menu-preview", "/api/local-menu-preview/**"],
+  "securityGates": [
+    "Reject missing or unknown environment configuration",
+    "Verify Access JWT issuer, audience, signature, expiry and developer allowlist before private APIs",
+    "Protect workers.dev, preview/version and alternate-route origins; reject bypass routes",
+    "Require active staff role and verified MFA independently of Access",
+    "Refuse LOCAL capabilities and unapproved or placeholder prices",
+    "Preserve CSRF, guest ownership, database quotas and authoritative checkout",
+    "Resolve shared ingress protection before public use"
+  ]
+}

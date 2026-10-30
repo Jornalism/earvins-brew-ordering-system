@@ -1,0 +1,14 @@
+{
+  "status": "PROPOSED_NOT_EXECUTED",
+  "projectRef": "yzcyhxokibfyprpbkrkv",
+  "baselineSha256": "a03403534507246169b6a1b60a961df59b057146ddd54eeff1917f13de7cb1f5",
+  "version": "20261021001400",
+  "source": "deployment/workers/security-014.proposed.sql",
+  "sourceSha256": "8a3e4408061fe4da293b302dffdb3f8fd4a28f5a10bf6971eb2b3687a7a15b1d",
+  "wrapperSha256": "51e3d98068fe6dd57317889084e55c756a6c71c71edfd1b94e2019bcc9e5b255",
+  "verificationSha256": "5e6c6dece77c8214687bfe1d91811a3b8fe0d572a9bb42e9367c42d813800d50",
+  "expectedTables": 22,
+  "expectedHistory": 14,
+  "expectedApplicationRows": 0,
+  "loginProvisioning": false
+}
