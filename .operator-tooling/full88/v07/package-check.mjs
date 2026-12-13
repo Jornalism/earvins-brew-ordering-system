@@ -1,0 +1,12 @@
+import fs from 'node:fs';import assert from 'node:assert/strict';import {build} from 'esbuild';import {pathToFileURL} from 'node:url';
+const root=import.meta.dirname;
+await build({entryPoints:[root+'/src/coordinator.ts'],bundle:true,platform:'node',format:'esm',target:'node24',outfile:root+'/dist/coordinator.mjs',sourcemap:false});
+await build({entryPoints:[root+'/src/sdk-adapter.mjs'],bundle:true,platform:'node',format:'esm',target:'node24',outfile:root+'/dist/sdk-adapter.mjs',sourcemap:false});
+const module=await import(pathToFileURL(root+'/dist/coordinator.mjs'));
+assert.throws(()=>module.productionCoordinator(),/PROTECTED_APPROVAL_PORT_UNCONFIGURED/);
+const empty=new module.Coordinator({adapter:{},reviewedV07PackageSha256:'d'.repeat(64)});
+const result=await empty.run('STAGE_88_DRAFTS_IMAGES_INSERT_ONLY','SYNTHETIC_BUNDLE_ATTEMPT',null);
+assert.equal(result.code,'PROTECTED_APPROVAL_PORT_UNCONFIGURED');assert.equal(result.counters.mutationAttempts,0);
+const adapter=await import(pathToFileURL(root+'/dist/sdk-adapter.mjs'));assert.equal(typeof adapter.sdkFull88InitializationAdapter,'function');
+fs.writeFileSync(root+'/evidence/package-check.json',JSON.stringify({status:'PASS',bundles:2,productionEntryFailsClosed:true,noConfiguredApprovalPort:true,noSdkClientCreated:true,sourceMaps:false,hostedCalls:0},null,2)+'\n');
+console.log('TWO OFFLINE BUNDLES PASS; production entry UNCONFIGURED; zero SDK dispatch.');

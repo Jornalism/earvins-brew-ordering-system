@@ -22,7 +22,7 @@ export function createDemoServer({menu,address,netmask,port,upstreamPort,env=pro
   const cookie=(req.headers.cookie||'').split(';').map(x=>x.trim()).find(x=>x.startsWith('earvins_lan_demo='))?.slice(17);
   if(pathname==='/api/local-full-menu'&&req.method==='GET'){
    const session=store.session(cookie);res.setHeader('Set-Cookie',`earvins_lan_demo=${session.id}; Path=/; HttpOnly; SameSite=Strict`);
-   return output(res,200,{...menu,localDemo:{csrf:session.csrf,epoch:store.epoch}});
+   return output(res,200,{...store.menu,localDemo:{csrf:session.csrf,epoch:store.epoch}});
   }
   if(pathname.startsWith('/api/local-demo/')){
    if(req.method!=='GET')store.admit(cookie,req.headers['x-demo-csrf']);

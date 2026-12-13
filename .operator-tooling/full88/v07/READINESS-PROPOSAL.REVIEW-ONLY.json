@@ -1,0 +1,376 @@
+{
+  "version": 7,
+  "authority": "REVIEW ONLY; not a grant, receipt, recovery manifest or live acceptance",
+  "ownerCatalogRules": "APPROVED_PINNED_SOURCE",
+  "sourceIntegration": "PINNED_V06_SOURCE; V07 NOT CANONICALLY INTEGRATED",
+  "databaseSchemaAdmission": "NOT_CHECKED",
+  "liveDatabaseReadback": "NOT_CHECKED",
+  "priceApproval": "NOT_CHECKED",
+  "publication": "NOT_CHECKED",
+  "availability": "NOT_CHECKED",
+  "tables": "NOT_CHECKED",
+  "productionRelease": "NOT_AUTHORIZED",
+  "productionApprovalPortConfigured": false,
+  "historicalOrderingRulesReady": [
+    {
+      "productId": "ec130dbd-82f6-5f88-b742-8b530d442787",
+      "value": true
+    },
+    {
+      "productId": "f0431f89-9690-5f9f-a940-747703255f26",
+      "value": true
+    },
+    {
+      "productId": "7482b214-742b-5dfc-92e7-3ed8697c7959",
+      "value": true
+    },
+    {
+      "productId": "cb5b1ab6-059e-52b3-8d07-e818a9010e5b",
+      "value": true
+    },
+    {
+      "productId": "4c6f7e96-8933-53d7-8c62-bd6d5d03ccca",
+      "value": true
+    },
+    {
+      "productId": "3b552860-5e1a-5618-a412-139442e6876d",
+      "value": true
+    },
+    {
+      "productId": "f8102dd3-2a3c-5e79-815d-a97a29598020",
+      "value": true
+    },
+    {
+      "productId": "02900c7a-bfa7-54a0-952b-5a0eb78c3473",
+      "value": true
+    },
+    {
+      "productId": "b15e69e3-6c70-51d6-ab07-c24be65f676d",
+      "value": true
+    },
+    {
+      "productId": "dc69e67e-1485-5032-8078-06a0de88e0dc",
+      "value": true
+    },
+    {
+      "productId": "c58af6e8-4c45-506a-8750-3a9e2ca29227",
+      "value": true
+    },
+    {
+      "productId": "f418818d-9235-5c78-8a23-05f91dcf328a",
+      "value": true
+    },
+    {
+      "productId": "f6ee38fc-e97a-54f8-902a-91fa77aecd22",
+      "value": true
+    },
+    {
+      "productId": "83bebe4f-3d66-5a6a-97a8-9803f4476874",
+      "value": true
+    },
+    {
+      "productId": "39124a1b-dee3-5ed8-a715-8d6da11a44f4",
+      "value": true
+    },
+    {
+      "productId": "5703110e-c0e3-5237-88cf-57e86a5e242f",
+      "value": true
+    },
+    {
+      "productId": "3053d9cb-d800-5b7a-b6cc-456cc5ca5363",
+      "value": true
+    },
+    {
+      "productId": "44cc9120-d288-5064-ad3c-88f46aae49fc",
+      "value": true
+    },
+    {
+      "productId": "18210a0e-a90e-55cd-8c1e-34c7023fa652",
+      "value": true
+    },
+    {
+      "productId": "63a67de9-a7d8-53f1-ad08-4c6b6089df54",
+      "value": true
+    },
+    {
+      "productId": "853b43ea-33ab-5b59-8c10-283a105821c7",
+      "value": true
+    },
+    {
+      "productId": "9ac62468-c769-53f1-ad14-cad467e33da0",
+      "value": true
+    },
+    {
+      "productId": "114eb57a-9616-53bf-b995-6081377e5b91",
+      "value": true
+    },
+    {
+      "productId": "3b82e1c4-f439-5303-bd99-8a3eabf43f2e",
+      "value": true
+    },
+    {
+      "productId": "bcd376c9-684b-5aa7-9988-d3d31fa11375",
+      "value": true
+    },
+    {
+      "productId": "61421626-5c2e-584e-8cf4-46b2a540e168",
+      "value": true
+    },
+    {
+      "productId": "eb624e04-d97e-58f0-b8d3-484eded882cc",
+      "value": true
+    },
+    {
+      "productId": "178b61b6-3d12-5ef1-b092-460fba6caf5e",
+      "value": true
+    },
+    {
+      "productId": "ea46b70d-d07f-558c-a856-ac3463dfa559",
+      "value": true
+    },
+    {
+      "productId": "adafb36f-6c3d-56d7-a123-e808ded4281d",
+      "value": true
+    },
+    {
+      "productId": "58e85ceb-618c-53a8-b11c-e1ec88ff811c",
+      "value": true
+    },
+    {
+      "productId": "a822905e-4947-5fb8-bde0-f2a98d3eda64",
+      "value": true
+    },
+    {
+      "productId": "fa152e68-a90d-5257-84a8-958b4a43da5f",
+      "value": true
+    },
+    {
+      "productId": "0679f6ac-1c99-55eb-8f4e-3bf356fb527b",
+      "value": true
+    },
+    {
+      "productId": "21a8bd7a-fee7-591b-9cb7-8d0b6e2954f3",
+      "value": true
+    },
+    {
+      "productId": "8c94637c-6da9-587f-b428-aa9200b5ab95",
+      "value": true
+    },
+    {
+      "productId": "47260f63-3fac-56fe-bcab-4d73fcec78b0",
+      "value": true
+    },
+    {
+      "productId": "4cd9e27e-d1d7-5602-9e35-364d2559a104",
+      "value": true
+    },
+    {
+      "productId": "ee2f5d5e-354e-5016-8439-cc5d284751b8",
+      "value": true
+    },
+    {
+      "productId": "908acfa1-7f3e-52ea-a1ff-75bb7cdf3c97",
+      "value": true
+    },
+    {
+      "productId": "4957b26b-d384-53eb-b806-915283508beb",
+      "value": true
+    },
+    {
+      "productId": "5834cb3b-95ff-5060-9bb0-6fc906802f10",
+      "value": true
+    },
+    {
+      "productId": "a196159c-5af5-528c-a811-775ab2b3f6a4",
+      "value": true
+    },
+    {
+      "productId": "625a47a0-5a04-5415-9c81-567063aa9ea1",
+      "value": true
+    },
+    {
+      "productId": "d2ae8eac-ab73-5326-ab7f-914859a6f106",
+      "value": true
+    },
+    {
+      "productId": "b87b8acd-ed1f-5b9c-8397-c1e27643bd28",
+      "value": true
+    },
+    {
+      "productId": "66053a74-f246-562e-b42c-7d71c854b58f",
+      "value": true
+    },
+    {
+      "productId": "bc89c586-7a31-511e-a564-e0747960dd92",
+      "value": true
+    },
+    {
+      "productId": "aeca5523-4714-5b2e-91e2-2d2655e055d3",
+      "value": true
+    },
+    {
+      "productId": "2f47df16-bfb4-50b9-8668-d57fcc7ba5cc",
+      "value": true
+    },
+    {
+      "productId": "1d7481c0-8506-5794-8277-feb064a42310",
+      "value": true
+    },
+    {
+      "productId": "d0b83871-2c87-5c3c-88be-700b92a18259",
+      "value": true
+    },
+    {
+      "productId": "1f653470-df05-5fa4-90c3-b270c9487049",
+      "value": true
+    },
+    {
+      "productId": "0f980f99-8c9b-532e-a5c6-aa319498297c",
+      "value": true
+    },
+    {
+      "productId": "1a8c301c-3adc-587b-8b4a-c5c020e3b621",
+      "value": true
+    },
+    {
+      "productId": "f4bf46e7-062b-5c0a-8b9d-595c8820bbe9",
+      "value": true
+    },
+    {
+      "productId": "5736d6fa-8f1f-550e-baaa-1ef77fe8232d",
+      "value": true
+    },
+    {
+      "productId": "3ea559cf-54e8-5b89-a9cb-21fecf282dc9",
+      "value": true
+    },
+    {
+      "productId": "ef637cc2-d7d0-5467-ab81-53d7efe72384",
+      "value": true
+    },
+    {
+      "productId": "e6970f60-383f-5247-9129-6f1bba4289ce",
+      "value": true
+    },
+    {
+      "productId": "887c699f-1e7a-574e-8d72-b4840ec137f7",
+      "value": true
+    },
+    {
+      "productId": "940b7a0e-8e95-5429-8df0-96133f372e8d",
+      "value": true
+    },
+    {
+      "productId": "92f2c077-b2a0-58c1-aacb-24c9c90a0479",
+      "value": true
+    },
+    {
+      "productId": "a804510d-7534-5b34-86de-a296f18b9521",
+      "value": true
+    },
+    {
+      "productId": "2ae30bc6-9ab6-52e3-bdc4-8c96b7f947d8",
+      "value": true
+    },
+    {
+      "productId": "4f3f934b-2a43-543c-8649-dbad40dbd649",
+      "value": true
+    },
+    {
+      "productId": "75deef4e-8e7b-5a40-a626-0c0ee4978372",
+      "value": true
+    },
+    {
+      "productId": "7068c125-6187-5350-891f-8443e27107ad",
+      "value": true
+    },
+    {
+      "productId": "d75160ac-ae11-5e95-b644-cb304a55ebb4",
+      "value": true
+    },
+    {
+      "productId": "d3b4f94f-44a4-5dc4-a63a-f099cd4b2c21",
+      "value": true
+    },
+    {
+      "productId": "1ef7a313-d2b1-57f4-8d35-00a699b29dbb",
+      "value": false
+    },
+    {
+      "productId": "fe0dc64a-dc70-5c87-bfb7-85c5a774e80d",
+      "value": true
+    },
+    {
+      "productId": "476d25c5-8601-50ef-ab69-bae70e8358d2",
+      "value": true
+    },
+    {
+      "productId": "9141d87f-4def-51ab-9168-2c58e5c2ffb1",
+      "value": true
+    },
+    {
+      "productId": "f09a166c-650b-5f5a-9f0a-56257a67f35f",
+      "value": true
+    },
+    {
+      "productId": "295c8234-5ad4-5661-b428-3a20c6152969",
+      "value": true
+    },
+    {
+      "productId": "43236afc-76f9-5b98-b054-8b078e24d97d",
+      "value": true
+    },
+    {
+      "productId": "b066327f-0090-56d2-b9c8-354e9c9ded5f",
+      "value": true
+    },
+    {
+      "productId": "68c6d5a2-1256-516a-936d-00c7027b5843",
+      "value": true
+    },
+    {
+      "productId": "3c13ec5d-2835-55b6-aac9-ae68b2e9e3cd",
+      "value": true
+    },
+    {
+      "productId": "e88e0ae3-1cd6-516b-bcfa-014c54c4edca",
+      "value": true
+    },
+    {
+      "productId": "56ef565d-b05a-5630-b9a5-e6c929b99f61",
+      "value": true
+    },
+    {
+      "productId": "1ac6dbaf-54f9-54b3-b8bb-258c3e36f152",
+      "value": true
+    },
+    {
+      "productId": "0e1d57c4-7392-59d4-940e-6d55267222f2",
+      "value": true
+    },
+    {
+      "productId": "d4187386-725e-5dbb-876c-776c3b80bbf0",
+      "value": true
+    },
+    {
+      "productId": "3889ff5f-d9cb-5cc1-858b-fc120f04b77e",
+      "value": true
+    },
+    {
+      "productId": "c962cfc9-5638-5473-8105-ce7662cf998c",
+      "value": false
+    },
+    {
+      "productId": "3e4f1a55-1b71-59e6-bb2a-ce30749079e5",
+      "value": true
+    }
+  ],
+  "requiredSelectorSqlSha256": "79ec4fbafc984c3f3e80ba00c05fbc2e73a9e05eff66cb64f0d39ff6c95c9564",
+  "phaseScopes": [
+    "STAGE_88_DRAFTS_IMAGES_INSERT_ONLY",
+    "APPROVE_88_OWNER_PRICES",
+    "PUBLISH_88_STILL_UNAVAILABLE",
+    "SET_88_OWNER_AVAILABILITY",
+    "INITIALIZE_8_DB_GENERATED_TABLES"
+  ]
+}

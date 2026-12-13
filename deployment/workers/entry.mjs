@@ -1,6 +1,7 @@
 import application from 'vinext/server/fetch-handler';
 import {createProductionHandler} from './src/lib/deployment/worker-handler';
 import {routeBoundary} from './src/lib/deployment/public-boundary';
+export {OrderSignalRoom} from './src/lib/order-signals';
 
 // Called inside the security envelope, including for JS/CSS/font requests.
 // The pinned adapter omits clientBuildFiles from its asset manifest.

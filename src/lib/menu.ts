@@ -1,6 +1,7 @@
 export const categories = ['Coffee', 'Non-coffee', 'Pastries', 'Sandwiches', 'Pasta', 'Meals', 'Add-ons'] as const;
 export type Category = typeof categories[number];
-export type Product = { id: string; name: string; category: Category; menuSectionId?:string|null; menuSection?:string|null; description: string; price: number; image: string; sizes?: {id?:string;label: string; price: number}[]; sweetnessOptions?:{id:string;label:string}[]; sweetness?: boolean; soldOut?: boolean; archived?:boolean; presentationNote?:string; customizationBlocked?:boolean };
+import type {SelectorOption,SelectorRules,SelectorPair} from './product-selectors';
+export type Product = { flavorOptions?:SelectorOption[];temperatureOptions?:SelectorOption[];selectionRules?:SelectorRules;selectorPairs?:SelectorPair[];optionRevision?:string; id: string; name: string; category: Category; menuSectionId?:string|null; menuSection?:string|null; description: string; price: number; image: string; sizes?: {id?:string;label: string; price: number}[]; sweetnessOptions?:{id:string;label:string}[]; sweetness?: boolean; soldOut?: boolean; archived?:boolean; presentationNote?:string; customizationBlocked?:boolean };
 // Demonstration prices and availability, not a production catalog.
 export const products: Product[] = [
   {id:'vietnamese-coffee', name:'Vietnamese Coffee', category:'Coffee', description:'Rich coffee, smooth and bold.', price:120, image:'iced vietnamese latte - grab.png', sizes:[{label:'16oz',price:120},{label:'22oz',price:150}], sweetness:true},

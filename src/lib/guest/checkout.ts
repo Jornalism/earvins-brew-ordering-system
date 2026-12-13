@@ -1,9 +1,13 @@
 import 'server-only';
+import {parseOrderItem} from './order-item-input';
 import { randomBytes } from 'node:crypto';
 import type { NextRequest } from 'next/server';
 import { guestConfig, GuestError, type GuestConfig } from './config';
 import { guestTransaction } from './database';
 import { csrfToken, failure, hashToken, ipHash, jsonBody, metadata, requireCsrf, response, setGuestCookie, uuid } from './security';
+import {productionRequest} from '@/lib/deployment/request-context';
+import {signalResponse} from '@/lib/order-signals';
+import {orderCommitted} from '@/lib/server-order-signals';
 
 function object(value: unknown): value is Record<string, unknown> { return !!value && typeof value === 'object' && !Array.isArray(value); }
 function keys(value: Record<string, unknown>, allowed: string[]) { if (Object.keys(value).some(k => !allowed.includes(k))) throw new GuestError(400, 'INVALID_REQUEST'); }
@@ -34,14 +38,7 @@ export async function submit(request: NextRequest) {
     const body = await jsonBody(request);
     if (!object(body)) throw new GuestError(400, 'INVALID_REQUEST'); keys(body, ['tableQr', 'items']);
     if (typeof body.tableQr !== 'string' || !uuid.test(body.tableQr) || !Array.isArray(body.items) || body.items.length < 1 || body.items.length > 50) throw new GuestError(400, 'INVALID_REQUEST');
-    const items = body.items.map((item: unknown) => {
-      if (!object(item)) throw new GuestError(400, 'INVALID_REQUEST'); keys(item, ['productId', 'quantity', 'sizeOptionId', 'sweetnessOptionId', 'note']);
-      if (typeof item.productId !== 'string' || !uuid.test(item.productId) || !Number.isInteger(item.quantity) || Number(item.quantity) < 1 || Number(item.quantity) > 99) throw new GuestError(400, 'INVALID_REQUEST');
-      for (const option of ['sizeOptionId', 'sweetnessOptionId']) if (item[option] !== undefined && (typeof item[option] !== 'string' || !uuid.test(item[option]))) throw new GuestError(400, 'INVALID_REQUEST');
-      if (item.note !== undefined && (typeof item.note !== 'string' || item.note.length > 500 || item.note.includes('\0'))) throw new GuestError(400, 'INVALID_REQUEST');
-      return { product_id: item.productId, quantity: item.quantity, ...(item.sizeOptionId ? { size_option_id: item.sizeOptionId } : {}),
-        ...(item.sweetnessOptionId ? { sweetness_option_id: item.sweetnessOptionId } : {}), ...(item.note !== undefined ? { note: item.note } : {}) };
-    });
+    let items:Record<string,unknown>[];try{items=body.items.map(parseOrderItem);}catch{throw new GuestError(400,'INVALID_REQUEST');}
     const order = await guestTransaction(config, async db => {
       // Both queries share one transaction. Never send the private raw order row.
       const fn=config!.localTest?'private.local_place_order':'private.place_order';
@@ -49,7 +46,7 @@ export async function submit(request: NextRequest) {
       const read = await db.query('select private.read_guest_order($1::bytea,$2::uuid) as value', [hashToken(token), created.rows[0].id]);
       return read.rows[0].value;
     },request.signal);
-    return response({ order }, 200);
+    await orderCommitted(order.id);return response({ order }, 200);
   } catch (error) { return failure(error, config); }
 }
 
@@ -69,4 +66,12 @@ export async function retrieve(request: NextRequest, id: string) {
     if ((error as { code?: string }).code === '42501') return response({ error: 'ORDER_NOT_FOUND' }, 404);
     return failure(error, config);
   }
+}
+
+export async function orderEvents(request:NextRequest,id:string){
+ let config:GuestConfig|undefined;
+ try{config=guestConfig();const token=metadata(request,config,false);if(!token)throw new GuestError(401,'SESSION_REQUIRED');if(!uuid.test(id))throw new GuestError(400,'INVALID_REQUEST');
+  await guestTransaction(config,async db=>{await db.query('select private.read_guest_order($1::bytea,$2::uuid) as value',[hashToken(token),id]);},request.signal);
+  return signalResponse(productionRequest()?.orderSignals,request,'order',id);
+ }catch(error){if((error as{code?:string}).code==='42501')return response({error:'ORDER_NOT_FOUND'},404);return failure(error,config);}
 }

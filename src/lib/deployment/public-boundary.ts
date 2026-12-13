@@ -4,7 +4,7 @@ import {isIP} from 'node:net';
 const uuid='[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}';
 const page=new RegExp(`^/(?:product/${uuid}|order/${uuid}(?:/status)?)$`);
 const image=new RegExp(`^/api/catalog-image/${uuid}$`);
-const order=new RegExp(`^/api/guest/orders/${uuid}$`);
+const order=new RegExp(`^/api/guest/orders/${uuid}(?:/events)?$`);
 export type RouteBoundary='staff'|'customer'|'checkout-closed'|'denied';
 
 /** One canonical path shared with the method classifier; never forward a path

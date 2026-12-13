@@ -1,0 +1,8 @@
+{
+  "reviewOnly": true,
+  "applyAutomatically": false,
+  "appendBindings": [{"name":"ORDER_SIGNALS","class_name":"OrderSignalRoom"}],
+  "appendMigrationAfterCheckingExistingHistory": {"tag":"order-signals-1","new_sqlite_classes":["OrderSignalRoom"]},
+  "preserve": ["workers_dev=false","preview_urls=false","routes=[]","checkout disabled","all existing bindings and Access protections"],
+  "note":"No hosted change made. Owner must separately approve the native binding/migration and private acceptance. No Supabase schema, new JWT or signing secret is needed. No order data is stored in the relay."
+}

@@ -1,0 +1,12 @@
+{
+  "extends": "../v07/tsconfig.json",
+  "include": [
+    "src/**/*.ts"
+  ],
+  "exclude": [
+    "tests",
+    "evidence",
+    "dist",
+    "node_modules"
+  ]
+}

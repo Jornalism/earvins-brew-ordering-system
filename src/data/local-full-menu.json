@@ -1236,8 +1236,58 @@
           "price": 105
         }
       ],
-      "presentationNote": "Shown flavors: Hazelnut, Vanilla, Almond. Flavor selection and pricing need confirmation before cart use.",
-      "customizationBlocked": true
+      "presentationNote": "Isolated option implementation — checkout remains disabled.",
+      "customizationBlocked": false,
+      "flavorOptions": [
+        {
+          "id": "c1a0bf62-bccd-8543-bf9a-a2bea4ee4f0e",
+          "label": "Hazelnut",
+          "isActive": true
+        },
+        {
+          "id": "652e11e6-1e7c-8d74-ac90-da25332151bd",
+          "label": "Vanilla",
+          "isActive": true
+        },
+        {
+          "id": "77a87f99-9ff5-8823-b308-94521b830f4d",
+          "label": "Almond",
+          "isActive": true
+        }
+      ],
+      "selectionRules": {
+        "flavorRequired": true,
+        "temperatureRequired": false,
+        "defaultFlavorOptionId": "c1a0bf62-bccd-8543-bf9a-a2bea4ee4f0e",
+        "defaultTemperatureOptionId": null
+      },
+      "selectorPairs": [
+        {
+          "sizeOptionId": "68148f92-0cf1-47c4-8bca-e67daf0acad5",
+          "flavorOptionId": "c1a0bf62-bccd-8543-bf9a-a2bea4ee4f0e"
+        },
+        {
+          "sizeOptionId": "68148f92-0cf1-47c4-8bca-e67daf0acad5",
+          "flavorOptionId": "652e11e6-1e7c-8d74-ac90-da25332151bd"
+        },
+        {
+          "sizeOptionId": "68148f92-0cf1-47c4-8bca-e67daf0acad5",
+          "flavorOptionId": "77a87f99-9ff5-8823-b308-94521b830f4d"
+        },
+        {
+          "sizeOptionId": "7c0f56bf-aa18-403c-b9cf-aee4a44bce26",
+          "flavorOptionId": "c1a0bf62-bccd-8543-bf9a-a2bea4ee4f0e"
+        },
+        {
+          "sizeOptionId": "7c0f56bf-aa18-403c-b9cf-aee4a44bce26",
+          "flavorOptionId": "652e11e6-1e7c-8d74-ac90-da25332151bd"
+        },
+        {
+          "sizeOptionId": "7c0f56bf-aa18-403c-b9cf-aee4a44bce26",
+          "flavorOptionId": "77a87f99-9ff5-8823-b308-94521b830f4d"
+        }
+      ],
+      "optionRevision": "2026-10-30T00:00:00.000Z"
     },
     {
       "id": "fe0dc64a-dc70-5c87-bfb7-85c5a774e80d",
@@ -1632,8 +1682,45 @@
           "price": 130
         }
       ],
-      "presentationNote": "Shown temperature choices: Hot / Ice. Temperature selection and pricing need confirmation before cart use.",
-      "customizationBlocked": true
+      "presentationNote": "Isolated option implementation — checkout remains disabled.",
+      "customizationBlocked": false,
+      "temperatureOptions": [
+        {
+          "id": "862288cf-9807-8b01-968b-3b9720048a3c",
+          "label": "Hot",
+          "isActive": true
+        },
+        {
+          "id": "62ab0ceb-c1b5-877a-b6f9-3ad13a7df7ba",
+          "label": "Ice",
+          "isActive": true
+        }
+      ],
+      "selectionRules": {
+        "flavorRequired": false,
+        "temperatureRequired": true,
+        "defaultFlavorOptionId": null,
+        "defaultTemperatureOptionId": null
+      },
+      "selectorPairs": [
+        {
+          "sizeOptionId": "cf88ce4b-ba14-5dd0-82ce-256618fca625",
+          "temperatureOptionId": "862288cf-9807-8b01-968b-3b9720048a3c"
+        },
+        {
+          "sizeOptionId": "cf88ce4b-ba14-5dd0-82ce-256618fca625",
+          "temperatureOptionId": "62ab0ceb-c1b5-877a-b6f9-3ad13a7df7ba"
+        },
+        {
+          "sizeOptionId": "17eac313-72c1-5ab8-bff7-310c7b7b61da",
+          "temperatureOptionId": "862288cf-9807-8b01-968b-3b9720048a3c"
+        },
+        {
+          "sizeOptionId": "17eac313-72c1-5ab8-bff7-310c7b7b61da",
+          "temperatureOptionId": "62ab0ceb-c1b5-877a-b6f9-3ad13a7df7ba"
+        }
+      ],
+      "optionRevision": "2026-10-30T00:00:00.000Z"
     },
     {
       "id": "3e4f1a55-1b71-59e6-bb2a-ce30749079e5",

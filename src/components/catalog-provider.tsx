@@ -49,7 +49,7 @@ function LiveCatalogProvider({children}:{children:ReactNode}){
   let stopped=false,tablePending=false,lastTable=0,lastQr='',tableRetryAt=0;
   const readQr=()=>{try{return new URLSearchParams(location.search).get('qr')||sessionStorage.getItem('earvins-live-table-qr')||'';}catch{return '';}};
   const load=async(force=false)=>{
-   if(document.hidden||!navigator.onLine){if(!stopped){setActive(false);setValidating(false);}return;}
+   if(document.hidden||!navigator.onLine){if(!stopped){setActive(false);setValidating(false);if(!navigator.onLine){setReady(true);setError('You are offline. Reconnect to load the menu and check current availability.');}}return;}
    await refresh(force);const qr=readQr();
    if(stopped)return;
    if(!qr){setActive(false);setValidating(false);return;}

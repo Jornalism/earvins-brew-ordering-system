@@ -1,0 +1,12 @@
+{
+  "name": "earvins-isolated-v07-full88",
+  "version": "7.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Offline/injected initialization package; no live client or approval store",
+  "scripts": {
+    "test": "node tests/run.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src tests --max-warnings 0"
+  }
+}

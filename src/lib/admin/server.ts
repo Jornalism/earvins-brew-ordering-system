@@ -11,6 +11,8 @@ import {NextRequest,NextResponse} from 'next/server';
 import {guestConfig,GuestError} from '@/lib/guest/config';
 import {jsonBody,response,uuid} from '@/lib/guest/security';
 import {productionRequest} from '@/lib/deployment/request-context';
+import {signalResponse} from '@/lib/order-signals';
+import {orderCommitted} from '@/lib/server-order-signals';
 const attempts=new Map<string,{count:number;until:number}>();
 function allowed(key:string,max:number){const now=Date.now();for(const [k,v] of attempts)if(v.until<now)attempts.delete(k);const v=attempts.get(key)||{count:0,until:now+60000};attempts.set(key,v);if(++v.count>max)throw new GuestError(429,'TRY_AGAIN_LATER');}
 export async function adminRoute(req:NextRequest,path:string[]){
@@ -57,6 +59,8 @@ export async function adminRoute(req:NextRequest,path:string[]){
   // Auth AAL2 is distinct from business readiness. Every business action still
   // performs the original live RLS-protected table check and fails closed.
   const probe=await client.from('cafe_tables').select('id').limit(1);check(probe.error);if(!probe.data?.length)throw new GuestError(403,'STAFF_ACCESS_REVOKED');
+  if(action==='order-events'&&req.method!=='GET')throw new GuestError(405,'METHOD_NOT_ALLOWED');
+  if(action==='order-events'&&!write){const stream=await signalResponse(preview?.orderSignals,req,'staff');return finish(new NextResponse(stream.body,{status:stream.status,headers:stream.headers}));}
   if(action==='publish-product'){
    if(!write)throw new GuestError(405,'METHOD_NOT_ALLOWED');
    return finish(response(await publishExistingDraft(client,role.role,b)));
@@ -83,10 +87,10 @@ export async function adminRoute(req:NextRequest,path:string[]){
    if(r.error){if(['40001','23505'].includes(r.error.code))throw new GuestError(409,'RELOAD_SECTION');if(r.error.code==='42501')throw new GuestError(403,'STAFF_ACCESS_REVOKED');if(['22023','22P02','23514'].includes(r.error.code))throw new GuestError(422,'INVALID_SECTION');throw new GuestError(503,'UNAVAILABLE');}
    return finish(response({section:r.data}));
   }
-  if(action==='catalog'&&!write){const r=await client.from('products').select('*,product_sizes(*),product_sweetness_options(*),product_images(*)').order('name');check(r.error);const c=await client.from('categories').select('*').order('sort_order');check(c.error);const s=await client.from('menu_sections').select('*').order('sort_order');check(s.error);return finish(response({products:r.data,categories:c.data,sections:s.data}));}
+  if(action==='catalog'&&!write){const r=await client.from('products').select('*,product_sizes(*),product_sweetness_options(*),product_images(*),product_flavor_options(*),product_temperature_options(*),product_size_selector_choices(*)').order('name');check(r.error);const c=await client.from('categories').select('*').order('sort_order');check(c.error);const s=await client.from('menu_sections').select('*').order('sort_order');check(s.error);return finish(response({products:r.data,categories:c.data,sections:s.data}));}
   if(action==='save-product'&&write){
    if(typeof b.confirmPrices!=='boolean'||!Array.isArray(b.sizes)||!Array.isArray(b.sweetness))throw new GuestError(400,'INVALID_PRODUCT');
-   const r=await client.rpc('save_existing_product_section',{p_product_id:id(b.id),p_expected_updated_at:str(b.expectedUpdatedAt,50),p_details:b.details,p_sizes:b.sizes,p_sweetness:b.sweetness,p_section_id:b.sectionId===null?null:id(b.sectionId),p_confirm_prices:b.confirmPrices,p_confirmed_prices:b.confirmedPrices??null,p_confirmation_reason:b.reason??null});
+   const r=await client.rpc(b.selectorPairs===undefined?'save_existing_product_section':'save_existing_product_selector_section',{...(b.selectorPairs===undefined?{}:{p_selector_pairs:b.selectorPairs}),p_product_id:id(b.id),p_expected_updated_at:str(b.expectedUpdatedAt,50),p_details:b.details,p_sizes:b.sizes,p_sweetness:b.sweetness,p_section_id:b.sectionId===null?null:id(b.sectionId),p_confirm_prices:b.confirmPrices,p_confirmed_prices:b.confirmedPrices??null,p_confirmation_reason:b.reason??null});
    if(r.error){const code=r.error.code;if(['40001','23505'].includes(code))throw new GuestError(409,'RELOAD_PRODUCT');if(['42501'].includes(code))throw new GuestError(403,'STAFF_ACCESS_REVOKED');if(['22023','22P02','23514','23503'].includes(code))throw new GuestError(422,'INVALID_PRODUCT');throw new GuestError(503,'UNAVAILABLE');}
    return finish(response({product:r.data}));
   }
@@ -96,11 +100,11 @@ export async function adminRoute(req:NextRequest,path:string[]){
   if(action==='option'&&write){const table=b.kind==='size'?'product_sizes':b.kind==='sweetness'?'product_sweetness_options':null;if(!table)throw new GuestError(400,'INVALID_REQUEST');const fields:Record<string,unknown>={label:str(b.label,80),is_active:b.active===true};if(table==='product_sizes')fields.price=price(b.price);const r=b.id?await client.from(table).update(fields).eq('id',id(b.id)).eq('product_id',id(b.productId)).select('id'):await client.from(table).insert({...fields,product_id:id(b.productId)}).select('id');check(r.error);if(r.data?.length!==1)throw new GuestError(409,'RELOAD_PRODUCT');return finish(response({ok:true}));}
   if(action==='approve'&&write){check((await client.rpc('approve_product_prices',{p_product_id:id(b.id),p_expected_revision:b.revision,p_expected_base_price:price(b.price),p_confirm_owner_prices:b.confirm===true,p_reason:str(b.reason)})).error);return finish(response({ok:true}));}
   if(action==='orders'&&!write){const offset=Number(req.nextUrl.searchParams.get('offset')||0),date=req.nextUrl.searchParams.get('date'),history=req.nextUrl.searchParams.get('history');if(!Number.isSafeInteger(offset)||offset<0||offset>1000000||(date&&!/^\d{4}-\d{2}-\d{2}$/.test(date)))throw new GuestError(400,'INVALID_REQUEST');let query=client.from('orders').select('id,queue_number,business_date,table_number_snapshot,status,total_amount,created_at,payment_confirmed_at,order_items(*,order_item_customizations(*)),order_refunds(*),order_status_history(*)').order('created_at',{ascending:false}).order('id',{ascending:false});if(date)query=query.eq('business_date',date);if(history==='1')query=query.in('status',['Completed','Cancelled']);else if(history==='0')query=query.in('status',['Pending Payment','Preparing','Ready for Pickup']);const r=await query.range(offset,offset+499);check(r.error);return finish(response({orders:r.data?.map(o=>({...o,order_refunds:o.order_refunds?[o.order_refunds]:[]}))}));}
-  if(action==='transition'&&write){check((await client.rpc('transition_order',{p_order_id:id(b.id),p_expected_status:str(b.expected,30),p_next_status:str(b.next,30),p_reason:b.reason?str(b.reason):null})).error);return finish(response({ok:true}));}
+  if(action==='transition'&&write){check((await client.rpc('transition_order',{p_order_id:id(b.id),p_expected_status:str(b.expected,30),p_next_status:str(b.next,30),p_reason:b.reason?str(b.reason):null})).error);await orderCommitted(id(b.id));return finish(response({ok:true}));}
   if(action==='refund'&&write){check((await client.rpc('record_manual_refund',{p_order_id:id(b.id),p_amount:price(b.amount),p_reason:str(b.reason),p_waive:false})).error);return finish(response({ok:true}));}
   if(action==='hold'&&write){check((await client.rpc('hold_counter_payment',{p_order_id:id(b.id),p_minutes:10})).error);return finish(response({ok:true}));}
-  if(action==='tables'&&!write){const r=await client.from('cafe_tables').select('*').order('table_number');check(r.error);return finish(response({tables:r.data}));}
-  if(action==='table'&&write){if(b.rotate===true){check((await client.rpc('rotate_table_qr',{p_table_id:id(b.id)})).error);}else if(b.id){if(typeof b.active!=='boolean')throw new GuestError(400,'INVALID_REQUEST');check((await client.from('cafe_tables').update({is_active:b.active}).eq('id',id(b.id))).error);}else{if(!Number.isInteger(b.number)||Number(b.number)<1||Number(b.number)>9999)throw new GuestError(400,'INVALID_TABLE');check((await client.from('cafe_tables').insert({table_number:b.number})).error);}return finish(response({ok:true}));}
+  if(action==='tables'&&!write){const r=await client.from('cafe_tables').select('*').order('table_number');check(r.error);return finish(response({tables:r.data,origin:cfg.origin}));}
+  if(action==='table')throw new GuestError(403,'TABLE_MAINTENANCE_REQUIRED');
   if(action==='image'&&!write){const r=await client.storage.from('earvins-product-images').download(`products/${id(req.nextUrl.searchParams.get('id'))}/main.webp`);check(r.error);return finish(new NextResponse(await r.data!.arrayBuffer(),{headers:{'Content-Type':'image/webp','Cache-Control':'private, no-store','X-Content-Type-Options':'nosniff','Cross-Origin-Resource-Policy':'same-origin'}}));}
   if(action==='image'&&write){
    if(Object.keys(b).some(k=>!['id','bytes'].includes(k)))throw new GuestError(400,'INVALID_REQUEST');

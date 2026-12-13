@@ -5,7 +5,9 @@ import {productionConfig} from './production-config';
 import {withProductionRequest} from './request-context';
 import {rejectPreparationRequest,type RuntimeEnv} from './policy';
 import {routeBoundary,publicPeerHash,customerMetadataAllowed,boundaryHeaders} from './public-boundary';
+import type {SignalNamespace} from '../order-signals';
 type Bindings=BurstBindings&RuntimeEnv;
+function signalContext(env:Bindings,ctx:unknown){const ns=(env as unknown as{ORDER_SIGNALS?:SignalNamespace}).ORDER_SIGNALS;const lifetime=ctx as{waitUntil?:(work:Promise<unknown>)=>void};return{orderSignals:ns&&typeof ns.idFromName==='function'&&typeof ns.get==='function'?ns:undefined,waitUntil:typeof lifetime?.waitUntil==='function'?(work:Promise<unknown>)=>lifetime.waitUntil!(work):undefined};}
 function closed(status:number,error:string){return privateResponse(Response.json({error},{status,headers:{...(status===429?{'Retry-After':'60'}:{})}}));}
 export function privateResponse(result:Response){const headers=new Headers(result.headers);headers.set('Cache-Control','private, no-store');headers.set('CDN-Cache-Control','no-store');headers.set('Cloudflare-CDN-Cache-Control','no-store');headers.set('X-Robots-Tag','noindex, nofollow');headers.set('Vary',[headers.get('Vary'),'Cf-Access-Jwt-Assertion','Cookie'].filter(Boolean).join(', '));
  // Pages/assets must not leak QR bearer query strings through Referer.
@@ -29,7 +31,7 @@ export function createPrivateHandler(dispatch:(request:Request,env:Bindings,ctx:
    // Do not forward caller-selected internal context or Access token to routes.
    const headers=new Headers(request.headers);headers.delete('Cf-Access-Jwt-Assertion');headers.delete('Cf-Access-Authenticated-User-Email');headers.delete('x-earvins-private-verified');
    const safe=new Request(request,{headers});
-   return await withProductionRequest({config,identity},async()=>privateResponse(await dispatch(safe,env,ctx)));
+   return await withProductionRequest({config,identity,...signalContext(env,ctx)},async()=>privateResponse(await dispatch(safe,env,ctx)));
   }catch{return closed(503,'PRIVATE_APPLICATION_UNAVAILABLE');}
  };
  return async(request:Request,env:Bindings,ctx:unknown)=>{
@@ -62,7 +64,7 @@ export function createProductionHandler(dispatch:(request:Request,env:Bindings,c
    }catch{return closed(503,'BURST_PROTECTION_UNAVAILABLE');}
    try{
     const safe=new Request(request,{headers:boundaryHeaders(request,true)});
-    return await withProductionRequest({config,customerIpHash},async()=>privateResponse(await dispatch(safe,env,ctx)));
+    return await withProductionRequest({config,customerIpHash,...signalContext(env,ctx)},async()=>privateResponse(await dispatch(safe,env,ctx)));
    }catch{return closed(503,'PUBLIC_APPLICATION_UNAVAILABLE');}
   };
   const result=await handle();

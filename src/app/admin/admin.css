@@ -83,17 +83,6 @@
 .admin-editor legend { font-size:17px; margin-bottom:6px; }
 .size-editor { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto; align-items:end; gap:8px; margin-bottom:10px; }
 .admin-error { color:#9b2525; padding:12px; background:#fff0ec; border-radius:10px; margin:12px 0; }
-.admin-table-list { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr)); gap:14px; }
-.table-card { display:grid; grid-template-columns:minmax(70px,1fr) 108px minmax(112px,1fr); align-items:center; gap:10px 12px; padding:14px; background:#f2f0ec; border-radius:16px; }
-.table-card h2 { font-size:22px; }
-.table-card p { font-size:12px; }
-.table-actions { display:grid; gap:6px; }
-.table-actions .admin-button { font-size:12px; padding:8px 10px; }
-.table-url { grid-column:1/-1; overflow-wrap:anywhere; color:#51705c; }
-.table-url a { text-decoration:underline; }
-.qr-preview { background:white; border-radius:8px; }
-.qr-preview img { display:block; width:108px; height:108px; }
-.print-only { display:none; }
 @media(min-width:768px) {
  .app-shell:has(.admin-shell) { width:calc(100% - 48px); margin:24px auto; min-height:calc(100dvh - 48px); }
 }
@@ -113,16 +102,8 @@
  .admin-form-grid { grid-template-columns:1fr; }
  .size-editor { grid-template-columns:minmax(0,1fr) minmax(0,1fr); }
  .size-editor button { grid-column:1/-1; }
- .table-card { grid-template-columns:minmax(60px,1fr) 96px minmax(105px,1fr); gap:8px; padding:12px; }
- .table-card h2 { font-size:20px; }
- .table-actions .admin-button { font-size:11px; padding:8px; }
- .qr-preview img { width:96px; height:96px; }
 }
-@media print {
- body[data-print-table] .brand-header,body[data-print-table] footer,body[data-print-table] .admin-nav,body[data-print-table] .admin-content>*:not(.admin-table-list),body[data-print-table] .table-card { display:none!important; }
- body[data-print-table] .app-shell { box-shadow:none; margin:0; min-height:0; width:100%; }
- body[data-print-table] .admin-table-list { display:block; }
- body[data-print-table] .table-card.print-target { display:grid!important; max-width:560px; }
- body[data-print-table] .table-actions { display:none!important; }
- body[data-print-table] .print-only { display:block; }
-}
+
+
+/* Read-only table QR downloads. */
+.table-qr-card .qr-preview{display:flex;justify-content:center;background:#fff;border-radius:12px;margin:16px 0;padding:8px}.table-qr-card .qr-preview img{width:min(100%,192px);height:auto}.table-qr-card .admin-actions{flex-wrap:wrap;gap:8px}.table-qr-link{display:inline-block;margin-top:12px;overflow-wrap:anywhere}.table-qr-card{min-width:0}

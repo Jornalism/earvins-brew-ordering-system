@@ -1,0 +1,10 @@
+{
+  "name": "earvins-v09-injected-adapter-boundaries",
+  "version": "9.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Offline interfaces only; no configured live backend/session/driver",
+  "scripts": {
+    "test": "node --require ./network-deny.cjs tests/run.mjs"
+  }
+}
