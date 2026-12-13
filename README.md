@@ -1,6 +1,25 @@
 # Earvin's Brew Cafe & Bakery QR Ordering Website
 
-This repository will contain the Earvin's Brew Cafe & Bakery QR ordering website, built with Next.js, TypeScript, and Tailwind CSS.
+This folder contains the Next.js ordering app, its bundled menu assets, and the local test suites.
+
+## Open and run after downloading
+
+1. Extract the ZIP and open the extracted folder containing `package.json` in your editor.
+2. Install Node.js 24, then run these commands from that folder:
+
+   ```sh
+   npm ci
+   npm run dev
+   ```
+
+3. Open [the customer menu](http://localhost:3000/menu) or [the admin interface](http://localhost:3000/admin).
+
+The local preview uses demo data. Live operation requires separately configured services and credentials. The database and browser integration tests require their own local fixtures.
+
+## Project history
+
+The following sections describe earlier milestones.
+
 
 ## Planned interfaces
 
